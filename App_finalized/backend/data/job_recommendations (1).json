@@ -1,0 +1,2284 @@
+[
+  {
+    "student_name": "Xieqing (Tracy) Yu",
+    "program": "Master of Statistics (The University of Hong Kong); Bachelor of Arts in Statistical Science (Cornell University)",
+    "top_k": 5,
+    "recommendations": {
+      "knn_baseline": [
+        {
+          "posting_id": "posting:scr_3016",
+          "title": "Data Scientist (Cadent)",
+          "job_category": "data_scientist",
+          "required_skills": "machine learning; signal processing; optimization based numerical methods; Python; PySpark; Scala; scikit-learn; SQL; relational databases; AWS; GCP; cloud computing; computational statistics; feature engineering; dimension reduction; model validation; deep learning; GraphDB; SVMs; time series forecasting; scientific Python ecosystem; LLM technologies; generative techniques; embedding techniques; retrieval-augmented generation (RAG); fine tuning; pre-training LLM; parameter efficient fine-tuning; evaluation benchmarks; Agile; scrum; CRISP-DM; M.S. in Computer Science, Mathematics, Statistics or related quantitative field; B.S. with 2-3 years experience; 1+ years professional experience",
+          "match_score": 0.5948,
+          "matched_skills": [
+            "python",
+            "scikit_learn"
+          ],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2570",
+          "title": "AI/ML Engineer (early-career) (Lockheed Martin)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Bachelor's Degree in Engineering; Computer Science; 2 years of professional experience; Master's degree; machine learning models; software engineering; python; problem-solving skills; oral and written communication skills; natural language processing; deep learning; CNNs; RNNs; LSTMs; reinforcement learning; data engineering; AWS; cloud providers; manufacturing processes; engineering processes; data visualization; UI/UX; human-machine interaction; SQL",
+          "match_score": 0.5902,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:syn_0332",
+          "title": "Machine Learning",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Machine Learning; statistical analysis; data modeling; visualization; Data Modelling; SQL; R; Python; Matlab; Tableau; regression; distributions; statistical tests; clustering; decision tree; neural networks; project management",
+          "match_score": 0.5751,
+          "matched_skills": [
+            "matlab",
+            "python",
+            "r"
+          ],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2619",
+          "title": "AI/ML Engineer (TechHeads)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Python; TensorFlow; PyTorch; time-series forecasting; anomaly detection; multivariate data analysis; GCP; Vertex AI; BigQuery; Cloud Run; Cloud Functions; RESTful APIs; scalability; production-ready AI systems; Graph Neural Networks; Transformer architectures; OSS/BSS systems; RAN data; financial trade surveillance; Docker; GitHub Actions; CI/CD pipelines",
+          "match_score": 0.565,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2513",
+          "title": "ICICI Securities - Data Analyst - SQL/Python (ICICIDirect)",
+          "job_category": "data_analyst",
+          "required_skills": "Python; SQL; Tableau; Power BI; Looker; data visualization; predictive analytics models; classification; regression; clustering; ML algorithms; EDA; exploratory data analysis; AWS; Azure; data pipelines; machine learning services; Bachelor's degree; Master's degree; Computer Science; Statistics; Mathematics; Data Science",
+          "match_score": 0.5543,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "knn_baseline"
+        }
+      ],
+      "llm_gnn_neighborhood": [
+        {
+          "posting_id": "posting:scr_2570",
+          "title": "AI/ML Engineer (early-career) (Lockheed Martin)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Bachelor's Degree in Engineering; Computer Science; 2 years of professional experience; Master's degree; machine learning models; software engineering; python; problem-solving skills; oral and written communication skills; natural language processing; deep learning; CNNs; RNNs; LSTMs; reinforcement learning; data engineering; AWS; cloud providers; manufacturing processes; engineering processes; data visualization; UI/UX; human-machine interaction; SQL",
+          "match_score": 0.7027,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_3016",
+          "title": "Data Scientist (Cadent)",
+          "job_category": "data_scientist",
+          "required_skills": "machine learning; signal processing; optimization based numerical methods; Python; PySpark; Scala; scikit-learn; SQL; relational databases; AWS; GCP; cloud computing; computational statistics; feature engineering; dimension reduction; model validation; deep learning; GraphDB; SVMs; time series forecasting; scientific Python ecosystem; LLM technologies; generative techniques; embedding techniques; retrieval-augmented generation (RAG); fine tuning; pre-training LLM; parameter efficient fine-tuning; evaluation benchmarks; Agile; scrum; CRISP-DM; M.S. in Computer Science, Mathematics, Statistics or related quantitative field; B.S. with 2-3 years experience; 1+ years professional experience",
+          "match_score": 0.6711,
+          "matched_skills": [
+            "python",
+            "scikit_learn"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2892",
+          "title": "AI/Machine Learning Developer (Expansion)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Minimum 3 years of professional software development experience; At least 1 year of hands-on experience in AI/ML development; Python; TensorFlow; PyTorch; large language models (LLMs); deploying models in cloud environments; AWS; Google Cloud; Azure; JavaScript frameworks; Node.js; Express.js; React; MLOps; vector databases",
+          "match_score": 0.6588,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2619",
+          "title": "AI/ML Engineer (TechHeads)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Python; TensorFlow; PyTorch; time-series forecasting; anomaly detection; multivariate data analysis; GCP; Vertex AI; BigQuery; Cloud Run; Cloud Functions; RESTful APIs; scalability; production-ready AI systems; Graph Neural Networks; Transformer architectures; OSS/BSS systems; RAN data; financial trade surveillance; Docker; GitHub Actions; CI/CD pipelines",
+          "match_score": 0.6455,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:syn_1952",
+          "title": "Machine Learning",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Machine Learning; NLP; leadership; data mining; predictive modeling; data analysis; R; Python; Java; JavaScript; AWS; Azure; regression; clustering; decision trees; neural networks; problem-solving; communication skills",
+          "match_score": 0.644,
+          "matched_skills": [
+            "java",
+            "python",
+            "r"
+          ],
+          "method": "llm_gnn_neighborhood"
+        }
+      ],
+      "gcn_knowledge_graph": [
+        {
+          "posting_id": "posting:scr_2317",
+          "title": "Data Scientist (OCBC Indonesia)",
+          "job_category": "data_scientist",
+          "required_skills": "data science methodology; Mathematics or Statistical Model; data mining technique; storytelling delivery skills; R; Java; Python; Machine Learning frameworks and libraries; TensorFlow; Keras; Spark MLlib; Sklearn; pandas; SAS; SPSS; KNIME; Matlab; classical regression; neural network; association rules; sequence analysis; classification; cluster analysis; gradient boost; text mining; data wrangling; feature engineering; model selection / architecture; training; offline evaluation; A/B experimentation; Big Data; ETL; visualization; AI; ML; Deep Learning; Minimum 4 years experience as Data Scientist at Banking, Financial Services / FinTech Company",
+          "match_score": 1.237,
+          "matched_skills": [
+            "java",
+            "matlab",
+            "python",
+            "r",
+            "scikit_learn"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_1092",
+          "title": "Machine Learning",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Machine Learning; Robotics; Matlab; Python; C++; visualization; statistical analysis; data analysis; R; Java; Natural Language Processing; Clustering; verbal and written communication; problem solving; complexity analysis",
+          "match_score": 1.1702,
+          "matched_skills": [
+            "java",
+            "matlab",
+            "python",
+            "r"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_2016",
+          "title": "Machine Learning",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Machine Learning; data mining; Docker; Android; Python; Scikit-Learn; NumPy; Pandas; deep learning; TensorFlow; Convolutional; CNN; regression; decision trees; clustering; k-means; Bayesian; PyTorch; neural networks; LSTM; Java; image processing; Cloud computing; Google Cloud; AWS",
+          "match_score": 1.1538,
+          "matched_skills": [
+            "java",
+            "numpy",
+            "python",
+            "scikit_learn"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2614",
+          "title": "Machine Learning Officer - Junior (Inetum)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Machine Learning (ML); Artificial Intelligence (AI); data collection; data labeling; model training; model testing; model evaluation; Python; R; Java; Go; SQL; NoSQL; scikit-learn; keras; NLP techniques; PyTorch; TensorFlow; deep learning architectures; Jenkins; Git; continuous integration; statistical models; Bayesian statistics; probability theory; time series analysis; databases",
+          "match_score": 1.1524,
+          "matched_skills": [
+            "java",
+            "python",
+            "r",
+            "scikit_learn"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_3025",
+          "title": "Data Scientist, Quantitative Research (ICE)",
+          "job_category": "data_scientist",
+          "required_skills": "Python; R; MATLAB; C/C++; Java; SQL; relational databases; Git; time series; ETL; data exploration; statistical analysis; data preparation; data validation; data visualization; Oracle; Postgres; Snowflake",
+          "match_score": 1.145,
+          "matched_skills": [
+            "java",
+            "matlab",
+            "python",
+            "r"
+          ],
+          "method": "gcn_knowledge_graph"
+        }
+      ]
+    },
+    "student_profile": {
+      "student_name": "Xieqing (Tracy) Yu",
+      "school": "The University of Hong Kong; Cornell University",
+      "program": "Master of Statistics (The University of Hong Kong); Bachelor of Arts in Statistical Science (Cornell University)",
+      "study_level": "Master's (current); Bachelor's (completed)",
+      "courses": [
+        "Biostatistics",
+        "Financial Data Analysis",
+        "Data Mining",
+        "Python projects",
+        "Natural Language Processing",
+        "Computational Finance",
+        "Survey and Sampling Method",
+        "Network Data Analysis",
+        "Computer Vision",
+        "Discrete Structures",
+        "Networks",
+        "Introductory Microeconomics",
+        "Introductory Macroeconomics",
+        "Intermediate Microeconomic Theory",
+        "Theory of Statistics",
+        "Multivariable Calculus for Engineers",
+        "Differential Equations for Engineers",
+        "Linear Algebra for Engineers",
+        "Physics (Honors)",
+        "Multivariate Analysis",
+        "Probability Models & Inference",
+        "Categorical Data Analysis",
+        "Object-Oriented Programming and Data Structures",
+        "Optimization",
+        "Machine Learning",
+        "Database Management",
+        "Statistical Computing",
+        "Linear Models and Matrices"
+      ],
+      "skills": [
+        "Python",
+        "R",
+        "PyTorch",
+        "TensorFlow",
+        "Qiskit",
+        "networkx",
+        "pandas",
+        "NumPy",
+        "Matplotlib",
+        "Seaborn",
+        "BeautifulSoup",
+        "scikit-learn",
+        "transformer models",
+        "FastAPI",
+        "Flask",
+        "Java",
+        "Unity",
+        "MATLAB",
+        "AutoCAD",
+        "Tableau",
+        "SQL",
+        "Git",
+        "LaTeX",
+        "Microsoft Office",
+        "Machine Learning",
+        "Large Language Models (LLMs)",
+        "Natural Language Processing (NLP)",
+        "Prompt Engineering",
+        "Reinforcement Learning (PPO, DPO, GRPO)",
+        "Quantum computing (QNNs, quantum GANs, quantum reinforcement learning)",
+        "Data visualization"
+      ],
+      "internships": [
+        "Beijing Academy of Quantum Information Sciences — Intern, Quantum Computing Research Department (Dec 2024–Sep 2025)",
+        "Wuxi Weiming Intelligent Technology Co., LTD — Intern, Front-end/Back-end Developer (Jul 2024–Aug 2024)",
+        "Renogy, Suzhou — Intern, Outside Support - Finance Consultant (Jul 2022–Aug 2022)",
+        "UC Irvine (UC Inspire Research Internship) — Research Intern (Jun 2023–Oct 2023)"
+      ],
+      "projects": [
+        "Spectral Kernel Attention with Fixed Orthogonal Projections for Financial Risk Study (Capstone Research Project, A+)",
+        "AIforX Research Project — modified Roformer with sparsemax and low-rank approximated self-attention to improve LLM training time and top-k hit rate",
+        "Energy for AI Research Project (CS4999/5999) — AI energy footprint survey, LLM energy efficiency comparison, predictive modeling, LLM-guided deep reinforcement learning for drone delivery, air transit network design and optimization (mixed integer optimization + generative AI)",
+        "NOAA climate prediction R package — functions to access, analyze and visualize USCRN data; sinusoidal regression and spatial interpolation using GpGp",
+        "UC Inspire / Hypnogram research — probabilistic modeling of noisy hypnogram data using non-homogeneous discrete semi-Markov process and parameter estimation",
+        "Adaptive tool processing system (Wuxi) — PID-based adaptive processing system prototype (Python, R, JS, HTML)",
+        "Quafu Cup Quantum Real-machine Competition project — quantum entanglement assisted circuit design and contextual multi-armed bandit (MAB) methods to improve CHSH and CartPole performance",
+        "Student Research Assistant (HKU) — research on AI+Quantum combinations including QNNs, PPO-Q, quantum GANs and quantum datasets for code generation"
+      ]
+    }
+  },
+  {
+    "student_name": "Marcus Lee",
+    "program": "Computer Science",
+    "top_k": 5,
+    "recommendations": {
+      "knn_baseline": [
+        {
+          "posting_id": "posting:syn_0145",
+          "title": "Full Stack Developer",
+          "job_category": "software_engineer",
+          "required_skills": "leadership; apis; machine learning; ruby; web development; problem solving; python; java; c++; javascript; html; git; github; version control",
+          "match_score": 0.5955,
+          "matched_skills": [
+            "java",
+            "python"
+          ],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:syn_1171",
+          "title": "DevOps Engineer",
+          "job_category": "cloud_devops_engineer",
+          "required_skills": "Python; Ansible; Puppet; container; Docker; kubernetes; continuous integration; jenkins; AWS; Unix; Mysql; Nginx; distributed systems",
+          "match_score": 0.5947,
+          "matched_skills": [
+            "linux",
+            "python"
+          ],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2528",
+          "title": "Data Analyst (Urban Gym Group)",
+          "job_category": "data_analyst",
+          "required_skills": "3 to 5 years of experience in a data-focused role; data pipeline creation; data visualization; analytics; Advanced SQL; Azure SQL; ETL pipelines; Python; Azure Synapse Analytics; Power BI; dashboards; reports",
+          "match_score": 0.5844,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2821",
+          "title": "Data Analyst H/F en alternance (Lagardère Travel Retail)",
+          "job_category": "data_analyst",
+          "required_skills": "R; Python; Pack Office; SAP Hana; BI4; Power BI; Big Data; Data Science; supply/logistique",
+          "match_score": 0.572,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:syn_0928",
+          "title": "DevOps Engineer",
+          "job_category": "cloud_devops_engineer",
+          "required_skills": "Python; Java; Linux; web applications; distributed systems; agile; Google Cloud; GCP; containers; CI/CD; Bash; PowerShell; Ruby; Puppet; Docker; Jenkins; Ansible; AWS",
+          "match_score": 0.5549,
+          "matched_skills": [
+            "java",
+            "linux",
+            "python"
+          ],
+          "method": "knn_baseline"
+        }
+      ],
+      "llm_gnn_neighborhood": [
+        {
+          "posting_id": "posting:syn_1171",
+          "title": "DevOps Engineer",
+          "job_category": "cloud_devops_engineer",
+          "required_skills": "Python; Ansible; Puppet; container; Docker; kubernetes; continuous integration; jenkins; AWS; Unix; Mysql; Nginx; distributed systems",
+          "match_score": 0.692,
+          "matched_skills": [
+            "linux",
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2528",
+          "title": "Data Analyst (Urban Gym Group)",
+          "job_category": "data_analyst",
+          "required_skills": "3 to 5 years of experience in a data-focused role; data pipeline creation; data visualization; analytics; Advanced SQL; Azure SQL; ETL pipelines; Python; Azure Synapse Analytics; Power BI; dashboards; reports",
+          "match_score": 0.6776,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_3030",
+          "title": "Data Engineer (Virtusa)",
+          "job_category": "data_engineer",
+          "required_skills": "Python; PySpark; AWS; Snowflake; DBT; NoSQL; MongoDB; Kafka; real-time streaming platforms; S3; Lambda; Glue; EMR; Redshift; ETL; Airflow; SQL; CI/CD; DevOps; data engineering",
+          "match_score": 0.6471,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:syn_0928",
+          "title": "DevOps Engineer",
+          "job_category": "cloud_devops_engineer",
+          "required_skills": "Python; Java; Linux; web applications; distributed systems; agile; Google Cloud; GCP; containers; CI/CD; Bash; PowerShell; Ruby; Puppet; Docker; Jenkins; Ansible; AWS",
+          "match_score": 0.6467,
+          "matched_skills": [
+            "java",
+            "linux",
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:syn_0506",
+          "title": "Machine Learning",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Machine Learning; R; Java; C++; operating system; team player; Apache; Python; NodeJS; NoSQL; distributed systems; Kafka; Spark; Hadoop; ElasticSearch; AWS; Redis; containers; Docker; iOS; Android",
+          "match_score": 0.6428,
+          "matched_skills": [
+            "java",
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        }
+      ],
+      "gcn_knowledge_graph": [
+        {
+          "posting_id": "posting:syn_1667",
+          "title": "Java Developer",
+          "job_category": "software_engineer",
+          "required_skills": "Java; Scrum; AWS; machine learning; genomics; Agile; software process; software design; Restful; Web services; Spring; Amazon Web Services; React; Snowflake; Python; Linux; Jenkins",
+          "match_score": 1.0699,
+          "matched_skills": [
+            "java",
+            "linux",
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_1709",
+          "title": "DevOps Engineer",
+          "job_category": "cloud_devops_engineer",
+          "required_skills": "Python; C#; Java; Kotlin; React; Angular; Django; computer vision; machine learning; big data; R; ETL; Mobile Apps; Terraform; Ansible; Kubernetes; AWS; scalability; rest; software engineering; problem-solving; operating systems; routing; Bash; file systems",
+          "match_score": 1.0651,
+          "matched_skills": [
+            "java",
+            "linux",
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_0729",
+          "title": "Django Developer",
+          "job_category": "software_engineer",
+          "required_skills": "Django; Rest; PHP; Java; HTML; object Oriented; Python; Version Control; Git; GitHub; Cloud Computing; AWS; EC2; S3; MySQL; Google Analytics; Apache; Tomcat; Oracle; SQL; Cassandra; MongoDB; Operating Systems; Linux; TCP/IP",
+          "match_score": 1.0507,
+          "matched_skills": [
+            "java",
+            "linux",
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_1799",
+          "title": "Software Engineer",
+          "job_category": "software_engineer",
+          "required_skills": "file systems; communication skills; design patterns; C++; Java; Javascripts; Perl; Python; Ruby on Rails; API; Excel; PowerPoint; SQL; operating Systems; LINUX; UNIX; Object Oriented; Agile; problem solving; unit testing",
+          "match_score": 1.0441,
+          "matched_skills": [
+            "java",
+            "linux",
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_1427",
+          "title": "DevOps Engineer",
+          "job_category": "cloud_devops_engineer",
+          "required_skills": "agile; Python; PERL; Ruby; JAVA; C#; Web services; UNIX; LINUX; team player; analytical skills; attention to detail; Shell scripting; DB2; Hadoop; Continuous Integration; containers; Scrum; Jenkins; Azure; AWS; complexity analysis; software design; SQL; distributed systems",
+          "match_score": 1.0397,
+          "matched_skills": [
+            "java",
+            "linux",
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        }
+      ]
+    },
+    "student_profile": {
+      "student_name": "Marcus Lee",
+      "school": "The University of Hong Kong",
+      "program": "Computer Science",
+      "study_level": "Master's (current)",
+      "courses": [
+        "COMP7404 Advanced Software Engineering and Design",
+        "COMP7237 Distributed Systems and Cloud Platforms",
+        "COMP7240 Microservices and Cloud-Native Development",
+        "COMP7326 Database Systems: Design and Implementation",
+        "COMP7470 Scalable Systems and Performance Engineering",
+        "COMP7111 Programming Languages and Paradigms",
+        "COMP3223 Operating Systems",
+        "COMP3331 Data Structures and Algorithms",
+        "COMP7501 Machine Learning for Engineers",
+        "STAT7008 Probability and Statistical Inference",
+        "COMP6998 MSc Project in Computer Science"
+      ],
+      "skills": [
+        "Go (Golang)",
+        "Java",
+        "Spring Boot",
+        "Node.js",
+        "Express.js",
+        "Python",
+        "gRPC",
+        "RESTful API design",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "AWS (EC2, EKS, RDS)",
+        "PostgreSQL",
+        "Redis",
+        "Kafka",
+        "Elasticsearch",
+        "CI/CD (GitHub Actions, Jenkins)",
+        "Prometheus & Grafana",
+        "Linux",
+        "Git",
+        "JUnit & pytest",
+        "ORMs (Hibernate)",
+        "System design & performance tuning"
+      ],
+      "internships": [
+        "PingCAP — Backend Engineering Intern (TiDB Performance Team) (Jun 2024\u00009Aug 2024)",
+        "WeLab — Backend Developer Intern (Payments & Reconciliation) (Jul 2023\u00009Sep 2023)",
+        "HKU IT Services — Platform SRE Intern (Cloud Infrastructure & Automation) (Jan 2025\u00009May 2025)"
+      ],
+      "projects": [
+        "MSc Capstone: Scalable E-commerce Backend — microservices in Go, gRPC, Kubernetes, PostgreSQL, Redis, automated CI/CD and canary deployments",
+        "Real-time Order Processing Pipeline — Kafka streams, exactly-once processing, idempotent consumers, Docker Compose benchmarking",
+        "AuthN/AuthZ Service — Spring Boot OAuth2 provider, JWT, role-based access control, LDAP integration, token rotation",
+        "DevOps Toolkit Library — reusable Terraform modules, Helm charts and GitHub Actions workflows for multi-env deployments",
+        "High-performance In-memory KV Store Prototype — Go implementation with Raft consensus, benchmarking vs Redis, persistence and snapshotting",
+        "Zero-downtime DB Migration Tool — online schema changes for PostgreSQL with backfill strategies and compatibility checks"
+      ],
+      "simulated_focus": "Computer Science - Software Engineering and Backend Development"
+    }
+  },
+  {
+    "student_name": "Ryan Tsz-wing Chan",
+    "program": "Master of Science in Computer Science",
+    "top_k": 5,
+    "recommendations": {
+      "knn_baseline": [
+        {
+          "posting_id": "posting:syn_0928",
+          "title": "DevOps Engineer",
+          "job_category": "cloud_devops_engineer",
+          "required_skills": "Python; Java; Linux; web applications; distributed systems; agile; Google Cloud; GCP; containers; CI/CD; Bash; PowerShell; Ruby; Puppet; Docker; Jenkins; Ansible; AWS",
+          "match_score": 0.56,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_3073",
+          "title": "Stage - Data Engineer (H/F) (Safran.AI (ex Preligens))",
+          "job_category": "data_engineer",
+          "required_skills": "Python 3.10+; Apache Airflow; PostgreSQL; Parquet; S3; Docker; Nomad; Ansible; Terraform; Prometheus; Grafana; AWS; ETL; SQL; API REST; orchestration; data engineering; Bac+4/5 en Data Engineering ou Informatique",
+          "match_score": 0.5542,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_3013",
+          "title": "Machine Learning Engineer (Ascendion)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Python; scikit-learn; PyTorch; TensorFlow; Docker; REST APIs; FastAPI; Flask; microservice architecture; API design; ML Ops; Databricks; Microsoft Azure; Azure ML; Azure DevOps; Azure Data Lake; CI/CD pipelines; containerization; Kubernetes; 5+ years of experience in machine learning engineering or related field",
+          "match_score": 0.5523,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2915",
+          "title": "(masked title)",
+          "job_category": "data_scientist",
+          "required_skills": "Google Cloud Platform; PySpark; Snowflake; Databricks; Tableau; ThoughtSpot; PowerBI; MicroStrategy; SQL; ETL/ELT; Agile methodologies; JIRA Scrum tool; GitHub version control system; Data engineering; Data modeling; Data warehousing; Schema design; Data visualization; Machine learning; Cloud computing; Bachelor's degree in Computer Science, Information Management, Data Science, Information Systems, or related field; 3 years related experience; 1 year IT-related experience in retail pet supply industry; 18 months experience with Snowflake; 18 months experience with large-scale data processing using SQL; 18 months experience with Tableau; 18 months experience with ThoughtSpot; 18 months experience with Power BI; 18 months experience with Agile methodologies; 18 months experience with JIRA Scrum tool; 18 months experience with GitHub",
+          "match_score": 0.5491,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2756",
+          "title": "Data Analyst (Ryan Companies US, Inc.)",
+          "job_category": "data_analyst",
+          "required_skills": "bachelor's degree in data analytics, data science or business-related field; 5+ years of Analyst experience; data visualization tools; data querying (SQL); data interpretation; Google Cloud Platform; BigQuery; Microsoft Power BI; Microsoft SQL; dashboards; PowerApps; predictive modeling",
+          "match_score": 0.5366,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        }
+      ],
+      "llm_gnn_neighborhood": [
+        {
+          "posting_id": "posting:scr_3073",
+          "title": "Stage - Data Engineer (H/F) (Safran.AI (ex Preligens))",
+          "job_category": "data_engineer",
+          "required_skills": "Python 3.10+; Apache Airflow; PostgreSQL; Parquet; S3; Docker; Nomad; Ansible; Terraform; Prometheus; Grafana; AWS; ETL; SQL; API REST; orchestration; data engineering; Bac+4/5 en Data Engineering ou Informatique",
+          "match_score": 0.6974,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:syn_1769",
+          "title": "DevOps Engineer",
+          "job_category": "cloud_devops_engineer",
+          "required_skills": "Google Cloud; Amazon Web Services; MySQL; Nginx; Jenkins; Ansible; Bash; Python; Cloud Platform; GCP; AWS; MongoDB; Cassandra; ElasticSearch; CI/CD",
+          "match_score": 0.6637,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2915",
+          "title": "(masked title)",
+          "job_category": "data_scientist",
+          "required_skills": "Google Cloud Platform; PySpark; Snowflake; Databricks; Tableau; ThoughtSpot; PowerBI; MicroStrategy; SQL; ETL/ELT; Agile methodologies; JIRA Scrum tool; GitHub version control system; Data engineering; Data modeling; Data warehousing; Schema design; Data visualization; Machine learning; Cloud computing; Bachelor's degree in Computer Science, Information Management, Data Science, Information Systems, or related field; 3 years related experience; 1 year IT-related experience in retail pet supply industry; 18 months experience with Snowflake; 18 months experience with large-scale data processing using SQL; 18 months experience with Tableau; 18 months experience with ThoughtSpot; 18 months experience with Power BI; 18 months experience with Agile methodologies; 18 months experience with JIRA Scrum tool; 18 months experience with GitHub",
+          "match_score": 0.6595,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2774",
+          "title": "Data Analyst (ActivTrak)",
+          "job_category": "data_analyst",
+          "required_skills": "SQL (advanced queries and optimization); BI tools (Tableau, Power BI w/ DAX & PowerQuery, Looker Studio, or Qlik); Python; API Integrations; Data analysis, metrics development, and cross-functional reporting; ETL and Data Warehousing; AppScripts & PowerShell; Google BigQuery; Google Cloud Platform; 2 years of experience",
+          "match_score": 0.657,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_3013",
+          "title": "Machine Learning Engineer (Ascendion)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Python; scikit-learn; PyTorch; TensorFlow; Docker; REST APIs; FastAPI; Flask; microservice architecture; API design; ML Ops; Databricks; Microsoft Azure; Azure ML; Azure DevOps; Azure Data Lake; CI/CD pipelines; containerization; Kubernetes; 5+ years of experience in machine learning engineering or related field",
+          "match_score": 0.6556,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        }
+      ],
+      "gcn_knowledge_graph": [
+        {
+          "posting_id": "posting:syn_0769",
+          "title": "Backend Developer",
+          "job_category": "software_engineer",
+          "required_skills": "Fintech; scalability; API; Rendering; JavaScript; CSS; pre-processing; SASS; jQuery; bootstrap",
+          "match_score": 0.8637,
+          "matched_skills": [],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2593",
+          "title": "Data Scientist (TechOp Solutions International)",
+          "job_category": "data_scientist",
+          "required_skills": "Python programming; graph traversal languages such as Gremlin, Cypher, or GraphML; network analytics including centrality, community detection, link prediction, pattern recognition, blockchain analytics; SQL or other relational database query; graph-structured data and analytics; Natural Language Processing (NLP) techniques; financial and banking data analytics; blockchain architecture and cryptocurrency data analytics; GPS technology; cloud platforms specifically Amazon Web Services (AWS); machine learning algorithms; cybersecurity analytics; 1-3 years of experience in a similar role; Active Top Secret Clearance",
+          "match_score": 0.8561,
+          "matched_skills": [],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2567",
+          "title": "Machine Learning Engineer (L4/5) - Studio Media Algorithms (Netflix)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "machine learning (ML); computer vision (CV); graphics; OO programming (Python, Java, or C++); ML, CV, and/or graphics pipelines; large-scale distributed data processing systems; cloud infrastructure; generative models; Diffusion models; ComfyUI; end-to-end multimedia systems and algorithms; deep learning frameworks (PyTorch, Tensorflow); computer graphics and VFX tools; game engines (Unreal Engine, Unity, Maya, Nuke)",
+          "match_score": 0.8537,
+          "matched_skills": [],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_0996",
+          "title": "iOS Developer",
+          "job_category": "software_engineer",
+          "required_skills": "iOS; operating systems; SQL; design patterns; object oriented; Swift; Problem Solving",
+          "match_score": 0.8474,
+          "matched_skills": [],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_1134",
+          "title": "Database Administrator",
+          "job_category": "data_engineer",
+          "required_skills": "excel",
+          "match_score": 0.8456,
+          "matched_skills": [],
+          "method": "gcn_knowledge_graph"
+        }
+      ]
+    },
+    "student_profile": {
+      "student_name": "Ryan Tsz-wing Chan",
+      "school": "The University of Hong Kong (HKU)",
+      "program": "Master of Science in Computer Science",
+      "study_level": "Master's (current)",
+      "courses": [
+        "COMP7404 Cloud Computing and Virtualization",
+        "COMP7412 Distributed Systems and Microservices",
+        "COMP7310 DevOps and Continuous Delivery",
+        "COMP7402 Containerization & Orchestration (Kubernetes)",
+        "COMP7501 Infrastructure as Code and Automation (Terraform & Ansible)",
+        "COMP7330 Network & Cloud Security",
+        "COMP7306 Advanced Software Engineering",
+        "COMP7010 Machine Learning Engineering for Production (MLOps)",
+        "COMP7104 Operating Systems and System Programming",
+        "COMP7301 Database Systems and Cloud Storage",
+        "COMP7420 Observability, Monitoring and Incident Response",
+        "COMP3304 Object-Oriented Programming and Data Structures"
+      ],
+      "skills": [
+        "AWS (EC2, ECS, Lambda, S3, IAM, VPC)",
+        "Google Cloud Platform (GKE, Cloud Run, Cloud Build)",
+        "Azure (AKS, Functions)",
+        "Kubernetes (Helm, Operators)",
+        "Docker & Containerization",
+        "Terraform & CloudFormation (IaC)",
+        "Ansible",
+        "CI/CD (Jenkins, GitHub Actions, GitLab CI)",
+        "Prometheus & Grafana",
+        "ELK Stack (Elasticsearch, Logstash, Kibana)",
+        "Linux (Debian/Ubuntu, CentOS)",
+        "Bash/Shell scripting",
+        "Python (including Flask/FastAPI)",
+        "Go",
+        "Microservices architecture",
+        "Service Mesh (Istio)",
+        "Observability & Tracing (OpenTelemetry, Jaeger)",
+        "Monitoring & Alerting",
+        "Security best practices for cloud (IAM, secrets management)",
+        "SQL & NoSQL (Postgres, MongoDB)",
+        "Git/GitOps",
+        "Serverless architectures",
+        "Performance tuning & cost optimization"
+      ],
+      "internships": [
+        "Amazon Web Services (AWS) Hong Kong — Cloud Infrastructure Engineer Intern (Jun 2023\bAug 2023)",
+        "PCCW Solutions — DevOps Engineer Intern (Jan 2024\bMay 2024)",
+        "Cathay Pacific Technology — Cloud Platform Intern (Jul 2022\bSep 2022)"
+      ],
+      "projects": [
+        "Multi-account AWS Landing Zone (capstone) \b Designed and implemented an enterprise-grade multi-account AWS landing zone using Terraform modules, AWS Organizations, Service Control Policies and automated account bootstrap pipelines (GitHub Actions). Implemented cross-account CI/CD and centralized logging/monitoring with CloudWatch and Elasticsearch.",
+        "Kubernetes Migration & Cost Optimization \b Migrated legacy monolithic service to microservices on GKE, introduced Horizontal Pod Autoscaler, resource quotas and cost-aware autoscaling policies; reduced monthly infra costs by ~28% while improving availability.",
+        "GitOps CI/CD Platform (University project) \b Built a GitOps pipeline with ArgoCD + GitHub Actions to manage Kubernetes deployments across dev/stage/prod. Added automated canary rollouts, automated rollback and integrated Prometheus alerts.",
+        "Serverless ML Inference Pipeline \b Implemented a serverless inference pipeline on AWS (Lambda + API Gateway) to serve PyTorch models with autoscaling and provisioned concurrency; added Canary deployments and real-time tracing via OpenTelemetry.",
+        "Infrastructure as Code Templates Library \b Developed reusable Terraform modules for VPC, EKS clusters, RDS and Vault-integrated secrets management; published internal documentation and examples for onboarding engineering teams.",
+        "Chaos Engineering & Resilience Testing \b Led experiments with LitmusChaos on a Kubernetes testbed to validate failover and recovery strategies; produced runbooks and improved MTTR through automated playbooks and monitoring dashboards."
+      ],
+      "simulated_focus": "Computer Science - Cloud Computing and DevOps"
+    }
+  },
+  {
+    "student_name": "Ethan Lau",
+    "program": "MSc in Data Science",
+    "top_k": 5,
+    "recommendations": {
+      "knn_baseline": [
+        {
+          "posting_id": "posting:scr_2643",
+          "title": "Data Engineer - Spark (Lowe's Companies, Inc.)",
+          "job_category": "data_engineer",
+          "required_skills": "Data Engineering; BI Engineering; Platform Engineering; Hadoop; Cloud Bigdata; Java; Scala; Python; SQL; Scripting; Teradata; Sqoop; Hive; Pig; Map Reduce; Spark; Spark Streaming; MLib; Kafka; MicroStrategy; Power BI; RDBMS; NO-SQL; Ambari; Ranger; Dashboard development; Mobile development; SDLC; ITIL; ETL; Data Warehousing; Unit testing; Functional testing; Continuous integration/continuous deployment; Source control; Data pipelines; Structured query language (SQL); Root cause analysis; Defect tracking; Incident tracking; Technical documentation; Application and integration middleware; Database technologies; 2 years experience Data, BI or Platform Engineering, Data Warehousing/ETL, or Software Engineering; 1 year experience SDLC; 2 years experience Hadoop or Cloud Bigdata; 2 years experience Hadoop, NO-SQL, RDBMS or Cloud Bigdata; 4 years experience defect or incident tracking software; 4 years experience technical documentation; 2 years experience ITIL framework; 2 years experience leading teams; Bachelor's Degree Engineering, Computer Science, CIS, or related field; Master's Degree Computer Science, CIS, or related field",
+          "match_score": 0.6141,
+          "matched_skills": [
+            "scala"
+          ],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2756",
+          "title": "Data Analyst (Ryan Companies US, Inc.)",
+          "job_category": "data_analyst",
+          "required_skills": "bachelor's degree in data analytics, data science or business-related field; 5+ years of Analyst experience; data visualization tools; data querying (SQL); data interpretation; Google Cloud Platform; BigQuery; Microsoft Power BI; Microsoft SQL; dashboards; PowerApps; predictive modeling",
+          "match_score": 0.5851,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2528",
+          "title": "Data Analyst (Urban Gym Group)",
+          "job_category": "data_analyst",
+          "required_skills": "3 to 5 years of experience in a data-focused role; data pipeline creation; data visualization; analytics; Advanced SQL; Azure SQL; ETL pipelines; Python; Azure Synapse Analytics; Power BI; dashboards; reports",
+          "match_score": 0.5694,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:syn_1171",
+          "title": "DevOps Engineer",
+          "job_category": "cloud_devops_engineer",
+          "required_skills": "Python; Ansible; Puppet; container; Docker; kubernetes; continuous integration; jenkins; AWS; Unix; Mysql; Nginx; distributed systems",
+          "match_score": 0.5494,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2405",
+          "title": "Data Engineer (Capgemini)",
+          "job_category": "data_engineer",
+          "required_skills": "SQL; Dimensional modeling; Query tuning; ETL orchestration; PowerBI; Python; AWS; Google Cloud; Azure; S3; IAM roles; EC2; SSIS; SSAS; AWS Glue; PySpark; RESTful APIs; JSON; PARQUET; XML; CI/CD; Swagger; OpenApi; data quality; data governance; 4-6 years experience; Bachelor's Degree in Computer Science, Information Technology, or related field",
+          "match_score": 0.5417,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        }
+      ],
+      "llm_gnn_neighborhood": [
+        {
+          "posting_id": "posting:scr_2643",
+          "title": "Data Engineer - Spark (Lowe's Companies, Inc.)",
+          "job_category": "data_engineer",
+          "required_skills": "Data Engineering; BI Engineering; Platform Engineering; Hadoop; Cloud Bigdata; Java; Scala; Python; SQL; Scripting; Teradata; Sqoop; Hive; Pig; Map Reduce; Spark; Spark Streaming; MLib; Kafka; MicroStrategy; Power BI; RDBMS; NO-SQL; Ambari; Ranger; Dashboard development; Mobile development; SDLC; ITIL; ETL; Data Warehousing; Unit testing; Functional testing; Continuous integration/continuous deployment; Source control; Data pipelines; Structured query language (SQL); Root cause analysis; Defect tracking; Incident tracking; Technical documentation; Application and integration middleware; Database technologies; 2 years experience Data, BI or Platform Engineering, Data Warehousing/ETL, or Software Engineering; 1 year experience SDLC; 2 years experience Hadoop or Cloud Bigdata; 2 years experience Hadoop, NO-SQL, RDBMS or Cloud Bigdata; 4 years experience defect or incident tracking software; 4 years experience technical documentation; 2 years experience ITIL framework; 2 years experience leading teams; Bachelor's Degree Engineering, Computer Science, CIS, or related field; Master's Degree Computer Science, CIS, or related field",
+          "match_score": 0.7255,
+          "matched_skills": [
+            "scala"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2528",
+          "title": "Data Analyst (Urban Gym Group)",
+          "job_category": "data_analyst",
+          "required_skills": "3 to 5 years of experience in a data-focused role; data pipeline creation; data visualization; analytics; Advanced SQL; Azure SQL; ETL pipelines; Python; Azure Synapse Analytics; Power BI; dashboards; reports",
+          "match_score": 0.7115,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2405",
+          "title": "Data Engineer (Capgemini)",
+          "job_category": "data_engineer",
+          "required_skills": "SQL; Dimensional modeling; Query tuning; ETL orchestration; PowerBI; Python; AWS; Google Cloud; Azure; S3; IAM roles; EC2; SSIS; SSAS; AWS Glue; PySpark; RESTful APIs; JSON; PARQUET; XML; CI/CD; Swagger; OpenApi; data quality; data governance; 4-6 years experience; Bachelor's Degree in Computer Science, Information Technology, or related field",
+          "match_score": 0.6828,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2692",
+          "title": "Data Engineer CDMX (Cinepolis Corporativo)",
+          "job_category": "data_engineer",
+          "required_skills": "Python; SQL; R; PySpark; AWS; Azure; cloud tools; programming; data processing; databases; advanced English",
+          "match_score": 0.678,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:syn_1171",
+          "title": "DevOps Engineer",
+          "job_category": "cloud_devops_engineer",
+          "required_skills": "Python; Ansible; Puppet; container; Docker; kubernetes; continuous integration; jenkins; AWS; Unix; Mysql; Nginx; distributed systems",
+          "match_score": 0.6771,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        }
+      ],
+      "gcn_knowledge_graph": [
+        {
+          "posting_id": "posting:scr_2647",
+          "title": "Junior Data Engineer (Remote, US) (Sayari)",
+          "job_category": "data_engineer",
+          "required_skills": "Python; JVM programming language (Java, Scala); SQL (Postgres); ETL pipelines; Apache Spark; Apache Airflow; cloud based environments (GCP, AWS, Azure); entity resolution; graph theory; distributed computing; Kubernetes; agile development; Scrum; Kanban",
+          "match_score": 0.9109,
+          "matched_skills": [
+            "scala"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_0478",
+          "title": "Machine Learning",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Machine Learning; software architecture; Python; JavaScript; Scala; Probability; Pandas; Apache; Spark; Java; C++; Angular",
+          "match_score": 0.908,
+          "matched_skills": [
+            "scala"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_0334",
+          "title": "Java Developer",
+          "job_category": "software_engineer",
+          "required_skills": "Java; data analysis; big data; Problem solving; Time management; dashboard; R; Python; Scala; Hadoop; SQL; XML; JavaScript; ETL; Excel; SPSS; SAS; analytical skills; attention to detail; database design; data mining",
+          "match_score": 0.906,
+          "matched_skills": [
+            "scala"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2798",
+          "title": "Data Analyst (Tech Consulting)",
+          "job_category": "data_analyst",
+          "required_skills": "1-3 years of programming experience; Python; SQL; Java; C#; C++; Scala; Hadoop; HDFS; Spark; NoSQL Databases; Hive; MongoDB; Airflow; Kafka; AWS; Azure; Dockers; Snowflake; object-oriented programming (OOP); advanced SQL techniques; Tableau; Power BI; Apache Flink; Apache Storm; DevOps; CI/CD; data security; GDPR; HIPA; Bachelor's Degree in Computer Science, Information Systems, Electrical Engineering, Mathematics, or related quantitative field",
+          "match_score": 0.905,
+          "matched_skills": [
+            "scala"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2376",
+          "title": "Data Engineer, Product Analytics (Meta)",
+          "job_category": "data_engineer",
+          "required_skills": "SQL; ETL; data modeling; Python; C++; C#; Scala; programming language; 2+ years of experience with data; Bachelor's degree in Computer Science, Computer Engineering, or relevant technical field",
+          "match_score": 0.9028,
+          "matched_skills": [
+            "scala"
+          ],
+          "method": "gcn_knowledge_graph"
+        }
+      ]
+    },
+    "student_profile": {
+      "student_name": "Ethan Lau",
+      "school": "The University of Hong Kong",
+      "program": "MSc in Data Science",
+      "study_level": "Master's (current)",
+      "courses": [
+        "COMP7404 - Data Mining and Machine Learning",
+        "COMP7302 - Database Systems and Big Data",
+        "COMP7421 - Big Data Systems and Stream Processing",
+        "COMP7603 - Distributed Systems and Cloud Computing",
+        "COMP7406 - Scalable Machine Learning",
+        "COMP7505 - Cloud Infrastructure and DevOps for Data",
+        "COMP7412 - Data Engineering and ETL Design",
+        "STAT7008 - Advanced Statistical Methods",
+        "STAT8306 - Time Series Analysis and Forecasting",
+        "COMP7408 - Information Retrieval and Large-Scale Text Processing",
+        "COMP7710 - Data Engineering Capstone Project"
+      ],
+      "skills": [
+        "Apache Spark (PySpark, Spark SQL)",
+        "Apache Kafka",
+        "Apache Flink",
+        "Hadoop HDFS",
+        "Airflow",
+        "dbt",
+        "Snowflake",
+        "Delta Lake / Parquet / Avro",
+        "Debezium (CDC)",
+        "Python (pandas, numpy)",
+        "SQL (T-SQL, PostgreSQL, MySQL)",
+        "NoSQL (MongoDB, Cassandra)",
+        "Scala",
+        "Docker & Kubernetes",
+        "AWS (EMR, S3, Glue, Lambda)",
+        "GCP (Dataflow, BigQuery)",
+        "Performance tuning & query optimization",
+        "Data modelling & dimensional design",
+        "ETL pipeline design",
+        "Git, CI/CD"
+      ],
+      "internships": [
+        "HKEX \u00101 Data Platform Intern \u00101 (Jun 2025 \u00101 Aug 2025) - built ingestion pipelines for market telemetry using Kafka and Spark Streaming",
+        "Tencent Cloud \u00101 Big Data Intern \u00101 (Jul 2024 \u00101 Sep 2024) - prototyped cost-efficient EMR clusters, implemented autoscaling and benchmarked Spark workloads",
+        "Klook \u00101 Data Infrastructure Intern \u00101 (Jun 2023 \u00101 Aug 2023) - migrated nightly ETL jobs to Airflow DAGs and refactored SQL transforms into dbt models"
+      ],
+      "projects": [
+        "Scalable Clickstream Processing (Capstone) \u00101 Designed and implemented a real-time clickstream pipeline using Kafka, Flink for sessionization, and Clickhouse for low-latency analytics; achieved sub-second processing for 15k eps",
+        "CDC-driven Data Lake Ingestion \u00101 Built a CDC pipeline with Debezium, Kafka Connect, and Spark Structured Streaming to sync transactional MySQL to Delta Lake with schema evolution handling",
+        "Cost & Performance Benchmarking of Big Data Storage \u00101 Compared Parquet, ORC and Avro on S3 with different compression codecs using Spark; produced guidance for partitioning and file sizes to cut query cost by 38%",
+        "Event-driven Recommendation PoC \u00101 Implemented a near-real-time recommendation microservice: Kafka -> Spark Streaming -> Redis for feature store -> REST service for serving recommendations",
+        "Automated Data Quality Framework \u00101 Developed Airflow DAGs with unit tests and data quality sensors (row counts, null checks, distribution drift) and integrated alerts to Slack",
+        "Warehouse Migration Plan \u00101 Led a mock migration from on-prem Postgres OLAP to Snowflake: schema translation, ETL redesign, cost estimation, and rollback strategy documented in technical playbook"
+      ],
+      "simulated_focus": "Data Science - Data Engineering and Big Data Systems"
+    }
+  },
+  {
+    "student_name": "Evelyn Ming Chan",
+    "program": "Master of Data Science",
+    "top_k": 5,
+    "recommendations": {
+      "knn_baseline": [
+        {
+          "posting_id": "posting:scr_2295",
+          "title": "Data Scientist (Paramount)",
+          "job_category": "data_scientist",
+          "required_skills": "Python; SQL; predictive modeling; market mix modeling; forecasting; statistical analysis; regression; time series analysis; a/b/multivariate testing; attribution; media mix modeling; optimization; clustering; NLP; data modeling; querying data warehouses; deep learning (DL); natural language processing (NLP); reinforcement learning (RL); Bayesian methods; EDA; Salesforce; AWS; Snowflake; Redshift; Google Cloud Platform; Big Query; Spark; R; Alteryx; ETL; Scikit Learn; Anaconda; RAPIDS; data science packages; 5+ years Python; 5+ years SQL; 5+ years statistical modeling; 1+ years advanced analytical area; 1+ years data modeling and querying data warehouses",
+          "match_score": 0.5858,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2296",
+          "title": "Machine Learning Engineer (L5) - Content & Media ML Foundations (Netflix)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Computer Vision; Graphics; Machine Learning; Generative Algorithms; embedding methods; supervised learning; unsupervised learning; deep learning architectures; high-performance inference; distributed training; training large generative models; multiple modalities (text, images, videos); feature engineering; data pipelines; model lifecycle management; Python; PyTorch; Jax; natural language processing; audio understanding; video understanding; 5 years of relevant industry experience",
+          "match_score": 0.5683,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2573",
+          "title": "Operations Data Scientist (Aspect Software)",
+          "job_category": "data_scientist",
+          "required_skills": "3+ years experience in data science roles; data manipulation; modeling; visualization; machine learning techniques; Snowflake; advanced analytics; predictive modeling; dashboards; data analysis; ML/AI techniques",
+          "match_score": 0.5467,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2756",
+          "title": "Data Analyst (Ryan Companies US, Inc.)",
+          "job_category": "data_analyst",
+          "required_skills": "bachelor's degree in data analytics, data science or business-related field; 5+ years of Analyst experience; data visualization tools; data querying (SQL); data interpretation; Google Cloud Platform; BigQuery; Microsoft Power BI; Microsoft SQL; dashboards; PowerApps; predictive modeling",
+          "match_score": 0.5442,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2461",
+          "title": "Data Analyst (V-Soft Consulting Group, Inc.)",
+          "job_category": "data_analyst",
+          "required_skills": "SQL; Python; R; Excel; Tableau; Power BI; Google Data Studio; machine learning; predictive modeling; statistical analysis; database management; ETL (Extract, Transform, Load); AWS; Google Cloud; Azure",
+          "match_score": 0.5432,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        }
+      ],
+      "llm_gnn_neighborhood": [
+        {
+          "posting_id": "posting:scr_2295",
+          "title": "Data Scientist (Paramount)",
+          "job_category": "data_scientist",
+          "required_skills": "Python; SQL; predictive modeling; market mix modeling; forecasting; statistical analysis; regression; time series analysis; a/b/multivariate testing; attribution; media mix modeling; optimization; clustering; NLP; data modeling; querying data warehouses; deep learning (DL); natural language processing (NLP); reinforcement learning (RL); Bayesian methods; EDA; Salesforce; AWS; Snowflake; Redshift; Google Cloud Platform; Big Query; Spark; R; Alteryx; ETL; Scikit Learn; Anaconda; RAPIDS; data science packages; 5+ years Python; 5+ years SQL; 5+ years statistical modeling; 1+ years advanced analytical area; 1+ years data modeling and querying data warehouses",
+          "match_score": 0.6891,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2731",
+          "title": "(masked title)",
+          "job_category": "nan",
+          "required_skills": "BS/BA in Computer Science, Mathematics, Statistics, MIS, or related; At least 5 years' experience in the data warehouse space; At least 5 years' experience in custom Extract Transform and Load (ETL)/ Extract Load and Transform (ELT) design, implementation and maintenance; At least 5 years' experience in writing SQL statements; At least 3 years' experience with Cloud based data platform technologies such as Google Big Query, or Azure/Snowflake data platform equivalent; Ability in managing and communicating data warehouse plans to internal clients",
+          "match_score": 0.6825,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_3000",
+          "title": "Data Analyst (Itaú Chile)",
+          "job_category": "data_analyst",
+          "required_skills": "SQL avanzado; Amazon QuickSight; Tableau; Power BI; Amazon Web Services; infraestructura en la nube; 2 años de experiencia como analista de datos",
+          "match_score": 0.6761,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2774",
+          "title": "Data Analyst (ActivTrak)",
+          "job_category": "data_analyst",
+          "required_skills": "SQL (advanced queries and optimization); BI tools (Tableau, Power BI w/ DAX & PowerQuery, Looker Studio, or Qlik); Python; API Integrations; Data analysis, metrics development, and cross-functional reporting; ETL and Data Warehousing; AppScripts & PowerShell; Google BigQuery; Google Cloud Platform; 2 years of experience",
+          "match_score": 0.6759,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_3072",
+          "title": "Alternance - Data Engineer H/F (mc2i)",
+          "job_category": "data_engineer",
+          "required_skills": "ETL (Talend); Python; MySQL; Jasperserver; Looker Studio (Google); API Rest; AWS; SCRUM; Jira Software; BAC+4; BAC+5",
+          "match_score": 0.675,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        }
+      ],
+      "gcn_knowledge_graph": [
+        {
+          "posting_id": "posting:scr_3039",
+          "title": "Senior Data Engineer (CSA)",
+          "job_category": "data_engineer",
+          "required_skills": "Database Administration; Database Development; Data Migration; Salesforce; Data Infrastructure; Data-as-a-Service; Data Governance; Data Quality; Business Intelligence; Machine Learning; Predictive Analytics; Data Analysis",
+          "match_score": 0.9008,
+          "matched_skills": [],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2856",
+          "title": "Analytics Scientist (Ford Motor Company)",
+          "job_category": "data_analyst",
+          "required_skills": "Graduate degree in Statistics/Biostatistics/Mathematics/Econometrics/Operations Research/Data Science or field with strong emphasis on quantitative methods and statistical modeling; Bachelor's degree in Statistics, Mathematics, Econometrics, Operations Research or related quantitative field with 3-5 years of hands-on experience in predictive modeling; logistic regression; nested logit models; maximum likelihood estimation; linear and non-linear modeling; causal inference; longitudinal analysis; time series forecasting; survival analysis; PCA; factor analysis; cluster analysis; SAS; SQL; Python; statistical analysis; predictive modeling",
+          "match_score": 0.8742,
+          "matched_skills": [],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2247",
+          "title": "Lead Data Analyst (Power BI,SQL) (Target)",
+          "job_category": "bi_analyst",
+          "required_skills": "9+ years' work experience in data analysis; SQL; R; Python; relational databases; non-relational databases; Hadoop; Hive; Spark; Domo; Adobe Analytics; Google Analytics; Excel; AB Testing; time series; S&OP planning; Forecasting models; statistical analysis; descriptive statistics; inferential statistics; calculus; mathematical logic; data wrangling; reporting; dashboarding; visualization; modeling; metadata management; data profiling; data lineage; agile ceremonies",
+          "match_score": 0.8725,
+          "matched_skills": [],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2834",
+          "title": "Analista de Dados e Produtividade Comercial (Porto Alegre/RS) (Ambev)",
+          "job_category": "data_analyst",
+          "required_skills": "Informática (Pacote Office, principalmente Excel) - nível avançado; Power BI - nível intermediário; CNH B com menos de 8 pontos na carteira",
+          "match_score": 0.8704,
+          "matched_skills": [],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2282",
+          "title": "Senior Data Analyst (Asana)",
+          "job_category": "data_analyst",
+          "required_skills": "SQL; Tableau; Looker; Google Analytics; Google Data Studio; Salesforce; Marketo; Iterable; data visualization; dashboarding; 4 or more years of experience in analytics or data related roles; Bachelor's degree in quantitative field",
+          "match_score": 0.8698,
+          "matched_skills": [],
+          "method": "gcn_knowledge_graph"
+        }
+      ]
+    },
+    "student_profile": {
+      "student_name": "Evelyn Ming Chan",
+      "school": "The University of Hong Kong",
+      "program": "Master of Data Science",
+      "study_level": "Master's (current)",
+      "courses": [
+        "COMP7404 — Advanced Machine Learning for Data Science",
+        "COMP7320 — Big Data Systems and Engineering",
+        "STAT7008 — Statistical Inference and Modeling",
+        "STAT8306 — Time Series Analysis and Forecasting",
+        "BUSI7001 — Business Analytics and Intelligence",
+        "COMP7333 — Cloud Computing for Data Analytics",
+        "COMP7102 — Optimization and Decision Analytics",
+        "INFO7105 — Data Visualization and Dashboard Design",
+        "COMP7308 — Natural Language Processing for Analytics",
+        "STAT7025 — Multivariate Analysis and Dimensionality Reduction",
+        "COMP7002 — Data Mining and Predictive Analytics",
+        "COMP7410 — Database Systems and Data Engineering",
+        "COMP7341 — ETL & Streaming Data Pipelines"
+      ],
+      "skills": [
+        "Python (pandas, NumPy, scikit-learn)",
+        "SQL (PostgreSQL, BigQuery)",
+        "PySpark / Spark SQL",
+        "Tableau",
+        "Power BI",
+        "dbt",
+        "Airflow",
+        "AWS (S3, Redshift, Glue)",
+        "GCP (BigQuery, Dataflow)",
+        "Looker",
+        "Data Warehousing & Star Schemas",
+        "A/B Testing & Experimental Design",
+        "Time Series Forecasting (ARIMA, Prophet)",
+        "Causal Inference (DiD, Propensity Score)",
+        "Model Monitoring & MLOps (Docker, CI/CD)",
+        "Excel (advanced, VBA)",
+        "R (tidyverse)",
+        "Data Visualization best practices",
+        "Git & GitHub"
+      ],
+      "internships": [
+        "HSBC — Data Analytics Intern, Retail Banking Analytics (Jun 2024\t6Aug 2024)",
+        "Lalamove — Business Intelligence Intern, APAC Operations (Jun 2023\t6Aug 2023)",
+        "Hong Kong Monetary Authority (HKMA) — Data Science Intern, Fintech Analytics (Dec 2022\t6Mar 2023)"
+      ],
+      "projects": [
+        "Sales Performance BI Dashboard (Tableau, Redshift, dbt) \t6 built automated ETL, KPI layer and executive dashboard for region-level sales insights",
+        "Customer Segmentation & CLV Modeling (Python, R, BigQuery) \t6 K-means + RFM + survival analysis to identify high-value cohorts and lifetime value predictions",
+        "Churn Prediction Pipeline (PySpark, Airflow, XGBoost) \t6 productionized model with feature store, model monitoring and daily scoring",
+        "Monthly Demand Forecasting for E-commerce (Prophet, ARIMA, LSTM) \t6 ensemble forecast with seasonal decomposition and inventory optimization recommendations",
+        "Marketplace Pricing Analytics (SQL, Looker, A/B testing) \t6 causal impact analysis and pricing experiments to inform dynamic pricing strategy",
+        "Capstone: BI Modernization on Cloud (Redshift to BigQuery migration) \t6 migrated data warehouse, re-built ETL in Dataflow, validated dashboards and achieved 40% faster query latency"
+      ],
+      "simulated_focus": "Data Science - Business Intelligence and Data Analytics"
+    }
+  },
+  {
+    "student_name": "Isabella Chan",
+    "program": "Artificial Intelligence",
+    "top_k": 5,
+    "recommendations": {
+      "knn_baseline": [
+        {
+          "posting_id": "posting:syn_1227",
+          "title": "Wordpress Developer",
+          "job_category": "software_engineer",
+          "required_skills": "web development; PHP; MySQL; net; Javascript; Linux; Html; CSS",
+          "match_score": 0.5569,
+          "matched_skills": [
+            "linux"
+          ],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_3073",
+          "title": "Stage - Data Engineer (H/F) (Safran.AI (ex Preligens))",
+          "job_category": "data_engineer",
+          "required_skills": "Python 3.10+; Apache Airflow; PostgreSQL; Parquet; S3; Docker; Nomad; Ansible; Terraform; Prometheus; Grafana; AWS; ETL; SQL; API REST; orchestration; data engineering; Bac+4/5 en Data Engineering ou Informatique",
+          "match_score": 0.5431,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2335",
+          "title": "Data Scientist (Immersum)",
+          "job_category": "data_scientist",
+          "required_skills": "AWS; Snowflake; Airflow; DBT; ML; applied stats; EDA; model validation; structured data pipelines",
+          "match_score": 0.5394,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2684",
+          "title": "Data Engineer (PwC India)",
+          "job_category": "data_engineer",
+          "required_skills": "Big Query; SQL; Python; ETL; Looker Studio; Google Sheets; BI tools; data transformation; GCP licensing; data modeling; data pipelines; data governance; Tableau; Looker; R; machine learning; predictive analytics; Google Cloud Storage; Dataflow; Pub/Sub; Big Query ML; Google Cloud Platform certification; Professional Data Engineer; 3-4 years of experience working with Google Big Query and GCP",
+          "match_score": 0.5342,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2296",
+          "title": "Machine Learning Engineer (L5) - Content & Media ML Foundations (Netflix)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Computer Vision; Graphics; Machine Learning; Generative Algorithms; embedding methods; supervised learning; unsupervised learning; deep learning architectures; high-performance inference; distributed training; training large generative models; multiple modalities (text, images, videos); feature engineering; data pipelines; model lifecycle management; Python; PyTorch; Jax; natural language processing; audio understanding; video understanding; 5 years of relevant industry experience",
+          "match_score": 0.5292,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "knn_baseline"
+        }
+      ],
+      "llm_gnn_neighborhood": [
+        {
+          "posting_id": "posting:scr_3073",
+          "title": "Stage - Data Engineer (H/F) (Safran.AI (ex Preligens))",
+          "job_category": "data_engineer",
+          "required_skills": "Python 3.10+; Apache Airflow; PostgreSQL; Parquet; S3; Docker; Nomad; Ansible; Terraform; Prometheus; Grafana; AWS; ETL; SQL; API REST; orchestration; data engineering; Bac+4/5 en Data Engineering ou Informatique",
+          "match_score": 0.6962,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2296",
+          "title": "Machine Learning Engineer (L5) - Content & Media ML Foundations (Netflix)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Computer Vision; Graphics; Machine Learning; Generative Algorithms; embedding methods; supervised learning; unsupervised learning; deep learning architectures; high-performance inference; distributed training; training large generative models; multiple modalities (text, images, videos); feature engineering; data pipelines; model lifecycle management; Python; PyTorch; Jax; natural language processing; audio understanding; video understanding; 5 years of relevant industry experience",
+          "match_score": 0.6626,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2619",
+          "title": "AI/ML Engineer (TechHeads)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Python; TensorFlow; PyTorch; time-series forecasting; anomaly detection; multivariate data analysis; GCP; Vertex AI; BigQuery; Cloud Run; Cloud Functions; RESTful APIs; scalability; production-ready AI systems; Graph Neural Networks; Transformer architectures; OSS/BSS systems; RAN data; financial trade surveillance; Docker; GitHub Actions; CI/CD pipelines",
+          "match_score": 0.6442,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2684",
+          "title": "Data Engineer (PwC India)",
+          "job_category": "data_engineer",
+          "required_skills": "Big Query; SQL; Python; ETL; Looker Studio; Google Sheets; BI tools; data transformation; GCP licensing; data modeling; data pipelines; data governance; Tableau; Looker; R; machine learning; predictive analytics; Google Cloud Storage; Dataflow; Pub/Sub; Big Query ML; Google Cloud Platform certification; Professional Data Engineer; 3-4 years of experience working with Google Big Query and GCP",
+          "match_score": 0.6395,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_3013",
+          "title": "Machine Learning Engineer (Ascendion)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Python; scikit-learn; PyTorch; TensorFlow; Docker; REST APIs; FastAPI; Flask; microservice architecture; API design; ML Ops; Databricks; Microsoft Azure; Azure ML; Azure DevOps; Azure Data Lake; CI/CD pipelines; containerization; Kubernetes; 5+ years of experience in machine learning engineering or related field",
+          "match_score": 0.6336,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        }
+      ],
+      "gcn_knowledge_graph": [
+        {
+          "posting_id": "posting:scr_2856",
+          "title": "Analytics Scientist (Ford Motor Company)",
+          "job_category": "data_analyst",
+          "required_skills": "Graduate degree in Statistics/Biostatistics/Mathematics/Econometrics/Operations Research/Data Science or field with strong emphasis on quantitative methods and statistical modeling; Bachelor's degree in Statistics, Mathematics, Econometrics, Operations Research or related quantitative field with 3-5 years of hands-on experience in predictive modeling; logistic regression; nested logit models; maximum likelihood estimation; linear and non-linear modeling; causal inference; longitudinal analysis; time series forecasting; survival analysis; PCA; factor analysis; cluster analysis; SAS; SQL; Python; statistical analysis; predictive modeling",
+          "match_score": 1.0297,
+          "matched_skills": [
+            "linux",
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2299",
+          "title": "Data Scientist (Elder Research)",
+          "job_category": "data_scientist",
+          "required_skills": "Python; R; SQL; git; svn; Mercurial; 1+ years of experience in data science, data analytics, or a related technical field; pair programming; code reviews; containerization; venv; conda; Natural Language Processing (NLP); advanced text mining; graph analytics; network analysis; R Shiny; Databricks; AWS; Azure; Power BI; Tableau; bash; CRISP-DM",
+          "match_score": 1.0077,
+          "matched_skills": [
+            "linux",
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_0579",
+          "title": "Machine Learning",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Machine Learning; mobile applications; communication skills; SQL; R; Python; Linux; AWS; Redshift; S3; Tableau; Looker",
+          "match_score": 0.9975,
+          "matched_skills": [
+            "linux",
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2860",
+          "title": "ML Data Linguist, Alexa AI (Amazon)",
+          "job_category": "data_analyst",
+          "required_skills": "Experience working with written language data; annotation; data markup; Professional English language proficiency; Microsoft Office (Word, Excel, Access); Bachelor's degree in Linguistics or Computational Linguistics; semantics; Unix terminal; command line tools; Python scripting; data manipulation",
+          "match_score": 0.9868,
+          "matched_skills": [
+            "linux",
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2861",
+          "title": "Data Scientist, Load Forecasting (NRG Energy)",
+          "job_category": "data_scientist",
+          "required_skills": "Python (Pandas, Statsmodels, Scikit-learn); SQL; R; Stata; Matlab; SAS; Itron's Metrix suite; regression; ARIMA; neural networks; machine learning; statistical models; time-series forecasting; Git; Databricks; Linux; two years of highly relevant experience; Bachelor's degree in quantitative discipline; graduate degree; Matrix algebra",
+          "match_score": 0.9734,
+          "matched_skills": [
+            "linux",
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        }
+      ]
+    },
+    "student_profile": {
+      "student_name": "Isabella Chan",
+      "school": "The University of Hong Kong",
+      "program": "Artificial Intelligence",
+      "study_level": "Master's (current)",
+      "courses": [
+        "COMP7404 - Deep Learning for AI",
+        "COMP7720 - Natural Language Processing with Transformers",
+        "COMP7310 - Machine Learning",
+        "COMP7398 - Large Language Model Applications and Deployment",
+        "COMP7605 - Scalable Machine Learning Systems",
+        "COMP7308 - Probabilistic Graphical Models",
+        "COMP7800 - Ethics and Governance of AI",
+        "DATA7201 - Data Engineering and Pipelines",
+        "STAT7008 - Statistical Learning and Inference",
+        "STAT8306 - Advanced Statistical Methods for Machine Learning",
+        "COMP7999 - AI Capstone Project (NLP Track)",
+        "COMP7412 - Representation Learning & Transfer Learning"
+      ],
+      "skills": [
+        "Python",
+        "PyTorch",
+        "Hugging Face Transformers",
+        "TensorFlow",
+        "JAX",
+        "spaCy",
+        "NLTK",
+        "LangChain",
+        "Prompt engineering",
+        "Fine-tuning (SFT, LoRA, Adapters)",
+        "RLHF basics",
+        "DeepSpeed / Accelerate",
+        "ONNX & model quantization",
+        "Retrieval-Augmented Generation (RAG)",
+        "Vector databases (Milvus, FAISS, Pinecone)",
+        "SQL",
+        "Docker",
+        "Kubernetes",
+        "FastAPI",
+        "Git",
+        "Linux",
+        "Evaluation metrics (BLEU, ROUGE, ChrF, BERTScore)"
+      ],
+      "internships": [
+        "HKU Centre for AI Research — Research Assistant (NLP & LLM pipelines), Jan 2025–Present",
+        "ByteDance (Hong Kong) — NLP Research Intern (dialogue systems & evaluation), Jun 2024–Aug 2024",
+        "Manulife Asia — AI/ML Intern (document understanding, RAG for claims automation), Jun 2023–Aug 2023"
+      ],
+      "projects": [
+        "Cantonese Conversational Assistant — built a RAG pipeline combining Cantonese ASR, custom retriever on local knowledge base, and fine-tuned LLaMA-2 with LoRA for colloquial reply generation; deployed via FastAPI and Docker",
+        "Legal Document RAG for SMEs — created end-to-end system: OCR preprocessing, dense retrieval (FAISS), LLM summarization + QA with retrieval scoring and automated citation (evaluation on precision/faithfulness)",
+        "Efficient LLM Inference on Edge — experimented with quantization + ONNX export + DeepSpeed inference to run a 7B model on a single GPU with latency profiling and cost analysis",
+        "Dialogue Safety Fine-tuning — curated bilingual (EN/zh-HK) safety dataset, implemented safety filters and SFT+RLHF pipeline to reduce harmful responses (A/B evaluation)",
+        "Capstone: Domain-adaptive LLM for Clinical Notes — transferred general LLM to clinical-note style using continual pretraining and LoRA; achieved improved clinical entity extraction and note templating accuracy"
+      ],
+      "simulated_focus": "Artificial Intelligence - Natural Language Processing and LLM Applications"
+    }
+  },
+  {
+    "student_name": "Adrian Ming-Hei Lee",
+    "program": "Master of Science in Computer Science (Artificial Intelligence specialization)",
+    "top_k": 5,
+    "recommendations": {
+      "knn_baseline": [
+        {
+          "posting_id": "posting:scr_2296",
+          "title": "Machine Learning Engineer (L5) - Content & Media ML Foundations (Netflix)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Computer Vision; Graphics; Machine Learning; Generative Algorithms; embedding methods; supervised learning; unsupervised learning; deep learning architectures; high-performance inference; distributed training; training large generative models; multiple modalities (text, images, videos); feature engineering; data pipelines; model lifecycle management; Python; PyTorch; Jax; natural language processing; audio understanding; video understanding; 5 years of relevant industry experience",
+          "match_score": 0.5786,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2684",
+          "title": "Data Engineer (PwC India)",
+          "job_category": "data_engineer",
+          "required_skills": "Big Query; SQL; Python; ETL; Looker Studio; Google Sheets; BI tools; data transformation; GCP licensing; data modeling; data pipelines; data governance; Tableau; Looker; R; machine learning; predictive analytics; Google Cloud Storage; Dataflow; Pub/Sub; Big Query ML; Google Cloud Platform certification; Professional Data Engineer; 3-4 years of experience working with Google Big Query and GCP",
+          "match_score": 0.5727,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:syn_0444",
+          "title": "Backend Developer",
+          "job_category": "software_engineer",
+          "required_skills": "Node.js; NoSQL; MongoDB; Cassandra; DynamoDB; Redis; REST APIs; Caching; AWS; Google Cloud; Azure; Jenkins; Docker; Kubernetes",
+          "match_score": 0.5665,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2335",
+          "title": "Data Scientist (Immersum)",
+          "job_category": "data_scientist",
+          "required_skills": "AWS; Snowflake; Airflow; DBT; ML; applied stats; EDA; model validation; structured data pipelines",
+          "match_score": 0.5505,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2513",
+          "title": "ICICI Securities - Data Analyst - SQL/Python (ICICIDirect)",
+          "job_category": "data_analyst",
+          "required_skills": "Python; SQL; Tableau; Power BI; Looker; data visualization; predictive analytics models; classification; regression; clustering; ML algorithms; EDA; exploratory data analysis; AWS; Azure; data pipelines; machine learning services; Bachelor's degree; Master's degree; Computer Science; Statistics; Mathematics; Data Science",
+          "match_score": 0.5365,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "knn_baseline"
+        }
+      ],
+      "llm_gnn_neighborhood": [
+        {
+          "posting_id": "posting:scr_2296",
+          "title": "Machine Learning Engineer (L5) - Content & Media ML Foundations (Netflix)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Computer Vision; Graphics; Machine Learning; Generative Algorithms; embedding methods; supervised learning; unsupervised learning; deep learning architectures; high-performance inference; distributed training; training large generative models; multiple modalities (text, images, videos); feature engineering; data pipelines; model lifecycle management; Python; PyTorch; Jax; natural language processing; audio understanding; video understanding; 5 years of relevant industry experience",
+          "match_score": 0.7118,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2332",
+          "title": "Machine Learning Engineer (Recro)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "5 to 8 years of hands-on experience in MLops, model development, and deployment; Python; TensorFlow; PyTorch; ML frameworks; Kubeflow; MLflow; TFX; MLops tools; AWS; GCP; Azure; cloud platforms; Docker; Kubernetes; containerization; model versioning; continuous integration; model monitoring; Apache Spark; Airflow; data pipelines; data processing frameworks; deep learning; computer vision; DevOps; CI/CD pipelines; GitLab; Jenkins; Master's or PhD degree in Computer Science, Data Science, Machine Learning, or related field",
+          "match_score": 0.6455,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2892",
+          "title": "AI/Machine Learning Developer (Expansion)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Minimum 3 years of professional software development experience; At least 1 year of hands-on experience in AI/ML development; Python; TensorFlow; PyTorch; large language models (LLMs); deploying models in cloud environments; AWS; Google Cloud; Azure; JavaScript frameworks; Node.js; Express.js; React; MLOps; vector databases",
+          "match_score": 0.6363,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_3015",
+          "title": "Data Scientist (The Value Maximizer)",
+          "job_category": "data_scientist",
+          "required_skills": "machine learning; deep learning; Generative AI; LLMs; diffusion models; multimodal models; NLP; computer vision; TensorFlow; PyTorch; scikit-learn; MLflow; Kubernetes; Python; SQL; Hugging Face; Transformers; CNNs; RNNs; GANs; VAEs; AWS; GCP; Azure; Docker; Kubeflow; Airflow; data structures; algorithms; software design; 7+ years experience; Master's or PhD in Computer Science, Machine Learning, Statistics, Applied Mathematics, or related field",
+          "match_score": 0.6358,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2684",
+          "title": "Data Engineer (PwC India)",
+          "job_category": "data_engineer",
+          "required_skills": "Big Query; SQL; Python; ETL; Looker Studio; Google Sheets; BI tools; data transformation; GCP licensing; data modeling; data pipelines; data governance; Tableau; Looker; R; machine learning; predictive analytics; Google Cloud Storage; Dataflow; Pub/Sub; Big Query ML; Google Cloud Platform certification; Professional Data Engineer; 3-4 years of experience working with Google Big Query and GCP",
+          "match_score": 0.6318,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        }
+      ],
+      "gcn_knowledge_graph": [
+        {
+          "posting_id": "posting:scr_2856",
+          "title": "Analytics Scientist (Ford Motor Company)",
+          "job_category": "data_analyst",
+          "required_skills": "Graduate degree in Statistics/Biostatistics/Mathematics/Econometrics/Operations Research/Data Science or field with strong emphasis on quantitative methods and statistical modeling; Bachelor's degree in Statistics, Mathematics, Econometrics, Operations Research or related quantitative field with 3-5 years of hands-on experience in predictive modeling; logistic regression; nested logit models; maximum likelihood estimation; linear and non-linear modeling; causal inference; longitudinal analysis; time series forecasting; survival analysis; PCA; factor analysis; cluster analysis; SAS; SQL; Python; statistical analysis; predictive modeling",
+          "match_score": 1.0341,
+          "matched_skills": [
+            "linux",
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_0579",
+          "title": "Machine Learning",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Machine Learning; mobile applications; communication skills; SQL; R; Python; Linux; AWS; Redshift; S3; Tableau; Looker",
+          "match_score": 1.0085,
+          "matched_skills": [
+            "linux",
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2299",
+          "title": "Data Scientist (Elder Research)",
+          "job_category": "data_scientist",
+          "required_skills": "Python; R; SQL; git; svn; Mercurial; 1+ years of experience in data science, data analytics, or a related technical field; pair programming; code reviews; containerization; venv; conda; Natural Language Processing (NLP); advanced text mining; graph analytics; network analysis; R Shiny; Databricks; AWS; Azure; Power BI; Tableau; bash; CRISP-DM",
+          "match_score": 1.0057,
+          "matched_skills": [
+            "linux",
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_2086",
+          "title": "Machine Learning",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Machine Learning; C++; Python; deep learning; TensorFlow; Linux; CNN; LSTM; probability; data cleaning; feature engineering",
+          "match_score": 0.9922,
+          "matched_skills": [
+            "linux",
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2860",
+          "title": "ML Data Linguist, Alexa AI (Amazon)",
+          "job_category": "data_analyst",
+          "required_skills": "Experience working with written language data; annotation; data markup; Professional English language proficiency; Microsoft Office (Word, Excel, Access); Bachelor's degree in Linguistics or Computational Linguistics; semantics; Unix terminal; command line tools; Python scripting; data manipulation",
+          "match_score": 0.9861,
+          "matched_skills": [
+            "linux",
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        }
+      ]
+    },
+    "student_profile": {
+      "student_name": "Adrian Ming-Hei Lee",
+      "school": "The University of Hong Kong",
+      "program": "Master of Science in Computer Science (Artificial Intelligence specialization)",
+      "study_level": "Master's (current)",
+      "courses": [
+        "COMP7404 Advanced Computer Vision",
+        "COMP7308 Deep Learning and Neural Networks",
+        "COMP7406 Image Processing and Analysis",
+        "COMP7410 Machine Learning Systems",
+        "COMP7502 Optimization for Machine Learning",
+        "COMP7312 Probabilistic Graphical Models",
+        "COMP7320 Computer Vision Project",
+        "COMP7601 Big Data Systems and Engineering",
+        "COMP7304 Reinforcement Learning",
+        "STAT7008 Bayesian Inference for Data Science",
+        "COMP7103 Algorithms and Data Structures",
+        "COMP7331 Visual Recognition and Segmentation"
+      ],
+      "skills": [
+        "Python",
+        "PyTorch",
+        "TensorFlow",
+        "Detectron2",
+        "OpenCV",
+        "CUDA / cuDNN",
+        "ONNX",
+        "TorchServe",
+        "MMDetection / MMSegmentation",
+        "Vision Transformers (ViT)",
+        "Convolutional Neural Networks (ResNet, EfficientNet)",
+        "Data augmentation (albumentations)",
+        "Model pruning & quantization",
+        "Transfer learning",
+        "Evaluation metrics (mAP, IoU, F1, AP50)",
+        "Docker",
+        "AWS (S3, EC2, SageMaker)",
+        "GCP (Vertex AI)",
+        "SQL",
+        "Git",
+        "MLflow",
+        "Linux"
+      ],
+      "internships": [
+        "SenseTime Research — Computer Vision Intern (Jun 2025\u0013Aug 2025): developed multi-scale object detectors for low-light surveillance, improved mAP by 6% on in-house dataset",
+        "DJI — Perception Intern (Sep 2024\u0013Dec 2024): optimized monocular depth estimation pipeline for on-board inference on Jetson Xavier NX, reduced latency by 45%",
+        "HKU Department of Computer Science — Research Assistant (Vision & Deep Learning) (Jan 2024\u0013May 2025): led dataset curation and training for aerial imagery segmentation for urban mapping"
+      ],
+      "projects": [
+        "AerialSeg: Hierarchical Semantic Segmentation for High-Resolution Aerial Imagery — developed a multi-scale UNet + transformer fusion; achieved 78% mIoU on custom UAV dataset; tools: PyTorch, albumentations, MMSegmentation",
+        "EdgePose: Real-Time Human Pose Estimation on Edge Devices — compressed HRNet via pruning + quantization, deployed with TensorRT on Jetson Nano; 30 FPS with 1.8x speedup",
+        "DepthFormer: Monocular Depth Estimation with Attention-augmented Decoder — combined ViT encoder with convolutional decoder; improved RMSE by 12% over baseline on KITTI subset",
+        "Low-Light Object Detection — trained detector with synthetic noise augmentation and contrast-aware loss; +6% mAP under night conditions; integrated with Detectron2",
+        "Capstone: Domain-Adaptive Object Detector for Construction Sites — unsupervised domain adaptation using self-training and consistency loss; reduced false positives in cross-domain tests by 22%",
+        "Model Serving Pipeline for Vision Models — built CI/CD for model training, validation, and deployment using Docker, MLflow, TorchServe and AWS S3; automated A/B evaluation"
+      ],
+      "simulated_focus": "Artificial Intelligence - Computer Vision and Deep Learning"
+    }
+  },
+  {
+    "student_name": "Ethan Wai-Lun Lau",
+    "program": "Master of Science in Artificial Intelligence",
+    "top_k": 5,
+    "recommendations": {
+      "knn_baseline": [
+        {
+          "posting_id": "posting:scr_2786",
+          "title": "Data Analyst II (Pyramid Consulting, Inc)",
+          "job_category": "data_analyst",
+          "required_skills": "AWS Services; Data Mapping Experience; Data Design Experience; SQL Server; Oracle Databases; SQL Server Analysis Services (SSAS); Power BI; SSRS; Four (4) or more years designing, building, and maintaining enterprise-scale databases; Four (4) or more years of experience in data warehouse architecture; Four (4) or more years in Both SQL Server and Oracle Databases; Two (2) or more years SQL Server Analysis Services (SSAS); Excellent customer service, requirements gathering, and data analysis skills; Excellent analytical abilities and documentation skills; Proficient in handling both real-time and batch data processing tasks; Proficient in Advanced features of Microsoft Excel; PostGres; Redshift databases in AWS; REST APIs using Glue and/or Lambdas; AWS experience using one or more of the associated services - S3, EMR, Glue Jobs, Lambda, Aurora, CloudWatch; Python; NodeJS; Workflow Automation; Experience transitioning on premise platforms into cloud-based platforms; Kafka/Messaging preferably Confluent Kafka; Event Driven Architecture",
+          "match_score": 0.5717,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2567",
+          "title": "Machine Learning Engineer (L4/5) - Studio Media Algorithms (Netflix)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "machine learning (ML); computer vision (CV); graphics; OO programming (Python, Java, or C++); ML, CV, and/or graphics pipelines; large-scale distributed data processing systems; cloud infrastructure; generative models; Diffusion models; ComfyUI; end-to-end multimedia systems and algorithms; deep learning frameworks (PyTorch, Tensorflow); computer graphics and VFX tools; game engines (Unreal Engine, Unity, Maya, Nuke)",
+          "match_score": 0.5707,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:syn_1227",
+          "title": "Wordpress Developer",
+          "job_category": "software_engineer",
+          "required_skills": "web development; PHP; MySQL; net; Javascript; Linux; Html; CSS",
+          "match_score": 0.5689,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2643",
+          "title": "Data Engineer - Spark (Lowe's Companies, Inc.)",
+          "job_category": "data_engineer",
+          "required_skills": "Data Engineering; BI Engineering; Platform Engineering; Hadoop; Cloud Bigdata; Java; Scala; Python; SQL; Scripting; Teradata; Sqoop; Hive; Pig; Map Reduce; Spark; Spark Streaming; MLib; Kafka; MicroStrategy; Power BI; RDBMS; NO-SQL; Ambari; Ranger; Dashboard development; Mobile development; SDLC; ITIL; ETL; Data Warehousing; Unit testing; Functional testing; Continuous integration/continuous deployment; Source control; Data pipelines; Structured query language (SQL); Root cause analysis; Defect tracking; Incident tracking; Technical documentation; Application and integration middleware; Database technologies; 2 years experience Data, BI or Platform Engineering, Data Warehousing/ETL, or Software Engineering; 1 year experience SDLC; 2 years experience Hadoop or Cloud Bigdata; 2 years experience Hadoop, NO-SQL, RDBMS or Cloud Bigdata; 4 years experience defect or incident tracking software; 4 years experience technical documentation; 2 years experience ITIL framework; 2 years experience leading teams; Bachelor's Degree Engineering, Computer Science, CIS, or related field; Master's Degree Computer Science, CIS, or related field",
+          "match_score": 0.5673,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2864",
+          "title": "Data Scientist (OpenArc, LLC.)",
+          "job_category": "data_scientist",
+          "required_skills": "Python; SQL; machine learning algorithms; gradient-boosted machines; neural networks; statistical analysis; quantitative analytics; forecasting/predictive analytics; multivariate testing; optimization algorithms; NLP frameworks; spaCy; fasttext; BERT; big data frameworks; HDFS; Spark; AWS; Git; agile; scrum; U.S. security clearance",
+          "match_score": 0.5671,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "knn_baseline"
+        }
+      ],
+      "llm_gnn_neighborhood": [
+        {
+          "posting_id": "posting:scr_2864",
+          "title": "Data Scientist (OpenArc, LLC.)",
+          "job_category": "data_scientist",
+          "required_skills": "Python; SQL; machine learning algorithms; gradient-boosted machines; neural networks; statistical analysis; quantitative analytics; forecasting/predictive analytics; multivariate testing; optimization algorithms; NLP frameworks; spaCy; fasttext; BERT; big data frameworks; HDFS; Spark; AWS; Git; agile; scrum; U.S. security clearance",
+          "match_score": 0.6681,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2786",
+          "title": "Data Analyst II (Pyramid Consulting, Inc)",
+          "job_category": "data_analyst",
+          "required_skills": "AWS Services; Data Mapping Experience; Data Design Experience; SQL Server; Oracle Databases; SQL Server Analysis Services (SSAS); Power BI; SSRS; Four (4) or more years designing, building, and maintaining enterprise-scale databases; Four (4) or more years of experience in data warehouse architecture; Four (4) or more years in Both SQL Server and Oracle Databases; Two (2) or more years SQL Server Analysis Services (SSAS); Excellent customer service, requirements gathering, and data analysis skills; Excellent analytical abilities and documentation skills; Proficient in handling both real-time and batch data processing tasks; Proficient in Advanced features of Microsoft Excel; PostGres; Redshift databases in AWS; REST APIs using Glue and/or Lambdas; AWS experience using one or more of the associated services - S3, EMR, Glue Jobs, Lambda, Aurora, CloudWatch; Python; NodeJS; Workflow Automation; Experience transitioning on premise platforms into cloud-based platforms; Kafka/Messaging preferably Confluent Kafka; Event Driven Architecture",
+          "match_score": 0.6538,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2405",
+          "title": "Data Engineer (Capgemini)",
+          "job_category": "data_engineer",
+          "required_skills": "SQL; Dimensional modeling; Query tuning; ETL orchestration; PowerBI; Python; AWS; Google Cloud; Azure; S3; IAM roles; EC2; SSIS; SSAS; AWS Glue; PySpark; RESTful APIs; JSON; PARQUET; XML; CI/CD; Swagger; OpenApi; data quality; data governance; 4-6 years experience; Bachelor's Degree in Computer Science, Information Technology, or related field",
+          "match_score": 0.6501,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_3013",
+          "title": "Machine Learning Engineer (Ascendion)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Python; scikit-learn; PyTorch; TensorFlow; Docker; REST APIs; FastAPI; Flask; microservice architecture; API design; ML Ops; Databricks; Microsoft Azure; Azure ML; Azure DevOps; Azure Data Lake; CI/CD pipelines; containerization; Kubernetes; 5+ years of experience in machine learning engineering or related field",
+          "match_score": 0.6493,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2567",
+          "title": "Machine Learning Engineer (L4/5) - Studio Media Algorithms (Netflix)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "machine learning (ML); computer vision (CV); graphics; OO programming (Python, Java, or C++); ML, CV, and/or graphics pipelines; large-scale distributed data processing systems; cloud infrastructure; generative models; Diffusion models; ComfyUI; end-to-end multimedia systems and algorithms; deep learning frameworks (PyTorch, Tensorflow); computer graphics and VFX tools; game engines (Unreal Engine, Unity, Maya, Nuke)",
+          "match_score": 0.646,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "llm_gnn_neighborhood"
+        }
+      ],
+      "gcn_knowledge_graph": [
+        {
+          "posting_id": "posting:scr_2593",
+          "title": "Data Scientist (TechOp Solutions International)",
+          "job_category": "data_scientist",
+          "required_skills": "Python programming; graph traversal languages such as Gremlin, Cypher, or GraphML; network analytics including centrality, community detection, link prediction, pattern recognition, blockchain analytics; SQL or other relational database query; graph-structured data and analytics; Natural Language Processing (NLP) techniques; financial and banking data analytics; blockchain architecture and cryptocurrency data analytics; GPS technology; cloud platforms specifically Amazon Web Services (AWS); machine learning algorithms; cybersecurity analytics; 1-3 years of experience in a similar role; Active Top Secret Clearance",
+          "match_score": 0.964,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2567",
+          "title": "Machine Learning Engineer (L4/5) - Studio Media Algorithms (Netflix)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "machine learning (ML); computer vision (CV); graphics; OO programming (Python, Java, or C++); ML, CV, and/or graphics pipelines; large-scale distributed data processing systems; cloud infrastructure; generative models; Diffusion models; ComfyUI; end-to-end multimedia systems and algorithms; deep learning frameworks (PyTorch, Tensorflow); computer graphics and VFX tools; game engines (Unreal Engine, Unity, Maya, Nuke)",
+          "match_score": 0.9458,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_1753",
+          "title": "Machine Learning",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Machine Learning; SQL; MySQL; R; SPSS; SAS; C++; Python; Java; communication skills; problem-solving; malware; data analysis",
+          "match_score": 0.9437,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_1717",
+          "title": "Machine Learning",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Machine Learning; test automation; Python; SQL; network protocols; Scala; network data",
+          "match_score": 0.9204,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2972",
+          "title": "GlaxoSmithKline LLC - Principal Programmer (GSK)",
+          "job_category": "software_engineer",
+          "required_skills": "SAS; R; Python; R/Tidyverse programming; SAS programming; Script/macro code development; GxP; ICH requirements; Metadata Specifications/Derivations; R-Shiny; Python; JMP; SAS/GRAPH; SAS Output Delivery System; 5 years of post-baccalaureate experience; Bachelor's degree in Biotechnology or related field",
+          "match_score": 0.9168,
+          "matched_skills": [
+            "python"
+          ],
+          "method": "gcn_knowledge_graph"
+        }
+      ]
+    },
+    "student_profile": {
+      "student_name": "Ethan Wai-Lun Lau",
+      "school": "The University of Hong Kong",
+      "program": "Master of Science in Artificial Intelligence",
+      "study_level": "Master's (current)",
+      "courses": [
+        "COMP7404 - Advanced Machine Learning",
+        "COMP7415 - Deep Learning Systems",
+        "COMP7810 - MLOps and Model Lifecycle Management",
+        "COMP7703 - Software Engineering for AI",
+        "COMP7604 - Cloud-Native & Distributed Systems",
+        "COMP7321 - Natural Language Understanding",
+        "COMP7502 - Reinforcement Learning and Decision Making",
+        "STAT7008 - Statistical Learning and Data Analysis",
+        "COMP7421 - Probabilistic Graphical Models",
+        "COMP7680 - Scalable Data Processing and Big Data Analytics",
+        "COMP7790 - Model Interpretability, Fairness and Responsible AI"
+      ],
+      "skills": [
+        "Python",
+        "PyTorch",
+        "TensorFlow",
+        "JAX",
+        "Docker",
+        "Kubernetes",
+        "MLflow",
+        "Kubeflow",
+        "TFX",
+        "Triton Inference Server",
+        "TorchServe",
+        "ONNX",
+        "FastAPI",
+        "REST/gRPC",
+        "AWS (SageMaker, EKS, S3)",
+        "GCP (AI Platform, GKE)",
+        "CI/CD (GitHub Actions, Jenkins)",
+        "Kafka",
+        "Spark Streaming",
+        "Prometheus & Grafana",
+        "model monitoring & drift detection",
+        "quantization & pruning",
+        "distributed training (Horovod, DeepSpeed)",
+        "SQL & NoSQL (Postgres, MongoDB)",
+        "Git",
+        "Linux/bash"
+      ],
+      "internships": [
+        "MLOps Engineer Intern — WeLab Bank (AI Infrastructure Team) (Jun 2025\u0003Aug 2025)",
+        "Machine Learning Engineer Intern — HSBC Global Technology (Model Serving & Monitoring) (Jun 2024\u0003Sep 2024)",
+        "Research Intern — HKU Department of Computer Science, ML Systems Lab (Jan 2025\u0003May 2025)"
+      ],
+      "projects": [
+        "Kubernetes-based LLM Serving Platform: deployed multi-model inference stack using Triton, KFServing, auto-scaling policies, request batching and GPU pooling to reduce cost by 45% on GKE",
+        "Continuous Training & CI/CD for Fraud Model: end-to-end pipeline with MLflow, TFX, Airflow DAGs, automated validation, model registry and canary rollout to production",
+        "Edge Model Compression Toolkit: implemented quantization-aware training and ONNX runtime int8 conversion; deployed compressed vision models on ARM devices with 3x inference speedup",
+        "Real-time Anomaly Detection Pipeline for Payments: built Spark Structured Streaming + Kafka ingestion, online feature store, low-latency model scoring and dashboarding with Grafana/Prometheus",
+        "Capstone: MLOps for Multimodal Customer Support Assistant: integrated image+text model training, automated retraining triggers on data drift, A/B testing framework and SLA-aware autoscaling",
+        "Distributed Training Resilience Suite: benchmarked and implemented checkpointing and spot-instance recovery using DeepSpeed & Horovod on multi-GPU clusters; reduced interrupt recovery time by 60%"
+      ],
+      "simulated_focus": "Artificial Intelligence - Machine Learning Engineering and MLOps"
+    }
+  },
+  {
+    "student_name": "Adrian Ka-wai Chan",
+    "program": "Master of Statistics (Quantitative Finance & Risk Analytics specialization)",
+    "top_k": 5,
+    "recommendations": {
+      "knn_baseline": [
+        {
+          "posting_id": "posting:scr_2295",
+          "title": "Data Scientist (Paramount)",
+          "job_category": "data_scientist",
+          "required_skills": "Python; SQL; predictive modeling; market mix modeling; forecasting; statistical analysis; regression; time series analysis; a/b/multivariate testing; attribution; media mix modeling; optimization; clustering; NLP; data modeling; querying data warehouses; deep learning (DL); natural language processing (NLP); reinforcement learning (RL); Bayesian methods; EDA; Salesforce; AWS; Snowflake; Redshift; Google Cloud Platform; Big Query; Spark; R; Alteryx; ETL; Scikit Learn; Anaconda; RAPIDS; data science packages; 5+ years Python; 5+ years SQL; 5+ years statistical modeling; 1+ years advanced analytical area; 1+ years data modeling and querying data warehouses",
+          "match_score": 0.5454,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2941",
+          "title": "Engagement and Events Coordinator (Minted)",
+          "job_category": "nan",
+          "required_skills": "1-3 years of relevant experience; communications; event coordination; marketing; customer service; email marketing tools; customer support tools; CRM tools",
+          "match_score": 0.5362,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2296",
+          "title": "Machine Learning Engineer (L5) - Content & Media ML Foundations (Netflix)",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Computer Vision; Graphics; Machine Learning; Generative Algorithms; embedding methods; supervised learning; unsupervised learning; deep learning architectures; high-performance inference; distributed training; training large generative models; multiple modalities (text, images, videos); feature engineering; data pipelines; model lifecycle management; Python; PyTorch; Jax; natural language processing; audio understanding; video understanding; 5 years of relevant industry experience",
+          "match_score": 0.5347,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2744",
+          "title": "(masked title)",
+          "job_category": "data_scientist",
+          "required_skills": "4+ years of experience working as a data scientist or equivalent role; Master's or Ph.D. in Computer Science, Statistics, Data Science, Mathematics, or a related field; Azure; AWS; Google Cloud; Python; R; C#; Java; SQL; Scala; Julia; Artificial Intelligence; Machine Learning; Deep Learning; data extraction, transformation, and loading; data visualization; data reporting; Agile environment",
+          "match_score": 0.5309,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2774",
+          "title": "Data Analyst (ActivTrak)",
+          "job_category": "data_analyst",
+          "required_skills": "SQL (advanced queries and optimization); BI tools (Tableau, Power BI w/ DAX & PowerQuery, Looker Studio, or Qlik); Python; API Integrations; Data analysis, metrics development, and cross-functional reporting; ETL and Data Warehousing; AppScripts & PowerShell; Google BigQuery; Google Cloud Platform; 2 years of experience",
+          "match_score": 0.527,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        }
+      ],
+      "llm_gnn_neighborhood": [
+        {
+          "posting_id": "posting:scr_2774",
+          "title": "Data Analyst (ActivTrak)",
+          "job_category": "data_analyst",
+          "required_skills": "SQL (advanced queries and optimization); BI tools (Tableau, Power BI w/ DAX & PowerQuery, Looker Studio, or Qlik); Python; API Integrations; Data analysis, metrics development, and cross-functional reporting; ETL and Data Warehousing; AppScripts & PowerShell; Google BigQuery; Google Cloud Platform; 2 years of experience",
+          "match_score": 0.6392,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2295",
+          "title": "Data Scientist (Paramount)",
+          "job_category": "data_scientist",
+          "required_skills": "Python; SQL; predictive modeling; market mix modeling; forecasting; statistical analysis; regression; time series analysis; a/b/multivariate testing; attribution; media mix modeling; optimization; clustering; NLP; data modeling; querying data warehouses; deep learning (DL); natural language processing (NLP); reinforcement learning (RL); Bayesian methods; EDA; Salesforce; AWS; Snowflake; Redshift; Google Cloud Platform; Big Query; Spark; R; Alteryx; ETL; Scikit Learn; Anaconda; RAPIDS; data science packages; 5+ years Python; 5+ years SQL; 5+ years statistical modeling; 1+ years advanced analytical area; 1+ years data modeling and querying data warehouses",
+          "match_score": 0.6323,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2313",
+          "title": "Data Scientist/Analyst (Sony Interactive Entertainment)",
+          "job_category": "data_scientist",
+          "required_skills": "2-3+ years in a role providing data analytics, business intelligence, data science, or similar; Hands-on experience supporting experiments or A/B testing in a product environment; Proficiency in SQL for data extraction and working with large datasets; Working knowledge of Python, R, or similar languages for data analysis; Experience with data visualisation tools like Tableau, Power BI, or similar; Ability to communicate findings clearly to both technical and non-technical audiences; A curious mindset and passion for learning about user behaviour and data; Familiarity with e-commerce or personalization systems is a plus",
+          "match_score": 0.6224,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2554",
+          "title": "Data Scientist, Customer Analytics (Remote) (Experian)",
+          "job_category": "data_scientist",
+          "required_skills": "3+ years of experience in fraud management, fraud strategy, or fraud operations; developing fraud prevention strategies and procedures; fraud detection; data analysis; SQL; Python; Snowflake; Looker; GitHub; Bachelor's degree in a quantitative field such as Finance, Statistics, Mathematics, Operations Research, Engineering, Computer Science",
+          "match_score": 0.6166,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2311",
+          "title": "Data Scientist I (Pinterest)",
+          "job_category": "data_scientist",
+          "required_skills": "quantitative modeling; experimentation; algorithms; statistical methods; Machine Learning; Statistical Modeling; Forecasting; Econometrics; PyTorch; TensorFlow; scikit-learn; SQL; Python; R; data manipulation; web-scale data analysis; 2+ years of experience; Bachelor's degree in Computer Science or equivalent",
+          "match_score": 0.6153,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        }
+      ],
+      "gcn_knowledge_graph": [
+        {
+          "posting_id": "posting:scr_3025",
+          "title": "Data Scientist, Quantitative Research (ICE)",
+          "job_category": "data_scientist",
+          "required_skills": "Python; R; MATLAB; C/C++; Java; SQL; relational databases; Git; time series; ETL; data exploration; statistical analysis; data preparation; data validation; data visualization; Oracle; Postgres; Snowflake",
+          "match_score": 0.9166,
+          "matched_skills": [
+            "matlab"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_1092",
+          "title": "Machine Learning",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Machine Learning; Robotics; Matlab; Python; C++; visualization; statistical analysis; data analysis; R; Java; Natural Language Processing; Clustering; verbal and written communication; problem solving; complexity analysis",
+          "match_score": 0.9116,
+          "matched_skills": [
+            "matlab"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_0135",
+          "title": "Machine Learning",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Machine Learning; excel; R; agile; problem-solving; natural language processing; NLP; linear algebra; probability; Python; MATLAB; Deep Learning; Bayesian",
+          "match_score": 0.9078,
+          "matched_skills": [
+            "matlab"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2317",
+          "title": "Data Scientist (OCBC Indonesia)",
+          "job_category": "data_scientist",
+          "required_skills": "data science methodology; Mathematics or Statistical Model; data mining technique; storytelling delivery skills; R; Java; Python; Machine Learning frameworks and libraries; TensorFlow; Keras; Spark MLlib; Sklearn; pandas; SAS; SPSS; KNIME; Matlab; classical regression; neural network; association rules; sequence analysis; classification; cluster analysis; gradient boost; text mining; data wrangling; feature engineering; model selection / architecture; training; offline evaluation; A/B experimentation; Big Data; ETL; visualization; AI; ML; Deep Learning; Minimum 4 years experience as Data Scientist at Banking, Financial Services / FinTech Company",
+          "match_score": 0.8958,
+          "matched_skills": [
+            "matlab"
+          ],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_3039",
+          "title": "Senior Data Engineer (CSA)",
+          "job_category": "data_engineer",
+          "required_skills": "Database Administration; Database Development; Data Migration; Salesforce; Data Infrastructure; Data-as-a-Service; Data Governance; Data Quality; Business Intelligence; Machine Learning; Predictive Analytics; Data Analysis",
+          "match_score": 0.8837,
+          "matched_skills": [],
+          "method": "gcn_knowledge_graph"
+        }
+      ]
+    },
+    "student_profile": {
+      "student_name": "Adrian Ka-wai Chan",
+      "school": "The University of Hong Kong",
+      "program": "Master of Statistics (Quantitative Finance & Risk Analytics specialization)",
+      "study_level": "Master's (current)",
+      "courses": [
+        "STAT7008 - Theory of Statistics",
+        "STAT8306 - Time Series Analysis and Forecasting",
+        "STAT7009 - Bayesian Inference and MCMC",
+        "STAT7602 - Stochastic Processes in Finance",
+        "STAT7204 - Multivariate Analysis and Covariance Estimation",
+        "COMP7404 - Machine Learning for Structured Data",
+        "FINA6103 - Derivatives and Risk Management",
+        "STAT7501 - Credit Risk Modelling and Survival Analysis",
+        "STAT7101 - Statistical Computing (R, C++, Parallel)",
+        "STAT8001 - Capstone Project: Quantitative Finance & Risk Analytics",
+        "STAT7402 - Portfolio Theory and Risk Measures (VaR, CVaR)",
+        "STAT7305 - High-frequency Financial Data Analysis"
+      ],
+      "skills": [
+        "Python (pandas, NumPy, scikit-learn)",
+        "R (data.table, tidyverse, caret)",
+        "Stan / PyMC3 (Bayesian modeling)",
+        "C++ (numerical libraries)",
+        "Julia (quant finance packages)",
+        "SQL (Postgres) & time-series DBs (kdb+/InfluxDB)",
+        "MATLAB",
+        "Monte Carlo simulation & variance reduction",
+        "Stochastic calculus & SDE numerical solvers",
+        "Risk measures (VaR, ES/CVaR) and backtesting",
+        "Credit scoring & survival analysis techniques",
+        "Git, Docker, CI/CD",
+        "LaTeX & reproducible reporting (R Markdown)",
+        "Data visualization (ggplot2, plotly)",
+        "Bloomberg Terminal basics"
+      ],
+      "internships": [
+        "HSBC Global Banking and Markets — Risk Analytics Intern (Jun 2024\bAug 2024): implemented backtesting suite for market VaR and automated daily risk reports",
+        "OCBC Asia Securities — Quantitative Research Intern (Jun 2023\bSep 2023): prototyped factor models for equity portfolio stress scenarios",
+        "FinTech Start-up (Hong Kong) — Data Scientist Intern (Dec 2022\bMay 2023): built credit scoring pipeline using survival models and model monitoring dashboards"
+      ],
+      "projects": [
+        "Capstone: Robust Portfolio Optimization under Estimation Uncertainty — shrinkage covariance, resampling, and conditional CVaR constraints; out-of-sample stress tests on HK equities",
+        "Monte Carlo XVA Engine — implemented Monte Carlo pricing for counterparty credit valuation adjustments (CVA) with variance reduction and parallelization in C++/Python",
+        "High-frequency Intraday Volatility Forecasting — used HAR and realized kernel estimators on tick data; improved short-horizon VaR coverage",
+        "Credit Risk Survival Model for SME Loans — built Cox and random survival forest ensemble; deployed scoring pipeline and calibration report",
+        "Bayesian Hierarchical Model for Time-varying Betas — PyMC3 implementation to estimate dynamic factor exposures across industries",
+        "Risk Dashboard & Backtester — full-stack dashboard (Dash + Postgres) that ingests market data, computes daily VaR/ES, and logs backtesting results with alerts"
+      ],
+      "simulated_focus": "Statistics - Quantitative Finance and Risk Analytics"
+    }
+  },
+  {
+    "student_name": "Sophie Yuk-ling Lau",
+    "program": "MSc Statistics (specialisation: Biostatistics & Statistical Modelling)",
+    "top_k": 5,
+    "recommendations": {
+      "knn_baseline": [
+        {
+          "posting_id": "posting:syn_0893",
+          "title": "Machine Learning",
+          "job_category": "machine_learning_engineer",
+          "required_skills": "Machine Learning; communication skills; matrix; Team Player; NLP; data mining; Text Mining; probability; cloud services; Rest API; Containers; Problem-solving; BERT; Sentiment; deep learning; Regression; Neural Networks; Decision Trees; Random Forest; Gradient Boosting; Ensemble methods; Python; C#; JavaScript; Java",
+          "match_score": 0.5496,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2774",
+          "title": "Data Analyst (ActivTrak)",
+          "job_category": "data_analyst",
+          "required_skills": "SQL (advanced queries and optimization); BI tools (Tableau, Power BI w/ DAX & PowerQuery, Looker Studio, or Qlik); Python; API Integrations; Data analysis, metrics development, and cross-functional reporting; ETL and Data Warehousing; AppScripts & PowerShell; Google BigQuery; Google Cloud Platform; 2 years of experience",
+          "match_score": 0.5166,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2941",
+          "title": "Engagement and Events Coordinator (Minted)",
+          "job_category": "nan",
+          "required_skills": "1-3 years of relevant experience; communications; event coordination; marketing; customer service; email marketing tools; customer support tools; CRM tools",
+          "match_score": 0.5065,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2756",
+          "title": "Data Analyst (Ryan Companies US, Inc.)",
+          "job_category": "data_analyst",
+          "required_skills": "bachelor's degree in data analytics, data science or business-related field; 5+ years of Analyst experience; data visualization tools; data querying (SQL); data interpretation; Google Cloud Platform; BigQuery; Microsoft Power BI; Microsoft SQL; dashboards; PowerApps; predictive modeling",
+          "match_score": 0.5053,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        },
+        {
+          "posting_id": "posting:scr_2759",
+          "title": "Business Data Analyst (Connective Talent)",
+          "job_category": "data_analyst",
+          "required_skills": "5+ years of experience in business intelligence, data analytics, data engineering; 5+ years of experience as a Business Analyst on data-centric projects in an enterprise environment; SQL; Python; R; data visualization tools; enterprise databases; Microsoft Office; Excel; PowerPoint; Word; VBA; Google BigQuery ML; ETL; regression; cluster analysis; statistical methods",
+          "match_score": 0.5048,
+          "matched_skills": [],
+          "method": "knn_baseline"
+        }
+      ],
+      "llm_gnn_neighborhood": [
+        {
+          "posting_id": "posting:scr_2745",
+          "title": "(masked title)",
+          "job_category": "data_scientist",
+          "required_skills": "business analysis; advanced data analytics; statistical software; programming; data cleansing; SQL; Python; R; Power BI; Google Cloud Platform; open-source technologies; cloud services; enterprise data science platforms; data mining; Machine Learning; operations research; visualization tools; AI; cloud-AI technologies",
+          "match_score": 0.648,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2774",
+          "title": "Data Analyst (ActivTrak)",
+          "job_category": "data_analyst",
+          "required_skills": "SQL (advanced queries and optimization); BI tools (Tableau, Power BI w/ DAX & PowerQuery, Looker Studio, or Qlik); Python; API Integrations; Data analysis, metrics development, and cross-functional reporting; ETL and Data Warehousing; AppScripts & PowerShell; Google BigQuery; Google Cloud Platform; 2 years of experience",
+          "match_score": 0.6478,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2759",
+          "title": "Business Data Analyst (Connective Talent)",
+          "job_category": "data_analyst",
+          "required_skills": "5+ years of experience in business intelligence, data analytics, data engineering; 5+ years of experience as a Business Analyst on data-centric projects in an enterprise environment; SQL; Python; R; data visualization tools; enterprise databases; Microsoft Office; Excel; PowerPoint; Word; VBA; Google BigQuery ML; ETL; regression; cluster analysis; statistical methods",
+          "match_score": 0.6326,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2756",
+          "title": "Data Analyst (Ryan Companies US, Inc.)",
+          "job_category": "data_analyst",
+          "required_skills": "bachelor's degree in data analytics, data science or business-related field; 5+ years of Analyst experience; data visualization tools; data querying (SQL); data interpretation; Google Cloud Platform; BigQuery; Microsoft Power BI; Microsoft SQL; dashboards; PowerApps; predictive modeling",
+          "match_score": 0.6314,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        },
+        {
+          "posting_id": "posting:scr_2254",
+          "title": "Data Analyst (TLP Consultancy Ltd)",
+          "job_category": "data_analyst",
+          "required_skills": "Strong data analysis and cleaning; Power BI; Google Analytics; SQL; Python; Azure; Snowflake; Microsoft/Azure certifications; data analysis; data cleaning; digital analytics models; KPIs; reporting; dashboards",
+          "match_score": 0.6251,
+          "matched_skills": [],
+          "method": "llm_gnn_neighborhood"
+        }
+      ],
+      "gcn_knowledge_graph": [
+        {
+          "posting_id": "posting:scr_3039",
+          "title": "Senior Data Engineer (CSA)",
+          "job_category": "data_engineer",
+          "required_skills": "Database Administration; Database Development; Data Migration; Salesforce; Data Infrastructure; Data-as-a-Service; Data Governance; Data Quality; Business Intelligence; Machine Learning; Predictive Analytics; Data Analysis",
+          "match_score": 0.8963,
+          "matched_skills": [],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_0725",
+          "title": "Database Administrator",
+          "job_category": "data_engineer",
+          "required_skills": "teamwork; matrix; salesforce; team player",
+          "match_score": 0.8728,
+          "matched_skills": [],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2856",
+          "title": "Analytics Scientist (Ford Motor Company)",
+          "job_category": "data_analyst",
+          "required_skills": "Graduate degree in Statistics/Biostatistics/Mathematics/Econometrics/Operations Research/Data Science or field with strong emphasis on quantitative methods and statistical modeling; Bachelor's degree in Statistics, Mathematics, Econometrics, Operations Research or related quantitative field with 3-5 years of hands-on experience in predictive modeling; logistic regression; nested logit models; maximum likelihood estimation; linear and non-linear modeling; causal inference; longitudinal analysis; time series forecasting; survival analysis; PCA; factor analysis; cluster analysis; SAS; SQL; Python; statistical analysis; predictive modeling",
+          "match_score": 0.8727,
+          "matched_skills": [],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:syn_1035",
+          "title": "Django Developer",
+          "job_category": "software_engineer",
+          "required_skills": "Django; Python; Excel; web application; logistic regression; clustering; time series; forecasting; SQL; VBA",
+          "match_score": 0.8717,
+          "matched_skills": [],
+          "method": "gcn_knowledge_graph"
+        },
+        {
+          "posting_id": "posting:scr_2247",
+          "title": "Lead Data Analyst (Power BI,SQL) (Target)",
+          "job_category": "bi_analyst",
+          "required_skills": "9+ years' work experience in data analysis; SQL; R; Python; relational databases; non-relational databases; Hadoop; Hive; Spark; Domo; Adobe Analytics; Google Analytics; Excel; AB Testing; time series; S&OP planning; Forecasting models; statistical analysis; descriptive statistics; inferential statistics; calculus; mathematical logic; data wrangling; reporting; dashboarding; visualization; modeling; metadata management; data profiling; data lineage; agile ceremonies",
+          "match_score": 0.8679,
+          "matched_skills": [],
+          "method": "gcn_knowledge_graph"
+        }
+      ]
+    },
+    "student_profile": {
+      "student_name": "Sophie Yuk-ling Lau",
+      "school": "The University of Hong Kong",
+      "program": "MSc Statistics (specialisation: Biostatistics & Statistical Modelling)",
+      "study_level": "Master's (current)",
+      "courses": [
+        "STAT7008 - Biostatistics and Clinical Trials",
+        "STAT7009 - Generalized Linear Models and Categorical Data",
+        "STAT7012 - Survival Analysis and Time-to-Event Data",
+        "STAT7015 - Bayesian Methods and Hierarchical Modelling",
+        "STAT7020 - Longitudinal Data Analysis",
+        "STAT7003 - Statistical Computing with R and Stan",
+        "STAT7022 - Spatial and Spatio-temporal Statistics",
+        "COMP7404 - Machine Learning for Data Science",
+        "STAT7010 - Design of Experiments and Sample Surveys",
+        "STAT8306 - Advanced Probability and Stochastic Processes"
+      ],
+      "skills": [
+        "R (tidyverse, data.table, ggplot2)",
+        "Stan / brms / rstanarm",
+        "JAGS / BUGS",
+        "Survival analysis (Cox, parametric, competing risks)",
+        "Mixed-effects & longitudinal modelling",
+        "Bayesian hierarchical modelling",
+        "Frequentist inference (GLM, GEE)",
+        "Power & sample size calculation for clinical trials",
+        "Python (pandas, scikit-learn)",
+        "SQL",
+        "Shiny app development",
+        "Reproducible research (RMarkdown, LaTeX, Git)",
+        "MCMC diagnostics & Monte Carlo simulation",
+        "Data wrangling & EHR data preprocessing",
+        "Docker & basic HPC workflows"
+      ],
+      "internships": [
+        "HKU School of Public Health — Research Assistant Intern, Biostatistics Unit (Jun 2025\u0002024)",
+        "Hospital Authority (Hong Kong) — Data Analyst Intern, Clinical Outcomes Analytics (Jul 2024\u0002024)",
+        "Pfizer Asia Pacific — Biostatistics Intern, Vaccine Studies (Aug 2023\u0002023)"
+      ],
+      "projects": [
+        "Master's thesis (in progress) \u00021 Bayesian hierarchical modelling of influenza vaccine effectiveness using sentinel surveillance and electronic health records; implemented multi-level model in Stan and performed sensitivity analyses for misclassification.",
+        "Course project: Survival Analysis of Time-to-Event Outcomes in Oncology Trials \u00021 compared Cox proportional hazards, flexible parametric and accelerated failure time models; developed reproducible R pipeline and visualization functions.",
+        "R package: survVisHK \u00021 utilities for plotting competing risks and cumulative incidence tailored to HK hospital datasets; includes Shiny demo and vignette.",
+        "Simulation study: Sample Size and Power for Cluster-Randomised Trials \u00021 evaluated analytic approximations vs bootstrap under varying ICC and dropout; results used to produce guidance notes for study designers.",
+        "Spatial epidemiology project \u00021 spatio-temporal modelling of dengue incidence in a Hong Kong district using hierarchical Poisson models with spatial random effects (INLA and Stan comparison)."
+      ],
+      "simulated_focus": "Statistics - Biostatistics and Statistical Modelling"
+    }
+  }
+]

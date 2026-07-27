@@ -1,0 +1,9 @@
+industry_id,name,description
+industry:internet_tech,Internet / Big Tech,"Consumer internet, platforms, SaaS (Tencent, ByteDance, Google, Meta)"
+industry:banking_finance,Banking & Financial Services,"Retail/investment banks, payments (HSBC, JPM, HKEX)"
+industry:quant_trading,Quant Trading / Asset Management,"Hedge funds, prop shops, asset managers (Jane Street, Citadel, 幻方)"
+industry:insurance,Insurance & Actuarial,"Life/general insurers, reinsurance (Prudential, AIA, Manulife)"
+industry:consulting,Consulting & Professional Services,"Strategy/tech consulting, Big 4 analytics"
+industry:healthcare,Healthcare & Biotech,"Pharma, med-tech, health data"
+industry:retail_ecommerce,Retail & E-commerce,"E-commerce platforms, supply chain analytics"
+industry:public_sector,Public Sector & Education,"Government, statutory bodies, universities"

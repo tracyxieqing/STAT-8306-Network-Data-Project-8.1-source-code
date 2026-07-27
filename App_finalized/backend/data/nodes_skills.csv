@@ -1,0 +1,21 @@
+skill_id,name,kind,description
+skill:python,Python,language,General-purpose language dominant in data science and ML
+skill:r,R,language,Statistical programming language and environment
+skill:java,Java,language,Object-oriented language common in enterprise backends
+skill:scala,Scala,language,JVM language used with Spark for data engineering
+skill:cpp,C++,language,Systems language for performance-critical code
+skill:csharp,C#,language,Microsoft .NET ecosystem language
+skill:javascript,JavaScript / TypeScript,language,Web front-end and Node.js development
+skill:golang,Go,language,Compiled language for cloud and infrastructure services
+skill:excel,Excel,tool,Spreadsheet analysis and business reporting
+skill:powerpoint,PowerPoint,tool,Presentation and stakeholder communication
+skill:sas,SAS,tool,Statistical analysis suite used in banking/pharma
+skill:spss,SPSS,tool,Statistical package common in social science
+skill:stata,Stata,tool,Econometrics-oriented statistical package
+skill:matlab,MATLAB,tool,Numerical computing environment for engineering
+skill:numpy,NumPy,library,Numerical array computing in Python
+skill:scikit_learn,scikit-learn,library,Classical machine learning library in Python
+skill:linux,Linux / shell,platform,Unix command line and shell scripting
+skill:jira_agile,Jira / Agile,practice,Agile project management and issue tracking
+skill:ci_cd,CI/CD,practice,Continuous integration and deployment pipelines
+skill:haskell,Haskell / FP,language,Functional programming concepts and languages

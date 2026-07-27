@@ -1,0 +1,4371 @@
+skill_term,count
+html,446
+css,434
+php,355
+communication skills,348
+jquery,327
+angular,285
+ios,281
+problem solving,228
+json,200
+django,180
+problem-solving,167
+leadership,148
+swift,144
+team player,139
+bootstrap,131
+xml,130
+spring,126
+net,112
+ansible,108
+soap,105
+unit testing,104
+objective-c,99
+analytical skills,82
+ruby,80
+apache,80
+qa,80
+terraform,78
+project management,75
+automated testing,65
+puppet,64
+attention to detail,63
+hibernate,61
+vue,59
+verbal and written communication,58
+spring boot,58
+postgres,57
+flask,55
+perl,55
+teamwork,53
+elasticsearch,52
+time management,51
+maven,51
+shell scripting,51
+tomcat,45
+asp.net,45
+test automation,42
+powershell,40
+junit,36
+bachelor's degree,34
+salesforce,33
+nginx,32
+statistics,31
+kotlin,28
+selenium,27
+integration testing,25
+ssis,25
+sap,24
+reporting,24
+gradle,23
+data governance,23
+data science,22
+db2,21
+bi tools,19
+emr,19
+ssrs,18
+predictive analytics,17
+keras,17
+kibana,16
+teradata,16
+data validation,16
+statistical techniques,16
+automation,16
+data transformation,16
+informatica,15
+alteryx,15
+google sheets,15
+data analytics,15
+devops,15
+data processing,15
+classification,15
+presto,15
+qlik,14
+microsoft office,14
+optimization,14
+programming,14
+data extraction,13
+computer science,13
+ai,13
+dax,13
+algorithms,13
+vba,12
+scripting,12
+data structures,12
+business intelligence,12
+pivot tables,11
+data quality,11
+business intelligence tools,11
+elt,11
+dataflow,11
+statistical methods,11
+kinesis,11
+go,11
+databases,11
+attention to details,10
+domo,10
+adobe analytics,10
+modeling,10
+word,10
+data profiling,10
+kanban,10
+data lakes,10
+mlflow,10
+quantitative analysis,9
+data models,9
+dimensional modeling,9
+advanced analytics,9
+master's degree,9
+anomaly detection,9
+database systems,9
+glue,9
+parquet,9
+analytics,9
+ruby on rails,8
+pytest,8
+mathematics,8
+statistical models,8
+power automate,8
+data collection,8
+big query,8
+microstrategy,8
+eks,8
+kubeflow,8
+langchain,8
+segmentation,8
+configuration management,8
+rpc,7
+grpc,7
+fastapi,7
+stakeholder management,7
+flume,7
+business objects,7
+statistical software,7
+delta lake,7
+synapse,7
+data lineage,7
+fivetran,7
+data architecture,7
+power query,7
+code reviews,7
+seaborn,7
+cloud infrastructure,7
+graph databases,7
+compliance,7
+data ingestion,7
+schema design,7
+predictive models,7
+talend,6
+google data studio,6
+data infrastructure,6
+descriptive statistics,6
+hex,6
+data lake,6
+dashboarding,6
+metadata management,6
+crm,6
+simulation,6
+estatística,6
+ml,6
+mode,6
+impala,6
+pig,6
+trino,6
+sparksql,6
+rdbms,6
+performance tuning,6
+testing,6
+data security,6
+artificial intelligence,6
+power apps,6
+experiment design,6
+data management,6
+microsoft word,6
+infrastructure as code,6
+business analysis,6
+cohort analysis,5
+confluence,5
+data integrity,5
+engineering,5
+sap hana,5
+ms office,5
+root cause analysis,5
+data mapping,5
+reports,5
+analytical thinking,5
+neo4j,5
+change management,5
+workflow orchestration,5
+jax,5
+quicksight,5
+queries,5
+cosmos db,5
+cluster analysis,5
+financial modeling,5
+hugging face,5
+monitoring,5
+data storage,5
+orchestration,5
+iceberg,5
+hbase,5
+ddl,5
+mdx,5
+hiveql,5
+kornshell,5
+firehose,5
+iam roles and permissions,5
+object storage,5
+gdpr,5
+secret security clearance,5
+business analytics,5
+hdfs,5
+sqlserver,5
+deployment,5
+powerapps,5
+drill,5
+estadística,5
+statistical analyses,4
+mmm,4
+outlook,4
+visio,4
+seo,4
+qualtrics,4
+quality assurance,4
+information systems,4
+secret clearance,4
+3-5 years of experience,4
+gis,4
+bachelor's degree in computer science,4
+jupyter notebook,4
+coding,4
+thoughtspot,4
+bi,4
+cloud,4
+plotly,4
+analysis,4
+beam,4
+model development,4
+storm,4
+pinecone,4
+phd,4
+faiss,4
+documentation,4
+cloud technologies,4
+communication,4
+english,4
+scipy,4
+querying,4
+prefect,4
+uc4,4
+troubleshooting,4
+apache griffin,4
+deequ,4
+great expectations,4
+data glossaries,4
+document stores,4
+column-family databases,4
+autosys,4
+data migration,4
+clickhouse,4
+data factory,4
+fabric,4
+delta,4
+jupyter notebooks,4
+datastage,4
+data querying,4
+mssql,4
+source control,4
+supply chain,4
+metabase,4
+marketing analytics,4
+multivariate testing,4
+sigma,4
+interpersonal skills,4
+grafana,4
+csv,4
+mca,4
+data exploration,4
+cross-functional collaboration,4
+ml ops,4
+vector databases,4
+rds,4
+organizational skills,4
+ebs,4
+security+,4
+bdp system admin cert,4
+diode,4
+verbal and written communications,3
+team players,3
+rust,3
+data quality control,3
+shopify,3
+ltv,3
+exploratory queries,3
+hris systems,3
+bachelor's or master's degree in statistics or applied mathematics,3
+statistical concepts,3
+advanced formulas,3
+programming languages,3
+inferential statistics,3
+market research,3
+google slides,3
+inglês intermediário,3
+reporting tools,3
+optimization techniques,3
+microsoft fabric,3
+waterfall,3
+macros,3
+automation tools,3
+ab testing,3
+geospatial analysis,3
+validation,3
+data governance frameworks,3
+jupyter,3
+dataiku,3
+qlikview,3
+database querying,3
+statistical inference,3
+eda,3
+model lifecycle management,3
+math,3
+critical thinking,3
+ai/ml,3
+2+ years of experience,3
+vllm,3
+weaviate,3
+ml frameworks,3
+model validation,3
+dagster,3
+inventory management,3
+personalization,3
+virtual machines,3
+economía,3
+streamlit,3
+information retrieval,3
+quantization,3
+debugging,3
+luigi,3
+statistical/ml techniques,3
+dataops,3
+"ba/bs in computer science, math, physics, or other technical fields",3
+astronomer,3
+microsoft office suite,3
+database architecture,3
+master's degree in computer science,3
+delta live tables,3
+yarn,3
+oozie,3
+azkaban,3
+collabs,3
+datastudio,3
+odi,3
+bodi,3
+query optimization,3
+infrastructure as code (iac),3
+cloud storage,3
+retail,3
+data reporting,3
+storytelling,3
+splunk,3
+master's degree preferred,3
+query writing,3
+vlookup,3
+data interpretation,3
+segmentation techniques,3
+extração de dados,3
+visualização de dados,3
+security,3
+economics,3
+report writing,3
+diffusion models,3
+rnns,3
+h2o,3
+vector search,3
+vector embeddings,3
+llama,3
+pdfs,3
+openai,3
+ray,3
+modelagem estatística,3
+matemática,3
+2 años de experiencia,3
+ml flow,3
+ocr,3
+financial analysis,3
+pipeline development,3
+sdlc,3
+apache iceberg,3
+advanced english,3
+technical writing,3
+database,3
+operations research,3
+advanced data analytics,3
+medallion architecture,3
+devops practices,3
+security administration,3
+jmp,3
+process improvement,3
+data gathering,3
+"bachelor's degree in statistics, mathematics, economics, computer science, or related field",3
+anglais,3
+agent-based systems,3
+multi-agent systems,3
+business development,3
+langgraph,3
+gans,3
+medallia,3
+conjoint studies,3
+be,3
+b.tech,3
+m.tech,3
+bachelor of engineering,3
+master of engineering,3
+1 year experience,3
+cissp,3
+"bachelor's degree in a highly numerate major (math, stats, econ, etc.)",2
+meta ads manager,2
+klaviyo,2
+cac,2
+roas,2
+multi-touch attribution,2
+customer behavior modeling,2
+erp systems,2
+report generation,2
+data acquisition,2
+qualitative analysis,2
+3 years experience,2
+ba/bs degree,2
+"bachelor's degree in human resources, business, finance, statistics, or a related field",2
+event tracking,2
+strong analytical skills,2
+1+ years of experience working on analytics and business intelligence focused initiatives,2
+interim secret clearance,2
+bi software,2
+data querying and analysis tools,2
+"bachelor's degree in data science, statistics, computer science, or a related field",2
+written and verbal communication skills,2
+statistical tools,2
+spotfire,2
+pattern recognition,2
+5+ years experience,2
+data automation,2
+process automation,2
+bachelor's degree in mathematics,2
+mba,2
+qa processes,2
+report building,2
+requirements gathering,2
+tsql,2
+servicenow,2
+attribution,2
+business analyst,2
+kpis,2
+large datasets,2
+storytelling with data,2
+qgis,2
+arcgis,2
+aggregation,2
+manipulação de bancos de dados,2
+microsoft access,2
+labeling,2
+bachelor's degree in quantitative field,2
+data querying languages,2
+scripting languages,2
+mxnet,2
+graphics,2
+project management experience,2
+svn,2
+pair programming,2
+venv,2
+crisp-dm,2
+database languages,2
+statistical process control,2
+6+ years of experience,2
+engenharia de dados,2
+experiments,2
+social,2
+social media,2
+large-scale databases,2
+quantitative modeling,2
+econometrics,2
+ecs,2
+marketing mix modelling,2
+training,2
+data architectures,2
+enterprise technologies,2
+product oriented teams,2
+programming language,2
+html5,2
+google tag manager,2
+geospatial data,2
+milvus,2
+deployment tools,2
+model versioning,2
+data processing frameworks,2
+applied statistics,2
+user segmentation,2
+5 years of relevant work experience,2
+reproducibility,2
+time-series modeling,2
+unstructured data,2
+manipulation,2
+ingeniería,2
+two years of relevant experience,2
+julia,2
+lightgbm,2
+performance optimization,2
+pruning,2
+cuda,2
+tensorrt,2
+onnx,2
+saas,2
+lifecycle marketing,2
+email,2
+frontend,2
+healthcare industry knowledge,2
+distributed data processing,2
+real-time pipelines,2
+5+ years of related experience,2
+cv,2
+comfyui,2
+informatica powercenter,2
+graph,2
+factor analysis,2
+app services,2
+mpp database technology,2
+deployment & ci tools,2
+ccpa,2
+adtech/martech ecosystems,2
+advanced algorithms,2
+automic,2
+wcnp,2
+druid,2
+multithreading,2
+gpu,2
+metastore,2
+data fusion,2
+dataproc,2
+cloud functions,2
+cloud run,2
+ssas,2
+scio,2
+bachelor's degree in engineering,2
+data processes,2
+olap,2
+delta tables,2
+mq,2
+3+ years of relevant professional experience,2
+1+ years of experience with workflow management tools,2
+serverless,2
+queueing,2
+apache hudi,2
+3 years of experience coding in one or more programming languages,2
+scripts,2
+business intelligence platforms,2
+3 years of experience partnering with stakeholders,2
+3 years of experience managing stakeholders/customers,2
+metodologias ágeis,2
+avro,2
+"bachelor's degree in computer science, engineering, or related field",2
+cloud-based data infrastructure,2
+hql,2
+adobe experience cloud,2
+web analytics,2
+digital marketing,2
+modelling data for analytical consumers,2
+automated quality control management,2
+entitlement management,2
+cloud-based data platforms,2
+data quality tools,2
+ab initio,2
+rabbitmq,2
+star schema,2
+tdd,2
+elastic search,2
+sns,2
+"bachelor's degree in computer science, information systems, or related field",2
+fraud detection,2
+erp,2
+microsoft office products,2
+kusto,2
+program management,2
+master's degree a plus,2
+p&l understanding,2
+business principles,2
+commercial levers,2
+analytical and problem-solving abilities,2
+oral and written communication skills,2
+trend analysis,2
+hubspot,2
+epic,2
+amplitude,2
+formatting,2
+research,2
+netsuite,2
+"bachelor's degree in data science, statistics, computer science, or related field",2
+sisense,2
+gooddata,2
+analytics engineering,2
+cloud tools,2
+finance,2
+metrics development,2
+data transformations,2
+ml algorithms,2
+txt,2
+ctr,2
+autonomous agents,2
+access,2
+crm systems,2
+physics,2
+3+ years of professional data science experience,2
+jupyter-style notebooks,2
+strong communication skills,2
+real-time bidding (rtb),2
+rnn,2
+svm,2
+map reduce,2
+ml/statistical techniques,2
+data labeling,2
+problem-solving skills,2
+us citizenship,2
+spacy,2
+data sourcing,2
+algorithm development,2
+simio,2
+a/b experiments,2
+data bricks,2
+"bachelor's degree in computer science, information systems, electrical engineering, mathematics, or related quantitative field",2
+mrr,2
+gpt,2
+embedding techniques,2
+feature stores,2
+business,2
+llamaindex,2
+mistral,2
+hipaa,2
+startup experience,2
+análise estatística,2
+ciência de dados,2
+prometheus,2
+pydantic,2
+bachelor's degree in stem,2
+catboost,2
+model training,2
+flat files,2
+embeddings,2
+ctes,2
+amazon quicksight,2
+embedding models,2
+data quality checks,2
+d3,2
+data stewardship,2
+cicd,2
+experience implementing and monitoring audits for data quality with massive data sets (e.g. billions of rows),2
+bi engineering,2
+technical documentation,2
+database technologies,2
+temporal,2
+workflow orchestration tools,2
+8+ years of related experience,2
+ad servers,2
+dsps,2
+vast,2
+openrtb,2
+ctv,2
+stored procedures,2
+kimball,2
+monitoring tools,2
+datadog,2
+retool,2
+cloud-based data technologies,2
+cloud data platforms,2
+3+ years of relevant experience,2
+pub/sub,2
+source control management,2
+test coverage,2
+targeting,2
+iam,2
+msk,2
+written communication skills,2
+verbal communication skills,2
+sharepoint,2
+financial reporting,2
+fiori,2
+ai models,2
+o365,2
+open-source technologies,2
+enterprise data science platforms,2
+bedrock,2
+explainability,2
+time-series analysis,2
+workflow management tools,2
+elastic,2
+window functions,2
+computer science degree,2
+google ads,2
+data mapping experience,2
+data design experience,2
+"four (4) or more years designing, building, and maintaining enterprise-scale databases",2
+excellent analytical abilities and documentation skills,2
+proficient in handling both real-time and batch data processing tasks,2
+workflow automation,2
+experience transitioning on premise platforms into cloud-based platforms,2
+6 years of experience in operations research systems analysis functions,2
+"army planning, programming, budgeting & execution (ppbe) process",2
+dfas4 dod operational data store (ods),2
+general fund enterprise business system (gfebs),2
+logistic reporting activities (logsa),2
+operating and support management information system (osmis),2
+defense travel system (dts),2
+probe,2
+ppbe,2
+dod acquisition process and procedures,2
+jcids,2
+how the army runs (htar) course,2
+rqm 1010 / clr 101: introduction to jcids course,2
+rqm 1100 series / rqm 110: core concepts for requirements management course/capabilities development course (cdc),2
+rqm 3100 / 310: advanced concepts and skills course,2
+clr 151: analysis of alternatives,2
+rqm 2500 / clr 250: capabilities based assessments,2
+rqm 2520 / clr 252: developing performance attributes,2
+pii,2
+quality control,2
+performance reporting,2
+sap bw,2
+pack office,2
+bac+4,2
+analyse de données,2
+5-8 years of experience in data analytics,2
+report development,2
+bi reporting tools,2
+product analytics,2
+adf,2
+evaluation methods,2
+modern ml stacks,2
+debugging models,2
+evaluating outputs,2
+bachelor's degree in quantitative discipline,2
+plotly enterprise,2
+jupyter lab,2
+visual studio code,2
+query tools,2
+building stateful ai agents,2
+search,2
+entity recognition,2
+extraction,2
+conversational ai systems,2
+natural dialogue flows,2
+voice processing technologies,2
+speech synthesis optimization,2
+designing voice interfaces,2
+semantic search implementations,2
+vector storage solutions,2
+cloud infrastructure for ml deployments,2
+"legislative, regulatory, compliance or legal text processing",2
+learning-to-rank systems,2
+relevance optimization,2
+modern search technologies,2
+contextual search,2
+low-latency response systems,2
+dsp,2
+ai/ml fundamentals,2
+responsible ai practices,2
+lora,2
+sops,2
+classification models,2
+data quality assurance,2
+3-10 years,2
+"phd e/o laurea in ingegneria, matematica, fisica, scienze statistiche",2
+tecniche statistiche di regressione,2
+analisi dati,2
+analisi delle serie storiche,2
+processi stocastici,2
+sistemi dinamici,2
+metriche di rischio applicate agli investimenti finanziari,2
+programmazione lineare,2
+programmazione non lineare mista intera,2
+rstudio,2
+gurobi,2
+cplex,2
+fico express,2
+openshift origin,2
+openshift online,2
+openshift enterprise,2
+processi e sistemi del system operator,2
+ai governance,2
+dimension reduction,2
+testrail,2
+group training,2
+redux,2
+mentoring,2
+cleaning,2
+3 years related experience,2
+coaching,2
+customer service skills,2
+point of sale system,2
+computers,2
+calculators,2
+basic phone skills,2
+math skills,2
+sales skills,2
+1+ years experience in retail or customer service,2
+zoom,2
+system administration,2
+incident investigation,2
+cpr/aed certification,2
+computer skills,2
+general business practices,2
+basic business & finance acumen,2
+analysis and problem-solving skills,2
+people development,2
+guest service,2
+licensed to operate a motor vehicle,2
+marketing,2
+microsoft certified: data analyst associate,2
+certified analytics professional (cap),2
+nist,2
+u.s. citizenship,2
+sscp,2
+hippa,2
+fisma,2
+it compliance,2
+risk management methodologies,2
+host intrusion protection,2
+data loss prevention,2
+antivirus,2
+vulnerability management,2
+security information event management,2
+incident response,2
+threat hunting,2
+security operations,2
+security policy,2
+pipelines,2
+3 years proven experience in an analytics role,2
+"degree in mathematics, physics, statistics, engineering, or computer science",2
+kpi development,2
+rbac,2
+step functions,2
+graphdb,2
+advanced analytic skills,2
+multivariate modeling,2
+matching,2
+writing grant proposals,2
+"verbal, written and presentation skills",2
+pharmaceutical industry experience,2
+primary or principal author,2
+microsoft 365,2
+database development,2
+master data management,2
+0-6 years experience (hs diploma/ged),2
+0-4 years experience (as),2
+0-2 years experience (bs),2
+coursework in data science/analytics,2
+prior internship in data science/analytics,2
+nte experience,2
+ntc experience,2
+dod 8140 / 8570 compliance certifications,2
+5+ years of experience in devops engineering or software development,2
+3 years relevant experience with masters,2
+9 years relevant experience with high school diploma,2
+9+ years of experience in devops engineering or software development,2
+7 years relevant experience with masters,2
+13 years relevant experience with high school diploma,2
+rapid-prototyping,2
+3+ years of experience as lead data engineer or data architect,2
+3+ years of experience in cloud infrastructure or supply chain execution,2
+pyunit,1
+c programming,1
+xmls,1
+social listening analytical techniques,1
+mta,1
+mmt,1
+brand lift,1
+site analytics,1
+4+ years of relevant experience in advertising measurement,1
+"bachelor's degree in economics, statistics, mathematics or equivalent experience",1
+3+ years' experience in an analytics role,1
+data and report reconciliation,1
+transforming data into actionable business insight,1
+tax experience,1
+data reconciliation,1
+gaap,1
+regulatory reporting,1
+accounting principles,1
+electricity/generators,1
+clean technology,1
+electric vehicles,1
+production,1
+2+ years' experience in an analytics/technical role,1
+strong personal organizational and time management skills,1
+strong problem-solving skills,1
+experience working in groups and leading smaller intra year projects,1
+strong stakeholder management,1
+ability to be independent and lead on projects,1
+proactive thinking,1
+retention,1
+conversion rates,1
+churn,1
+"3+ years of experience in marketing analytics, ecommerce, or performance marketing",1
+defining metrics,1
+delivering insights reports,1
+making recommendations,1
+presentation and communications,1
+media industry metrics,1
+music industry metrics,1
+1+ years of experience in healthcare revenue cycle management (rcm),1
+proficiency in medicare grouping and pricing,1
+"experience reading and interpreting cms-published federal registers, transmittals, and directives",1
+"experience with process diagrams and flowcharting tools (ms visio, draw.io, etc.)",1
+1+ years of experience working in a saas-based company,1
+4-5 years of experience in data analytics or crm analytics roles in a retail or fashion environment,1
+lifecycle segmentation,1
+customer data platforms (cdps),1
+amperity,1
+web analytics platforms,1
+"bachelor's degree in marketing, business, statistics, technology, or related field",1
+code comprehension,1
+technical troubleshooting,1
+managing internal/external partners,1
+managing customers,1
+synch system integration,1
+asynch system integration,1
+data-flow,1
+"extract, transform, and load",1
+bw,1
+microsoft office 365,1
+3 years of experience in customer analytics or crm-related role,1
+"bachelor's degree in business, marketing, data science, statistics or related field",1
+crystal reports,1
+sage x3,1
+lucid,1
+5+ years of experience presenting to internal stakeholders and/or clients,1
+reporting framework development,1
+omnichannel marketing strategies,1
+1-3 years of experience in an analytics or data-focused role,1
+"bachelor's degree in analytics, statistics, mathematics, economics, computer science, or related quantitative field",1
+2+ years of professional experience in data analytics,1
+"writing clear, maintainable, extensible and testable code",1
+interpreting and contextualizing data,1
+communicating and collaborating with diverse teams,1
+organized and results-driven,1
+comfortable in fast-paced environment subject to rapid change and innovation,1
+modelling,1
+bachelor's degree or above,1
+two years' experience in a similar role,1
+bachelor's degree in computer science or related field,1
+1+ year(s) of business/data analytics work,1
+developing insights,1
+presentation,1
+targeting segmentation,1
+tracking,1
+a/b and multivariate tests,1
+2-4 years demonstrated experience in fast-paced work environment,1
+"educational background in quantitative fields such as analytics, statistics, mathematics, economics, or social sciences",1
+analyzing and manipulating data sets,1
+analytics tools like jupyter notebooks,1
+communicating quantitative data,1
+field experiment design,1
+survey sampling,1
+"syndicated tools like globalwebindex, comscore, simmons, mri",1
+surkeymonkey,1
+funnel.io,1
+organic and paid social media metrics,1
+presentations,1
+"bachelor's degree in data science, business, statistics, or related field",1
+b2b or client-facing environment experience,1
+0-2 years of work experience,1
+2+ years of experience in a data analyst or similar role,1
+"master's degree in data science, statistics, computer science, or a related field",1
+"1+ years of experience in analytics, data science, or comparable field",1
+bachelor's degree in a quantitative or social science field,1
+"introductory knowledge of analytics, statistics, and a bi software",1
+statistical skills,1
+0-2 years of industry experience,1
+"university graduate in marketing, business, economics, mathematics, statistics or equivalent disciplines",1
+marketing attribution,1
+reporting automation,1
+bs/ba,1
+1-3 years of related experience,1
+investigative skills,1
+problem solving skills,1
+ability to work independently,1
+ability to analyze and identify trends,1
+ability to make data-driven decisions,1
+ability to manage multiple tasks and projects efficiently,1
+5 to 10 years of experience in security reference data mapping mining and transformation,1
+deep knowledge of data quality process approaches techniques cleansing and standardization,1
+security reference data quality analysis validation and testing,1
+understanding of different security asset class types like equity bonds warrants etc,1
+knowledge of market vendor feeds data like dtcc idc six telekurs bloomberg etc,1
+understanding of corporate action module,1
+business analysis ii ba certification in business data analytics iiba cbda (international institute of business analysis),1
+business analysis ii ba certification of capability in business analysis (international institute of business analysis),1
+business analysis ii ba certified business analysis professional (international institute of business analysis),1
+"securities services (corporate actions, clearing & settlement, custody, transfer agency, securities lending & client reporting)",1
+3 tools experience,1
+purchase order reading,1
+cost data development,1
+contracting or construction industry background,1
+epic cogito,1
+reporting workbench,1
+slicer dicer,1
+2+ years of related healthcare data analytical experience,1
+managed care contract terms/analysis,1
+medicare advantage,1
+icd-10 codes,1
+data analytic skills,1
+strong collaboration skills,1
+strong organizational and tracking skills,1
+"bachelor's degree in information technology, computer science, or it related field",1
+"3-5 years of experience with data analytics, systems analysis, or related discipline",1
+sap s4 including hcm module and underlying data tables,1
+sap successfactors recruiting module and underlying data tables,1
+data exploration techniques,1
+binning,1
+pivoting,1
+summarizing,1
+finding correlations,1
+bachelor's degree (ba/bs) or equivalent experience,1
+customer experience measurement methodologies,1
+voice of customer/nps measurement,1
+"bachelor's degree in information systems, data science, business analytics, or related field",1
+4+ years of experience,1
+data analytics tools,1
+4+ years of consulting experience,1
+2+ years of healthcare industry experience,1
+prior authorization,1
+network adequacy and growth,1
+behavioural health,1
+health benefit ratio analysis,1
+3-5 years in a data analyst or business analyst role,1
+itil foundations certificate,1
+pl-300 certification,1
+roadmap development,1
+devsecops,1
+enterprise resource planning (erp),1
+dod security clearance,1
+"bachelor's degree in computer science, information technology, data science",1
+file handling,1
+"bachelor's degree in data/computer science, mathematics or related field (master's preferred)",1
+upstream oil and gas industry experience,1
+5 - 7 years' experience in a technical role,1
+5+ years in oil and gas or data science expertise in reserves analysis,1
+ms power platform,1
+mapping applications,1
+automated workflows,1
+data integrity and governance,1
+digital oilfield technologies,1
+apache dataflow,1
+amazon kinesis,1
+data lakehouse,1
+data quality management,1
+business systems analysis,1
+adobe analytics workspace,1
+bi product development,1
+análise de dados,1
+operações logísticas,1
+workflow improvements,1
+bachelor's degree in business administration,1
+client communication,1
+data-driven solutions,1
+sla compliance,1
+kpi monitoring,1
+"5+ years of relevant experience in business intelligence / analytics, finance, payments",1
+"bachelor's degree or foreign equivalent in electronics engineering, mathematics, statistics, economics, operations research, computer science, or a related field",1
+lightdash,1
+reporting checking,1
+alerting systems,1
+purview,1
+microsoft certifications,1
+sttm creation,1
+data delivery,1
+batch processes,1
+automated processes,1
+numerical problem solving,1
+celonis process mining,1
+signavio,1
+"sap (s/4hana, ecc)",1
+ariba,1
+salesforce data cloud,1
+knowledge layers,1
+amazon neptune,1
+stardog,1
+rpa,1
+bpm,1
+kaizen,1
+lean six sigma,1
+5 to 10 years experience,1
+celonis certified data engineer (ccde),1
+basic knowledge installation and network system,1
+experience in fmcg industry,1
+6+ years of experience in data analytics,1
+statistical and analytical mindset,1
+"bachelor's/master's in mathematics, statistics, or related field",1
+data audit processes,1
+"bachelor's degree in statistics, mathematics, computer science, information systems, business analytics, or related field",1
+s&op planning,1
+database structure and modelling,1
+call centre,1
+workforce,1
+brd documentation,1
+5+ years of experience,1
+totvs,1
+corporate banking,1
+trade finance,1
+treasury,1
+lending,1
+digital analytics models,1
+"formação superior em administração, engenharia, economia, sistemas de informação, e áreas correlatas",1
+itil service management frameworks,1
+12+ years of experience in it support services,1
+data science certification,1
+"master's degree in economics, statistics or related fields from top tier institute",1
+model development or validation experience,1
+advanced statistical and/or quantitative techniques,1
+statsmodels,1
+glms,1
+mixed modeling,1
+multivariate statistics,1
+gradient-boosted trees,1
+5 years experience,1
+systems analysis,1
+business process re-engineering,1
+reporting improvements,1
+vba scripting,1
+mapping products,1
+carto,1
+esri business analyst,1
+5 years of insurance experience,1
+3 years of experience as a data business analyst,1
+product management,1
+relational data,1
+non-relational data,1
+defining kpis,1
+producing key statistics,1
+descriptive analytics,1
+statistical analytics,1
+exploratory analytics,1
+integration,1
+1 ano de experiência em ciências de dados,1
+modelos estatísticos,1
+testes e validação de modelos,1
+concept models,1
+data protection impact assessments,1
+gdpr compliance,1
+data quality metrics,1
+data risk registers,1
+ibm cognos suite,1
+cognos administration,1
+excellent communication,1
+ability to liaise with key stakeholder,1
+5+ years of experience as an analyst,1
+"bachelor's or master's degree in data analytics, data science or closely related field",1
+pharmaceuticals,1
+web and data scrapping,1
+advanced business intelligence,1
+business intelligence tool,1
+reports automations,1
+"degree in actuarial science, analytics, finance, economics, mathematics, information systems, statistics, or other quantitative related fields",1
+cdk,1
+2 years of hands-on experience developing data solutions in a modern cloud environment,1
+infrastructure-as-code methodologies,1
+ferramentas de visualização de dados,1
+2-5 years of hands-on data analyst/associate experience,1
+"bs/btech in mathematics, economics, computer science, information management, statistics or similar field",1
+market research techniques,1
+ai-native products or technologies,1
+degree from indian institutes of technology (iit),1
+data design (relation and dimensional),1
+healthcare payer,1
+vs code,1
+oauth,1
+http basic,1
+dataprep,1
+google suite,1
+2-5 years of full-time work experience,1
+data-driven methods,1
+model performance measurement,1
+3+ years working experience,1
+autonomous driving,1
+auditing,1
+3+ years experience,1
+obiee,1
+cloud developer certification,1
+informatica certification,1
+metodologia ágil,1
+vena,1
+on-premises data server,1
+"bachelor's degree in data analytics, business intelligence, or related field",1
+marketo,1
+iterable,1
+4 or more years of experience in analytics or data related roles,1
+"bachelor's degree in mathematics, statistics, computer science, or economics",1
+proficiency in instagram insights,1
+proficiency in google workspace,1
+basic understanding of data management,1
+basic analytical skills,1
+strong organizational skills,1
+"good communication skills, both written and verbal",1
+ability to work independently and collaboratively,1
+bill of materials (bom),1
+manufacturing erp systems,1
+data management software,1
+data collection systems,1
+p&c insurance,1
+reinsurance,1
+regex,1
+2-4 years of proven and successful experience in business intelligence and analytical environments,1
+"b.s. in computer science, statistics, economics, or finance preferred",1
+m language,1
+database concepts,1
+"bachelor's degree in computer science, information systems, business analytics, or related field",1
+hogan systems,1
+cis (customer information system),1
+als (automated lending system),1
+ilp,1
+3+ years of experience as a data analyst,1
+banking or financial services experience,1
+"bachelor's degree in computer science, information systems, data analytics, or related field",1
+"bachelor's degree in data science, statistics, business, or related field",1
+statistical/mathematical software,1
+data presentation,1
+statistical approaches,1
+analytical approaches,1
+carbon modeling,1
+impact assessment,1
+2+ years of hands-on experience in fraud analytics or a high-tech mature startup,1
+"ms in a highly quantitative field (computer science, engineering, math, operations research, physics, statistics, or related)",1
+"developing, managing, and manipulating large, complex datasets",1
+"5+ years of relevant experience in data analytics, data science or business intelligence role",1
+interpretation of data,1
+market mix modeling,1
+a/b/multivariate testing,1
+media mix modeling,1
+anaconda,1
+rapids,1
+data science packages,1
+1+ years advanced analytical area,1
+generative algorithms,1
+embedding methods,1
+high-performance inference,1
+distributed training,1
+training large generative models,1
+"multiple modalities (text, images, videos)",1
+audio understanding,1
+video understanding,1
+5 years of relevant industry experience,1
+master's degree plus 2 years in data science,1
+at least 2 years of experience with open source languages and tooling used for large-scale data analytics,1
+experience building models in supply chain or logistics,1
+telemetry data insights,1
+route building,1
+data science & analytics,1
+experience working with large data-sets,1
+experience working with clients,1
+experience leading and executing multiple projects,1
+experience clarifying and summarizing complex issues for c-levels,1
+"ba/bs/beng or higher degree with emphasis in business and marketing, computer science, analytics, statistics, economics or equivalent degree/experience",1
+experience in data science & analytics,1
+experience in quantitative analysis focused on goal focused business optimization problems in tech/telco space,1
+effective communication and presentation skills,1
+experience driving action based on data focused insights,1
+experience using data insights and metrics to drive impact and action,1
+"track record of making decisions with uncertainty, finding solutions, being detail-oriented, and delivering results in a highly organized manner",1
+bachelor's degree in a directly related field or equivalent practical experience,1
+travel up to 40,1
+mercurial,1
+"1+ years of experience in data science, data analytics, or a related technical field",1
+conda,1
+graph analytics,1
+2+ years' recent experience as a data scientist,1
+business intuition,1
+3+ years' experience in data science,1
+data process orchestration tools,1
+"ba/bs in data science, computer science, mis, statistics, economics, mathematics, or related analytical field",1
+advanced statistical methods,1
+"4+ years of experience in data science, quantitative research, or a related analytical role",1
+phd degree with quantitative market research experience and records of academic publication,1
+performance marketing,1
+propensity scoring,1
+quasi-experiments,1
+modelagem,1
+programação,1
+computação em nuvem,1
+engenharia de variáveis,1
+teste de stress de modelos,1
+modelos de alta performance,1
+alto recall,1
+altíssima precisão,1
+data platforms,1
+data workbenches,1
+handling and analysing large and diverse datasets,1
+bitbucket,1
+conversion tracking,1
+tag management,1
+attribution modelling,1
+sem,1
+customer retention,1
+ppc,1
+email marketing,1
+machine-learning,1
+classification techniques,1
+review board,1
+5+ years of relevant work experience,1
+bachelor's degree in computer science or equivalent,1
+shiny apps,1
+3 or more years of experience in fmcg / retail / consumer research,1
+"2-3+ years in a role providing data analytics, business intelligence, data science, or similar",1
+ability to communicate findings clearly to both technical and non-technical audiences,1
+a curious mindset and passion for learning about user behaviour and data,1
+5-10 years of experience in data science and ai/ml product development,1
+4+ years of data science experience,1
+tgi,1
+2-5 years of relevant professional experience,1
+data science methodology,1
+mathematics or statistical model,1
+storytelling delivery skills,1
+knime,1
+association rules,1
+sequence analysis,1
+gradient boost,1
+offline evaluation,1
+analytic tools,1
+active investment management,1
+asset allocation,1
+networking,1
+apache libraries,1
+"bachelor's degree in computer science, applied mathematics, engineering, or technology related field",1
+programming or data architecture related certification,1
+realtime data,1
+sequential analysis,1
+"3-5 years of experience in data analytics, consulting, or a related quantitative role",1
+data-driven research,1
+economic efficiency analysis,1
+customer retention analysis,1
+1-2 years of experience working as a frontend developer,1
+angularjs,1
+sap composable storefront (spartacus),1
+css3,1
+pre-processor,1
+web accessibility,1
+climate models,1
+cmip6,1
+era5,1
+catastrophe models,1
+remote sensing,1
+satellite imagery,1
+climate risk,1
+catastrophe risk,1
+insurance risk modeling,1
+esg regulations,1
+retail exp,1
+construção de algoritmos,1
+ética/privacidade de dados,1
+regulamentações,1
+chromadb,1
+tigergraph,1
+"bachelor's degree in computer science, data science, artificial intelligence, or related fields",1
+code management,1
+production data science methods,1
+tfx,1
+3+ years in a product analytics related role,1
+measurement frameworks,1
+quantitative methods,1
+chartio,1
+2+ years of experience in data analytics,1
+funnel optimization,1
+cohort analyses,1
+"degree in math, physics, statistics, economics, computer science",1
+applied stats,1
+mammalian cell culture,1
+bioreactor operations,1
+fed-batch,1
+perfusion,1
+cho cells,1
+media prep,1
+revival,1
+subculture,1
+bioprocess parameters monitoring,1
+data generation,1
+bsc,1
+beng,1
+msc,1
+meng,1
+0-2 years of experience,1
+minimum 5 ans d'expérience en tant que data scientist,1
+techniques statistiques,1
+conteneurs,1
+modélisation prédictive,1
+optimisation des processus,1
+automatisation,1
+gestion des versions,1
+anglais (écrit et oral),1
+versioning,1
+real-time inference,1
+edge ml,1
+4-8 years of experience building scalable models in a production setting on a large volume of data,1
+code repository,1
+supply chain network optimization,1
+customer science,1
+"extract, transform and load",1
+interactive data exploration,1
+data-driven story telling,1
+analytical and statistical knowledge,1
+problem formulation,1
+"communication of findings (visual, verbal, written)",1
+coding languages,1
+degree in maths,1
+degree in stats,1
+degree in computer science,1
+4+ years of professional experience into the field of ai,1
+6 months to 1 year into gen ai,1
+openai technologies,1
+gpt-3,1
+preprocessing,1
+generative model training,1
+understanding skills,1
+5 to 10 years of experience in data science,1
+experience in the commodities sector,1
+"experience analyzing data related to the physical world (transportation, logistics, etc.)",1
+"clean, modular, and well-documented code",1
+"degree in computer science, data science, or related field",1
+análisis espacial,1
+análisis predictivo,1
+six-sigma,1
+visualización de datos,1
+consultoría estratégica,1
+consultoría operativa,1
+análisis de negocios,1
+informática empresarial,1
+nixtla,1
+pricing optimization,1
+predictive maintenance,1
+3 years of working experience,1
+7+ years of experience in a data science role,1
+requests,1
+optimizing quantitative models,1
+ai tools and technologies,1
+operations research (or),1
+statistical,1
+optimization modeling,1
+lps,1
+mips,1
+fico xpress,1
+ilog cplex,1
+azureml,1
+ux principles,1
+behavioral science,1
+contextual inquiry,1
+2+ years of relevant experience,1
+algorithmic knowledge,1
+cloud infrastructure optimization and security,1
+biology,1
+chemistry,1
+client bedrock,1
+test driven development,1
+5+ years of hands-on experience in engineering positions,1
+personalization (p13n),1
+learning to rank,1
+"bachelor's or master's degree in computer science, data science, or a related field",1
+opencl,1
+embedded hardware accelerators,1
+nvidia orin,1
+gstreamer,1
+deepstream,1
+holoscan,1
+cmake,1
+"5-6+ years of experience in marketing analytics, consumer insights, growth analytics, or a related role",1
+b2c,1
+plg,1
+"digital marketing performance metrics (cac, ltv, conversion rates, etc.)",1
+paid media,1
+customer segmentation strategies,1
+4-8 years of prior experience as a data scientist,1
+"masters or phd degree in computer science, statistics, operations research or natural sciences",1
+"phd or masters in computer science, statistics, or a related field",1
+"training, tuning, and deploying models in production environments",1
+recommendations,1
+long-term reward modeling,1
+bandits,1
+rlhf reward modeling/alignment,1
+personalization systems,1
+search engines,1
+cross functional teams,1
+algorithm,1
+data coding,1
+analysis applications,1
+greenhouse gas accounting,1
+full stack engineering,1
+backend,1
+pipelines for processing large-scale media assets,1
+dl frameworks,1
+5+ years of experience in progressive analytical roles,1
+data architecture principles,1
+vertica,1
+greenplum,1
+data orchestration frameworks,1
+workflow management engines,1
+digdag,1
+control-m,1
+netezza,1
+enterprise de tools,1
+in-house de tools,1
+data quality and validation,1
+outlier detection,1
+notebook-based data science workflow,1
+systems integrations,1
+tooling interfaces,1
+erp systems integrations,1
+3+ years of experience with workflow management engines,1
+2+ years experience working with enterprise de tools,1
+synchronous system integration,1
+asynchronous system integration,1
+cloud-based services,1
+serverless computing,1
+measurement approaches,1
+stitchdata,1
+relational dbs,1
+2+ years as a data engineer or software engineer,1
+data marts,1
+graphics pipelines,1
+distributed data processing systems,1
+(multi) gpu training and inference,1
+cuda runtime,1
+fsx,1
+diffusion-based models,1
+unreal,1
+houdini,1
+nuke,1
+iics,1
+cribl,1
+confluent,1
+big panda,1
+adls,1
+data lake storage,1
+cosmos,1
+delta-lake,1
+uc4 job scheduler,1
+google workspace,1
+metaflow,1
+graduate degree in a technical discipline,1
+event hubs,1
+event grids,1
+logic app,1
+infrastructure as code (iaas),1
+real-time and offline analytic processing,1
+2+ years of experience with data,1
+"bachelor's degree in computer science, computer engineering, or relevant technical field",1
+4+ years of overall technology experience,1
+retail or supply chain solutions,1
+secure data transfer,1
+full-stack development,1
+0-3 years of relevant experience,1
+masters degree,1
+phd degree,1
+distributed applications,1
+recommendation model development,1
+foundation model development,1
+open source projects,1
+public clouds,1
+strong experience building integrations with data clean rooms to support multi-party data sharing for ads use-cases,1
+strong understanding of gdpr,1
+differential privacy,1
+data governance best practices,1
+familiarity with digital advertising,1
+understanding of privacy-preserving techniques (e.g,1
+federated learning,1
+synthetic data),1
+experience working with advertisers,1
+publishers,1
+or clean room technology providers,1
+experience with audience activation or measurement,1
+privacy-safe data collaboration,1
+contributed to an ads industry technology standard (e.g vast,1
+openrtb),1
+experience working in the ctv space,1
+8 to 10 years of experience with a bs/ba,1
+or 5 years and an advanced degree,1
+or equivalent work experience,1
+"experience in building and owning a scalable system, service or process or pipeline designed to handle billions of records",1
+experience with test driven development,1
+experience using data quality tools such as amazon deequ or great expectations,1
+x86 architecture,1
+software performance tuning and optimization,1
+cpu,1
+fpga,1
+data storage and processing systems,1
+data annotation,1
+2d/3d perception,1
+mapping,1
+behavior trajectory,1
+language/text,1
+heuristics,1
+embedding search,1
+autonomy evaluation infrastructure,1
+build tools,1
+iaac,1
+storage management,1
+schema management,1
+auditability,1
+elt pipelines,1
+data integrity practices,1
+advanced performance tuning,1
+dataform,1
+cloud composer/air flow,1
+compute engine,1
+artifact registry,1
+cloud build,1
+app engine,1
+b2b integrations,1
+teradata migrations,1
+star standards,1
+dealer management systems,1
+"bs/ba degree in computer science, math, physics, or a related field",1
+mpp system,1
+governing company wide data marts,1
+security and privacy data solutions,1
+full stack experience with analytical technologies,1
+end-to-end analytics systems,1
+project management leadership,1
+query techniques,1
+structured and unstructured data sources,1
+advanced algorithmic concepts,1
+transformation processes,1
+microsoft devops,1
+sdlc concepts,1
+microsoft bi applications,1
+0-2 years of experience in information technology,1
+0-2 years of experience with microsoft bi applications,1
+cloud-based databases,1
+performance troubleshooting,1
+data quality testing,1
+frontend and backend programming,1
+profiling tools,1
+crunch,1
+scalding,1
+backend services,1
+jvm-based data processing frameworks,1
+bs or ms degree in computer science or related technical field,1
+equivalent practical experience,1
+bdt tools,1
+datanet,1
+cradle,1
+end to end projects,1
+engineering and operational excellence,1
+5 years of experience,1
+database engineering,1
+web content accessibility guidelines (wcag) 2.2 aa,1
+assistive technologies,1
+digital accessibility,1
+data lake architecture,1
+clojure,1
+data ops,1
+3 to 14 years of experience,1
+query tuning,1
+iam roles,1
+swagger,1
+openapi,1
+4-6 years experience,1
+"bachelor's degree in computer science, information technology, or related field",1
+2-5.5 years experience,1
+bachelor's degree in computer science/it,1
+message queuing systems,1
+event-hubs,1
+ci-cd,1
+event hub,1
+2+ years experience,1
+5-10 years experience,1
+data vault 2.0,1
+monitoring services,1
+mpp architectures,1
+scalatest,1
+bicep,1
+unity catalog,1
+workflows,1
+synch and asynch system integration,1
+statistical methodology,1
+12,1
+3 years of experience with synch and asynch system integration,1
+3 years of experience working with data infrastructure and data models,1
+3 years of experience with statistical methodology,1
+3 years of experience developing project plans,1
+delivering projects on time within budget and scope,1
+po,1
+data product manager,1
+inglês avançado para leitura e escrita,1
+inglês intermediário para conversação,1
+graduação em ciência da computação,1
+graduação em engenharia da computação,1
+graduação em sistemas da informação,1
+graduação em engenharia de software,1
+3 years of experience working with data infrastructure and data models by performing exploratory queries and scripts,1
+3 years of experience with statistical methodology and data consumption tools,1
+3 years of experience developing project plans and delivering projects on time within budget and scope,1
+3+ years of experience managing data products & pipelines (data ingestion & transformation) on cloud data platforms,1
+"handling data issues, collaborating with data feeder teams, and raising fixes for unresolved discrepancies",1
+database recovery models,1
+"working with cross-functional teams (data engineers, business intelligence teams, infrastructure teams)",1
+6-9 years experience,1
+distributed data processing frameworks,1
+modern data lake architectures,1
+5 years experience in data-intensive systems,1
+multinational company experience,1
+cloud with micro-services,1
+data engineer,1
+on-prem data environment,1
+datamarts,1
+incremental delivery practices,1
+proficiency in english,1
+service-oriented architecture (soa),1
+data masking techniques,1
+"infrastructure as code (iac): terraform, tekton",1
+automation frameworks,1
+analytics applications,1
+cloud compute,1
+cloud dwh,1
+cloud analytics,1
+distributed storage,1
+scalable applications,1
+ml/ai,1
+intellij,1
+teamcity,1
+bit bucket,1
+ab initio gde,1
+ab initio bre,1
+cloud native technologies and patterns,1
+"ab initio: co op graphs, gde, express it, data profiler, conduct it, control center, continuous flows",1
+"data validation, cleansing, enrichment and data controls",1
+"avro, parquet, protobuf, iceberg, delta",1
+scalable backend systems,1
+sox-compliant processes,1
+6-9 years of overall technology experience,1
+pivotal tracker,1
+running and scaling applications on cloud infrastructure,1
+aas,1
+english proficiency,1
+transformation,1
+cloud native technologies,1
+"design, optimization and maintenance of data models and data structures",1
+co op graphs,1
+gde,1
+express it,1
+data profiler,1
+conduct it,1
+control center,1
+continuous flows,1
+cleansing,1
+enrichment,1
+data controls,1
+protobuf,1
+dask,1
+sybase,1
+key vault,1
+ibm datastage,1
+data vault modeling,1
+kimball methodology,1
+inmon methodology,1
+data lake design,1
+4+ years' relevant experience,1
+experience with open-source project management and governance,1
+backend systems infrastructure,1
+refactor/rewrite system,1
+event-driven architecture,1
+memcached,1
+analyze log,1
+min. 3 years of working experience as software engineer or equivalent,1
+7 years overall it experience,1
+4 years of work experience,1
+eventbridge,1
+data lakehouse architecture,1
+iceberg format,1
+4 to 14 years of experience,1
+excellent written & spoken communication skills,1
+time management skills,1
+any cloud skills,1
+extollo,1
+multidimensional databases,1
+distributed data systems,1
+logistics,1
+at least 4 years of experience,1
+data transforming,1
+healthcare data,1
+mrp,1
+orm,1
+business logic,1
+statistical knowledge,1
+distributed data frameworks,1
+engineering standards,1
+artificial intelligence (ai) copilot,1
+m365 applications,1
+insight development,1
+data standardization,1
+3 years of data analytics experience,1
+cursor,1
+windsurf,1
+2+ years of experience in an analytical role,1
+"bachelor's degree in quantitative field (math, statistics, economics, engineering)",1
+a/b/n testing,1
+personalization efforts analysis,1
+one to five years of prior equity/investment/scientific research or consulting experience,1
+fundamental research,1
+technical coding/programming,1
+healthcare software,1
+payer systems,1
+healthcare operations,1
+root cause and corrective action,1
+rcca,1
+"2+ years of experience with healthcare software, payer systems, or healthcare operations",1
+"degree in a quantitative field (e.g., mathematics, computer science, physics, economics, engineering, statistics, operations research, quantitative social science)",1
+software development principles and architecture,1
+experience working with customers across teams,1
+healthcare consulting,1
+healthcare administration,1
+advanced degree in healthcare management,1
+advanced degree in business,1
+digital analytics,1
+ecommerce,1
+3-5 years experience,1
+3 years of working experience in data analytics,1
+bachelor degree or above in quantitative field,1
+data blending,1
+cleaning and transforming data,1
+1-3 years of relevant professional experience,1
+financial principles,1
+process modeling,1
+simulation scenarios,1
+2+ years of experience as a data analyst,1
+data analytics - expert,1
+4+ years of experience in b2b analytics,1
+go-to-market analytics experience,1
+"experience working with and supporting gtm teams (sales, marketing, revops)",1
+analyzing large datasets,1
+cross-functional work,1
+quantitative reasoning,1
+building metrics,1
+2+ years of related experience,1
+marketing mix modeling,1
+b2b saas,1
+healthcare performance metrics,1
+hedis,1
+ncqa,1
+value-based care frameworks,1
+written communication,1
+verbal communication,1
+total cost of care,1
+utilization metrics,1
+electronic medical records,1
+certified healthcare data analyst (chda),1
+3+ years of experience in healthcare analytics,1
+power platform,1
+6 months experience,1
+bachelor's degree in computer science or information systems or related field,1
+experience as data or business intelligence manager or architect,1
+data design,1
+2+ years of experience in a data analyst role,1
+healthcare industry standards,1
+compliance regulations,1
+5-7 years of experience in a related role as data analyst or data engineer,1
+2-5 years of proven experience as a data analyst or similar role,1
+data instrumentation,1
+managing large and complex datasets,1
+connecting with developers,1
+identifying and investigating abnormal data patterns,1
+"integrating data from secondary marketplaces (amazon, walmart)",1
+warehouse management principles,1
+structuring efficient data storage solutions,1
+gtm (google tag manager),1
+web hooks,1
+pixels,1
+server-side tracking,1
+browser-based tracking,1
+elevar,1
+cro principles,1
+campaign manager,1
+search ad 360,1
+kantar,1
+nielsen,1
+comscore,1
+formulas,1
+vlookups,1
+plx,1
+data dog,1
+operational tools,1
+infrastructure services,1
+"3-5+ years in bi analysis, data analytics, or a related field",1
+qliksense,1
+business reporting,1
+reporting pipelines for automated insights,1
+database structures,1
+identify business trends,1
+detect anomalies,1
+recommend improvements,1
+collaborate with cross-functional teams,1
+present data insights effectively,1
+data governance and security best practices,1
+fixing structural errors,1
+removing duplicates,1
+extracting,1
+discovering patterns,1
+3-4 years of experience,1
+automated reports,1
+quantitative coursework,1
+4-6 years of experience in a data driven role,1
+fixed income markets,1
+3+ years of experience in data focused role,1
+"bachelor's degree in math, economics, computer science or similar domain",1
+packaging code,1
+app deployment,1
+coding best practices,1
+designing and running a/b/n experiments,1
+multi-armed bandit,1
+synthetic controls,1
+modeling techniques,1
+"bachelor's degree in data science, statistics, logistics, supply chain management, or a related field",1
+3+ years of experience in a data analytics or business intelligence role,1
+"bachelor's degree in computer science, data science, analytics, or a related field",1
+cloud billing systems,1
+"bachelor's degree in computer science, statistics, data science, or related field",1
+two years of experience in community work or community centered activities,1
+high school graduation or equivalent and six years of experience in community work or community centered activities,1
+one year of experience in community work or community centered activities,1
+writing,1
+qualitative reasoning,1
+1 year of professional experience,1
+consulting roles,1
+private equity,1
+esg/sustainability,1
+4+ years of hands-on experience as a data or business analyst,1
+adaptive insights,1
+manipulating and extracting value,1
+5+ years in analytics,1
+b2b,1
+6+ months of related experience,1
+media/marketing research,1
+consumer insights,1
+business consulting,1
+quantitative research,1
+qualitative research,1
+statistical software packages,1
+datorama,1
+building infrastructure that supports decision-making,1
+strong programming fundamentals,1
+bi programs,1
+4+ years of relevant experience,1
+mba/master's preferred,1
+udemy,1
+data camp,1
+4+ years of work experience as a data analyst in a saas company,1
+bachelor's degree in a quantitative field,1
+"analytic skills (investigation, modeling, mapping, gap analysis)",1
+ai-driven analytics,1
+"elt (extract, load, transform) tools",1
+fraud analysis tools,1
+bivariate analysis,1
+feature reduction,1
+"master's degree in statistics, mathematics, data science, computer science or related field",1
+1+ years of hands-on experience within a data analytics team,1
+"bachelor's degree in business, data analytics, or stem are preferred",1
+3+ years of it experience,1
+3+ years of extensive experience as a data analyst,1
+system and technology integration/collaboration,1
+technical writing/documentation,1
+v-lookups,1
+accounting,1
+"3+ years of retail operations, channel marketing analytics or relevant experience",1
+microsoft and google suite expert proficiency,1
+"bachelor's degree in business, economics, statistics, or data science",1
+"1-2 years of professional experience in analytics, data science, or similar areas",1
+a/b analysis,1
+experience in report creation,1
+problem-solving and troubleshooting skills,1
+ability to work independently and as part of a team,1
+strong communication and collaboration skills,1
+reporting programs,1
+salesforce crm analytics,1
+einstein analytics,1
+7+ years data analytics experience (ba/bs),1
+5+ years data analytics experience (mba/ma/ms),1
+análise exploratória de dados,1
+bachelor's degree in data science/statistics/economics/computer science,1
+insights,1
+mining large data sets,1
+query datasets,1
+end-to-end analysis,1
+quantitative discipline (desirable),1
+business discipline (desirable),1
+modern data stack tech,1
+adobe workspace,1
+"0-2 years of experience in data analytics, data strategy, and reporting",1
+inglês básico a intermediário,1
+kpi designer,1
+power point,1
+vision engineering,1
+inteligência artificial (artificial intelligence),1
+otimização (optimization),1
+simulação (simulation),1
+"bachelor's degree in statistics, mathematics, or computer science",1
+querying large datasets,1
+automating analysis,1
+predictive analytics models,1
+5 to 9 yrs,1
+"1-3 years of experience in operational analytics, business intelligence, or a similar role",1
+"bachelor's degree in business administration, statistics, computer science, or a related field",1
+healthcare experience,1
+1-2 years experience,1
+modelação de dados orientada a relatórios,1
+modelos dimensionais,1
+estrela,1
+floco de neve,1
+automated reporting,1
+kpi definition and tracking,1
+workflow streamlining,1
+métricas de marketing,1
+publicidad digital,1
+conversiones,1
+roi,1
+automatización de reportes,1
+insurance industry,1
+user personalisation solutions models,1
+product,1
+2+ years for data analyst,1
+"bachelor's degree in computer science, information management or related technical fields",1
+3 days in office,1
+tabular models,1
+multi-dimensional models,1
+sits,1
+hesa data submission,1
+3 to 5 years of experience in a data-focused role,1
+1 to 3 years of relevant analytics experience,1
+"advanced degree in business administration, computer science, it or information management",1
+"digital tracking - omniture/adobe analytics, clickstream",1
+supermetrics,1
+automação de processos,1
+integração de plataformas de analytics,1
+manipulação de dados,1
+marketing digital,1
+mídia de performance,1
+plr,1
+erp de saúde (tasy),1
+"materiais e medicamentos (anvisa, simpro, brasíndice)",1
+"classificação de materiais (opme, consumo, dispositivos)",1
+rotinas assistenciais,1
+a/b-test analyses,1
+event-tracking implementation,1
+data documentation,1
+up to 2 years of experience,1
+slate,1
+jenzabar,1
+infomaker,1
+basic statistics,1
+business acumen,1
+minimum 2 yrs experience in crm slate,1
+minimum 2 years experience in crm jenzabar & infomaker,1
+experience working within a college or university setting,1
+"internships in data analytics, business intelligence or related fields",1
+backup and recovery,1
+managing data flows,1
+affiliate marketing,1
+data integrity best practices,1
+it audit,1
+control testing,1
+itgc,1
+sox,1
+sop designing,1
+iso27001,1
+incident management,1
+itgc audit,1
+sox audit,1
+btech,1
+mtech,1
+bca,1
+computer systems,1
+statistical packages,1
+reporting packages,1
+"bachelor's degree in computer science, information systems, mathematics, statistics, or related field",1
+proven working experience as data analyst or similar role,1
+experience managing large-scale databases,1
+experience managing master data,1
+"familiarity with call center operations and metrics (average handle time, first call resolution)",1
+2+ years of experience in a related field,1
+"bs/ba/ms in an analytical field (e.g., statistics, applied mathematics, computer science, finance)",1
+3+ years of analytics experience,1
+"bachelors or masters in a quantitative field (engineering, statistics, math, economics, computer science)",1
+creating datamarts,1
+debug,1
+optimize existing code,1
+0-2 years of relevant experience,1
+bachelor's degree in data-related fields,1
+churn/attrition modeling,1
+cltv models,1
+behavior analytics,1
+4-5 years of proven experience,1
+bachelor's degree in engineering/mathematics/statistics,1
+certifications in data intelligence/bi reporting/ai,1
+powerautomate,1
+8 years experience,1
+1+ year of relevant working experience in data science / data analytics and finance,1
+practical experiences in data analytics,1
+project work,1
+banking & finance sector,1
+digitalization in the financial industry,1
+3-6 years of experience in a data analytics role with focus on crm or loyalty marketing,1
+customer data,1
+lifecycle marketing metrics,1
+presenting complex insights to marketing and commercial stakeholders,1
+managing and integrating data from multiple platforms,1
+loyalty apps,1
+campaign performance reporting,1
+customer segmentation,1
+performance optimisation,1
+customer analytics platforms,1
+power calculations,1
+confounder identification,1
+deepspeed,1
+ai research,1
+distributed learning algorithms,1
+correlation analysis,1
+metrics frameworks development,1
+user cohorts,1
+funnels,1
+time-series datasets,1
+2 years of experience working in the games industry as a data scientist,1
+"8 years of experience with phd in statistics, econometrics, mathematics, engineering or relevant quantitative field",1
+"10+ years of experience with master degree in statistics, econometrics, mathematics, engineering or relevant quantitative field",1
+prediction modeling,1
+appsflyer,1
+sensortower,1
+user acquisition (ua),1
+customer relationship management (crm),1
+experience in crypto industry,1
+econometric methods,1
+"3+ years of experience in fraud management, fraud strategy, or fraud operations",1
+developing fraud prevention strategies and procedures,1
+"bachelor's degree in a quantitative field such as finance, statistics, mathematics, operations research, engineering, computer science",1
+1+ years of experience as a data scientist or data analyst,1
+experience building aggregates and optimizing data workstreams,1
+"bachelor's degree in a mathematic, scientific or information technology field of study",1
+master's degree preferable,1
+cross-domain collaboration,1
+quantitative programming,1
+data.table,1
+dplyr,1
+dataframe-based library,1
+analysis and interpretation of data,1
+ability to manage multiple workstreams simultaneously,1
+2+ years of industry experience with a master's degree,1
+2+ years of industry experience with a phd degree,1
+attention models,1
+glm,1
+graph models,1
+code quality,1
+ai/ml frameworks,1
+advana,1
+graphical processing units (gpus),1
+3+ years of experience,1
+bachelor of science degree in computer science or closely related it field,1
+human qa pipelines,1
+offline scoring,1
+quality metrics,1
+ci integration,1
+feedback loops,1
+human-in-the-loop systems,1
+qa workflows,1
+healthcare,1
+mental health,1
+time-series,1
+tf-idf,1
+6 years of relevant experience,1
+advanced degree (masters or phd),1
+5+ years of experience with data querying languages,1
+10+ years of experience doing complex quantitative analysis in product analytics,1
+10+ years of experience communicating the results of analyses to leadership teams,1
+"degree in computer science, engineering, mathematics, statistics, operations research",1
+"bachelor's degree in computer science, computer engineering, relevant technical field, or equivalent practical experience",1
+stats models,1
+3 - 8 years of experience in data science or advanced analytics,1
+2 - 3 years in the media or entertainment domain,1
+0 years with bs/ba,1
+4 years no degree,1
+ts/sci clearance,1
+polygraph,1
+"ml, cv, and/or graphics pipelines",1
+large-scale distributed data processing systems,1
+generative models,1
+end-to-end multimedia systems and algorithms,1
+knn,1
+model building,1
+0-3 years of prior work experience,1
+2 years of professional experience,1
+cloud providers,1
+manufacturing processes,1
+engineering processes,1
+ui/ux,1
+human-machine interaction,1
+9+ years of relevant industry experience,1
+6+ years with phd,1
+ugc/content understanding,1
+prototyping,1
+building and scaling derived data assets,1
+strong technical and troubleshooting techniques,1
+"bachelor's degree or master's degree in computer science, mathematics or stem related discipline",1
+1+ years of experience as an analyst in a client facing role,1
+3+ years experience in data science roles,1
+ml/ai techniques,1
+database queries,1
+promod,1
+plexos,1
+auroraxmp,1
+ge maps,1
+dayzer,1
+pss/e,1
+powerworld,1
+visual basic,1
+influence diagrams,1
+"master's degree in engineering, mathematics, economics, operations research, applied mathematics, computer science, or power system economics",1
+electric utility industry experience,1
+data analytics certification,1
+optimization certification,1
+gensim,1
+hue,1
+caffe,1
+caffe2,1
+text analytics,1
+simulation modeling,1
+"b.s in computer science, information technology, statistics, analytics, mathematics, engineering or related scientific field",1
+seven (7) years of experience performing data science in corporate setting,1
+"m.s. and/or ph.d. in engineering, computer science, or related scientific discipline preferred",1
+"bachelor's degree in computer science, mathematics, statistics, data science, economics or similar field",1
+advanced degree preferred,1
+database manipulation,1
+graph data schemas,1
+data streams,1
+"ph.d. in computer science, applied mathematics focusing on numerical analysis, high performance computing, operations research, physics, engineering, or a quantitative related field",1
+"ms in computer science, applied mathematics focusing on numerical analysis, high performance computing, operations research, physics, engineering, or a quantitative related field with at least 5 years of related working experience developing simulation models and leveraging foundation models",1
+anylogic,1
+5 years of related working experience,1
+mathematical modeling,1
+difference-in-difference,1
+4-6 years experience (bsc),1
+2-5 years experience (msc),1
+1-3 years experience (phd),1
+1-4 years of data analyst/ml/ai engineering work experience,1
+end-to-end solutions,1
+learning to rank (ltr),1
+elasticsearch (dense retrieval),1
+ranking models,1
+pointwise,1
+pairwise,1
+listwise,1
+semantic search,1
+hybrid retrieval,1
+similarity functions,1
+annoy,1
+clickstream data,1
+user sessions,1
+query logs,1
+ndcg,1
+map,1
+query understanding,1
+ranking pipelines,1
+credit risk strategies,1
+acquisition underwriting,1
+line assignment,1
+pricing,1
+portfolio credit line increase,1
+credit line decrease,1
+authorization,1
+account closure,1
+operational monitoring,1
+tracking automation,1
+tfls,1
+cloud-based deployment,1
+komodo health,1
+definitive healthcare,1
+2 years of related experience,1
+"master's degree in computer science, information systems, math, data science in the life sciences sector, or related field",1
+palantir,1
+minimum 3+ years of relevant data science experience,1
+cost modeling,1
+product design (hardware),1
+manufacturing,1
+mechanical engineering,1
+algorithm design,1
+cloud systems,1
+drift detection,1
+3-7 years of experience in data science or applied ml,1
+active ts/sci clearance,1
+experience working in classified computing environments,1
+bachelor's degree in data science/informatics or digital health informatics,1
+2 years of experience in a data analyst or data scientist role,1
+2 years of experience in ophthalmic diagnostic devices and related software,1
+"2 years of experience in applying knowledge of optics, eye anatomy, and the visual system",1
+2 years of experience in applying knowledge of eye pathologies and treatments managed by ophthalmologists and optometrists,1
+1 year of experience in deriving technical recommendations and specifications from the analysis of measured data,1
+clinical research,1
+claude,1
+falcon,1
+inference,1
+natural language text,1
+2+ years in consulting/data science/marketing analytics roles,1
+"bs/ba required, advanced degree a plus",1
+science,1
+7+ years of experience in analytical roles,1
+notebook-based explorations,1
+"5+ years of experience in decision science, analytics, business intelligence, or a related field",1
+experience working with retail data or sales analytics,1
+"bachelor's degree in data science, analytics, computer science, statistics, mathematics, economics, business, or a related field",1
+graph-structured data and analytics,1
+financial and banking data analytics,1
+gps technology,1
+1-3 years of experience in a similar role,1
+active top secret clearance,1
+anthropic,1
+soc 2,1
+fedramp,1
+enterprise ai deployment,1
+client libraries,1
+extreme programming,1
+clean code,1
+unit tests,1
+client management,1
+ai alignment,1
+self-management,1
+independent work,1
+english fluency,1
+designing experiments,1
+cloud-based ml deployment,1
+3+ years of experience in applied ml or data science roles,1
+"phd in computer science, statistics or related technical field",1
+ms in computer science/statistics with 3+ years of experience,1
+3+ years of experience in data science at a consumer internet company,1
+statistical techniques for modeling and predicting user behavior,1
+working with product teams to drive product strategy and tactics with insights and modeling,1
+"degree in math, physics, statistics, economics, computer science, or other quantitative fields",1
+mca/mtech/msc statistics or economics/btech/mba or equivalent in computer science/statistics or related areas,1
+computer science fundamentals,1
+technical skills,1
+building and deploying scalable analytics based models,1
+exposure to banking preferable,1
+2+ years of experience in data science or a related field,1
+excellent communication and presentation skills,1
+hybrid team environment,1
+financial industry,1
+análise descritiva,1
+probabilidade,1
+regressão,1
+inferência,1
+testes de hipóteses,1
+modelos de otimização,1
+métodos quantitativos,1
+automatizações de fluxo,1
+modelos estatísticos preditivos,1
+modelos estatísticos prescritivos,1
+análise de correlação,1
+análise de casualidade,1
+manipulação de dados estruturados,1
+manipulação de dados não estruturados,1
+economia,1
+finanças,1
+engenharia,1
+ciência da computação,1
+"engineering master's degree or phd in data science, statistics, mathematics, or related fields",1
+poetry,1
+sphinx,1
+mkdocs,1
+jupyter-book,1
+unittest,1
+evidently,1
+3+ years of experience in data science,1
+credit/fraud risk modeling,1
+decisioning systems,1
+data scientist,1
+consultoría - proyectos,1
+árboles,1
+regresiones,1
+modelos de optimización lineal,1
+optimización matemática,1
+plsql,1
+customer lifetime value (clv) modelling,1
+churn modelling,1
+purchase propensity modelling,1
+audience segmentation,1
+customer lifecycle scoring,1
+1-3 years of experience,1
+bokeh,1
+"elementary physics and mathematics (acceleration, force, vector arithmetic)",1
+"bachelor degree in science or engineering with physics, mathematics and numerical programming courses",1
+minimum gpa of 3.5/4.0 scale,1
+webscraping,1
+data sintética,1
+feature store,1
+1 año de experiencia en data science,1
+"bachiller en física, matemáticas, estadística, economía, ingeniería de sistemas, mecatrónica, ingeniería de software o afines",1
+bachelor's degree in data science,1
+bachelor's degree in artificial intelligence,1
+pricing optimisation,1
+elasticity modelling,1
+propensity analysis,1
+communicating,1
+presenting,1
+influencing,1
+negotiating,1
+masters,1
+artificial intelligence (ai),1
+model testing,1
+ggplot,1
+anomaly detection methods,1
+"at least two years of experience working with large, complex datasets",1
+2+ year similar hands-on experience,1
+model testing and validation,1
+"cleaning, transforming and visualizing large data sets",1
+unstructured logs,1
+audio,1
+image,1
+deploying models into production,1
+batch jobs,1
+fraud detection and prevention,1
+manipulación de datos,1
+análisis estadístico,1
+algoritmos genéticos,1
+particle swarm optimization,1
+clasificación de texto,1
+4+ years work experience,1
+bi solution,1
+observability,1
+vertex ai,1
+production-ready ai systems,1
+oss/bss systems,1
+ran data,1
+financial trade surveillance,1
+dql,1
+aprendizaje automático,1
+control de versiones,1
+ciencia de datos,1
+"inglés intermedio-avanzado conversacional y de lectura técnica, mínimo b2",1
+1 to 2 years of experience,1
+continuous model delivery,1
+openshift,1
+cloud-native technologies,1
+kserve,1
+2-4 years of data science experience in banking/financial services,1
+large models,1
+artificial intelligence algorithms,1
+slm training,1
+distillation frameworks,1
+parallel algorithms,1
+"master's degree or phd in data science, computer science, mathematics, physics, statistics, econometrics, quantitative methods or related field",1
+5+ years of experience in data domain,1
+2+ years in data science roles,1
+prescriptive analytics,1
+6 months or 2 years' experience,1
+digital engineering,1
+development,1
+ai ethics,1
+5 years uk residency,1
+security check (sc) security clearance,1
+encoder-decoder architectures,1
+deepseek,1
+qwen,1
+processing and extracting information from unstructured data sources,1
+word documents,1
+emails,1
+audio files,1
+gradio,1
+running and testing models on local in-house infrastructure,1
+gpu environments,1
+file-based data access,1
+business intelligence (bi),1
+tuning e miglioramento continuo dei modelli ai,1
+progettazione e sviluppo di modelli ai,1
+ottima conoscenza della lingua inglese,1
+"laurea in ingegneria/informatica, statistica, matematica/fisica",1
+prediction,1
+inferential tasks,1
+launch experiments,1
+analytics pipelines,1
+5 years of experience with analysis applications,1
+2 years of experience with master's degree,1
+orchestrating workflows,1
+survey data,1
+social data,1
+privacy compliance,1
+bachelor of science,1
+amazon,1
+"b.s in computer science, mathematics, statistics, physics, or a related data field",1
+superset,1
+snaplogic,1
+pinot,1
+distributed olap datastores,1
+distributed frameworks,1
+persistence architecture,1
+data service development,1
+large scale data processing,1
+strong programming skills,1
+data-driven workflow tooling,1
+kappa architecture,1
+financial and people system domain knowledge,1
+3+ years as a data engineer or similar role,1
+"2+ years of experience designing, developing, and maintaining robust data models from structured and unstructured sources",1
+platform engineering,1
+cloud bigdata,1
+sqoop,1
+mlib,1
+ambari,1
+ranger,1
+mobile development,1
+itil,1
+functional testing,1
+defect tracking,1
+incident tracking,1
+application and integration middleware,1
+1 year experience sdlc,1
+4 years experience defect or incident tracking software,1
+4 years experience technical documentation,1
+2 years experience itil framework,1
+2 years experience leading teams,1
+"bachelor's degree engineering, computer science, cis, or related field",1
+"master's degree computer science, cis, or related field",1
+cloud-native technologies and frameworks,1
+resilience,1
+cloud networking,1
+vpc design,1
+subnetting,1
+security groups,1
+networking fundamentals l2 to l7,1
+troubleshooting in production environments,1
+data vault,1
+medallion,1
+segment,1
+cdps,1
+bidders,1
+pacers,1
+yield optimizers,1
+identity graphs,1
+dmps,1
+audience targeting,1
+1p segments,1
+3p segments,1
+brand lift measurement,1
+incrementality-based measurement,1
+outcomes measurement,1
+inventory reservations,1
+oms,1
+cloud-based applications,1
+modern programming languages,1
+legal compliance,1
+ads regulations,1
+entity resolution,1
+1 3 years experience as data engineer,1
+"3+ years of experience writing, debugging and managing embedded systems software stack",1
+automating debugging processes for software and firmware stacks,1
+debugging issues during board bring up,1
+integrating new hardware systems,1
+openbmc firmware stack,1
+linuxboot,1
+u-root,1
+tianocore,1
+kernel development,1
+tpms/hsms,1
+trusted execution environments,1
+cloud databases,1
+structured data,1
+semi-structured data,1
+"bachelor's degree (stem, quantitative or related field)",1
+data normalisation,1
+multiple transformation steps,1
+ingesting and processing data,1
+change control,1
+"communicating timelines, expectations and progress",1
+at least 4 years experience working in a data role,1
+data conversion,1
+de-duplication,1
+gui tools,1
+"file commands (copy, move, delete)",1
+healthcare data standards,1
+inman,1
+scio (built on apache beam),1
+apache beam,1
+hendrix ml,1
+flyte,1
+data access,1
+data storage optimization,1
+ml data processing,1
+inference pipelines,1
+nrt (near real time) systems,1
+dspy,1
+data-driven development,1
+batch inference,1
+sqs,1
+secretsmanager,1
+5+ years of work experience as a data engineer,1
+microsoft fabric technologies,1
+3-5 years of professional experience,1
+actblue,1
+actionkit,1
+action network,1
+civis,1
+ngpvan,1
+everyaction,1
+designing or developing analytical models,1
+3+ years of experience in software development,1
+"bachelor's degree in computer science, engineering or related field",1
+metadata,1
+dependency and workload management,1
+cloudformation,1
+apache dolphin,1
+privacy standards,1
+mandarin,1
+database fundamentals,1
+data quality frameworks,1
+orchestration tools,1
+3 years of work experience,1
+green field data modernization,1
+legacy data modernization,1
+"4+ years of experience in designing, developing, and maintaining robust data models from structured and unstructured sources",1
+experience leveraging excellent communication and stakeholder management skills,1
+atlanta,1
+batch and realtime pipelines,1
+analytics schema on top of unstructured data,1
+proof-of-concepts,1
+low level data infrastructure,1
+data products,1
+bigtable,1
+autosys jil,1
+trade surveillance domain knowledge,1
+gen ai tools exposure,1
+5+ years combined experience,1
+autosys or equivalent scheduling tool,1
+ison,1
+ftp,1
+ndm,1
+hightouch,1
+metaplane,1
+dags,1
+1+ years commercial development experience,1
+1+ years cloud and/or big-data platforms experience,1
+"b.s./m.s. in computer science, physics, applied mathematics, or equivalent experience",1
+data storage and computing,1
+large data sets,1
+full software development life cycle,1
+coding standards,1
+continuous deployments,1
+operational excellence,1
+designing databases,1
+warehouses,1
+analytical system,1
+matillion,1
+tb scale datasets,1
+bachelors degree,1
+3+ years of experience in test development and software development,1
+developing experiments to test hypotheses,1
+video players,1
+dimensional data models,1
+modern web frameworks,1
+agent architectures,1
+ad serving,1
+inventory sharing,1
+programmatic integrations,1
+ssps,1
+integration frameworks,1
+header bidding,1
+server-side auctions,1
+audience onboarding,1
+publisher policies,1
+frequency caps,1
+sensitive categories,1
+taxonomy mapping,1
+inventory management systems,1
+campaign setup,1
+measurement,1
+troubleshooting integration issues,1
+"extract, load, transform (elt)",1
+medallion data architecture,1
+4+ years of analytics focused experience,1
+"bachelor's degree in engineering, computer science, analytics, or equivalent practical experience",1
+vpc,1
+bachelors in computer science,1
+debezium connectors,1
+"2+ years of experience working with infrastructure as code, configuration management, and monitoring tools",1
+6+ years of overall technology experience,1
+ingestion,1
+processing of large data sets,1
+semantic data models,1
+data notebooks,1
+event-based data systems,1
+pulsar,1
+compute,1
+serverless functions,1
+version-controlled data infrastructure,1
+google tools,1
+backend engineering,1
+search infrastructure,1
+queueing systems,1
+at-least-once message delivery,1
+shipping scalable and reliable user-facing products,1
+computer science background,1
+full-text search,1
+lucene,1
+solr,1
+large scale data processing technologies,1
+tuning throughput of complex asynchronous system,1
+big query ml,1
+professional data engineer,1
+bachelor's degree in computer science engineering,1
+apache sqoop,1
+apache ni-fi,1
+cloudera,1
+rdbms system,1
+cloudera data platform,1
+2+ years of relevant professional experience,1
+"bachelor's degree in computer science, engineering, mathematics, statistics, or related field",1
+polars,1
+2-3 years of hands-on experience as a data engineer or similar role,1
+adls gen2,1
+hdinights,1
+low latency data processing,1
+stream/micro processing framework,1
+post-secondary education in quantitative field,1
+data platform architectures,1
+mentoring junior data engineers,1
+at least three-years of experience,1
+microsoft intune data,1
+mobile device and application management data,1
+idw,1
+mobile platform engineering,1
+mobile technologies,1
+security protocols,1
+microsoft intune,1
+mobile device management,1
+application management,1
+modern workplace tools,1
+powershell scripting,1
+semantic models,1
+intune reporting,1
+intune data,1
+intune compliance,1
+intune device,1
+intune policy management,1
+intune metrics,1
+intune monitoring,1
+splunk data and reporting,1
+sentinel data and reporting,1
+hr data and reporting,1
+mobile defender data and reporting,1
+aad-active directory,1
+data assurance,1
+mobile analytics,1
+adf automation,1
+key vault management,1
+app proxy,1
+kql,1
+xml data formats,1
+software development,1
+mobile,1
+three or more years in data analytics,1
+intune data reporting,1
+batch data processing,1
+software development tools,1
+5+ years of experience in data analytics,1
+business performance analysis,1
+"bachelor's degree or higher in computer engineering, computer science, or it-related fields",1
+"fluent in english: toeic 750+, toefl ibt 98+, or ielts 6.5+",1
+proven experience as a data engineer or in a similar role,1
+problem-solving and analytical skills,1
+communication and teamwork abilities,1
+athena,1
+4+ years,1
+be/btech/mca,1
+modelagem de dados,1
+soluções analíticas,1
+arquitetura de soluções analíticas,1
+frameworks,1
+bancos de dados,1
+documentação de processos analíticos,1
+desenvolvimento de analytics,1
+boas práticas de programação,1
+inglês avançado,1
+liderança técnica,1
+"graduação em engenharia ou ciência de dados, sistemas de informação, ciência ou engenharia da computação",1
+data interpretation and analysis,1
+data flow,1
+finance concepts,1
+investment banking concepts,1
+less than 2 years of professional experience,1
+master or bachelor's degree in computer science / data analytics,1
+"database engines (relational, key-value, big-data)",1
+backend databases,1
+b.tech/b.sc. in industrial/information systems engineering,1
+security practices,1
+data accuracy,1
+data compliance,1
+"bachelor's degree in computer science, information technology, or a related field",1
+"bachelor's degree in engineering, data science, social science, or related fields",1
+communicating and presenting findings to non-technical stakeholders,1
+social media measurement,1
+bachelor's degree in technical or research-oriented field,1
+"bachelor's degree in computer science, statistics, mathematics, or related field",1
+relevant data analytics experience,1
+digital analytics tools,1
+4 years developing marketing performance measurement,1
+3 years experience working at/for a digital marketing agency,1
+data query,1
+iso 27001,1
+frm,1
+cfa,1
+crma,1
+executive presentation,1
+assertive communication,1
+lic. en actuaría,1
+ing. industrial,1
+planner,1
+trello,1
+2 years in data science or analytics roles,1
+"bachelor's degree in computer science, mathematics, statistics, economics, or related quantitative field",1
+advanced degrees (masters or phd),1
+modélisation de données,1
+suite google,1
+kpi opérations,1
+kpi supply chain,1
+self-service tools,1
+"3+ years of experience in a data analyst, data scientist, or another analytical role",1
+"b.a/b.s in a quantitative field such as mathematics, statistics, engineering, or business analytics",1
+master's degree in data science,1
+master's degree in statistics,1
+master's degree in mathematics,1
+master's degree in operations research,1
+mllib,1
+3+ years of experience in data science or analytical role,1
+supervised models,1
+unsupervised models,1
+ai model integration,1
+ai model lifecycle management,1
+ai model updating,1
+ai model retraining,1
+"master's degree in computer science, data science, statistics, or related field",1
+fluent english,1
+data science libraries,1
+scenario planning,1
+data-driven insights,1
+advanced english proficiency,1
+"3+ years of experience in data science, analytics, or related roles",1
+"bachelor's or master's degree in a quantitative field (mathematics, statistics, computer science, engineering, economics)",1
+"bachelor's degree in data science, computer science, engineering or related degrees",1
+ml techniques,1
+kdd,1
+crisp,1
+sdlc methodologies,1
+business intelligence solutions,1
+data science tools,1
+business engagement,1
+team leadership,1
+distributed processing frameworks,1
+advertising data,1
+firebase,1
+"bs/ba in computer science, mathematics, statistics, mis, or related",1
+"5+ years of experience partnering with leadership team to identify problems with data, understand drivers, and establish analytics roadmaps to drive improvements",1
+3+ years of experience doing quantitative analysis within a large-scale company or fast-paced environment,1
+experience in defining metrics/kpis for end to end supply chain operations and building repeatable and reproducible analysis,1
+fluent in communicating results of technical analyses with leadership team to influence strategy,1
+experience transforming complex business problems into simple structured models and supply chain community stories,1
+proven track record of successfully translating analytical insights into actionable recommendations that drive business outcomes,1
+background in management consulting,1
+experience with project management methodologies and tools to ensure timely delivery of analytical projects,1
+copilot,1
+business and financial analysis,1
+industrial engineering,1
+microsoft m365 applications,1
+supply chain management,1
+demand & supply planning,1
+datacenter technologies,1
+tertiary qualification in computer science or a related discipline,1
+cloud-based data solutions,1
+on-premises data environments,1
+rdbms platforms,1
+development and performance tuning skills,1
+"1-3 years of relevant experience in cricket analysis, scouting, or data-driven roles",1
+"cricket data platforms (e.g., cricviz, sports mechanics, kadamba, statsguru, wyscout, etc.)",1
+video editing/tagging software,1
+2 years experience in banking or financial services industry,1
+"bachelor's degree in business, data analytics, computer science, statistics, or related discipline",1
+3+ years of experience in strategic analytics development,1
+survey analysis,1
+handling sensitive data,1
+measurement strategies,1
+design-thinking,1
+"bs/ms in computer science, social sciences, physical sciences, math, engineering, or statistics",1
+gestão de dados,1
+governança de dados,1
+lgpd,1
+data steward,1
+desenvolvimento de indicadores,1
+análise de dados em larga escala,1
+simulações,1
+modelos estatísticos e preditivos,1
+catalogação de dados,1
+integração de dados,1
+limpeza de dados,1
+relatórios,1
+apresentações,1
+censo escolar,1
+saeb,1
+tree-based methods,1
+optimizers,1
+disk i/o,1
+cpu/gpu management,1
+4+ years of experience working as a data scientist or equivalent role,1
+"master's or ph.d. in computer science, statistics, data science, mathematics, or a related field",1
+"data extraction, transformation, and loading",1
+cloud-ai technologies,1
+"10+ years of experience in data science, analytics, or related fields",1
+structured and unstructured datasets,1
+auto ml platforms,1
+h2o ai,1
+"bachelor's or postgraduate degree in statistics, mathematics, computer science, economics, engineering, or related disciplines",1
+aprendizado de máquina,1
+pacote office,1
+modelagem preditiva,1
+algoritmos,1
+modelos preditivos,1
+7 years experience,1
+3+ years ml/ai production experience,1
+regularization,1
+hyperparameter tuning,1
+ensembles,1
+stacking techniques,1
+amazon sagemaker,1
+text summarization,1
+q&a,1
+content generation,1
+chat interfaces,1
+multimodal ai,1
+bias detection,1
+content safety,1
+batch processing,1
+real-time processing,1
+recommendation engines,1
+anomaly detection systems,1
+ai-powered tools,1
+developer,1
+0 to 2 years of experience in software development,1
+communication in arabic and english,1
+software development principles,1
+organization skills,1
+7+ years in software development,1
+"bachelor's degree in data analytics, data science or business-related field",1
+5+ years of analyst experience,1
+statistical techniques and algorithms,1
+3 years of related experience,1
+calero,1
+1+ years of experience with financial data and reconciliation processes,1
+1+ years of experience in a data analyst role,1
+sla analysis,1
+dispute management,1
+invoice reconciliation,1
+purchase orders,1
+contract management,1
+5+ years of experience as a business analyst on data-centric projects in an enterprise environment,1
+enterprise databases,1
+odbc,1
+data validation tools,1
+spatial analysis,1
+mapping software,1
+cloud distribution,1
+hipaa compliance,1
+"three (3) years experience collecting, preparing, and analyzing data",1
+three (3) years project management experience,1
+five (5) years experience in open database connections (odbc),1
+finance industry experience,1
+healthcare industry experience,1
+microsoft fabric certification,1
+gap analysis,1
+source-to-target mapping,1
+m-code,1
+statistical testing,1
+control charting,1
+pivots,1
+minitab,1
+six sigma,1
+quantitative master's degree,1
+5 years in data analytics or data science role,1
+project leadership,1
+quasi-experimental methods,1
+google docs,1
+query development,1
+data tracing,1
+lineage,1
+logical data models,1
+physical data models,1
+process flow diagrams,1
+business modelling,1
+functional design,1
+"proficiency in managing, retrieving, and analyzing large datasets",1
+management information systems (mis),1
+generating visual reports,1
+associate's degree in information technology (it) or related field,1
+certification in an it-related field,1
+"bachelor's degree in mathematics, economics, computer science, information management, or statistics",1
+"5+ years of experience as a business systems analyst, data analyst, or in a related role",1
+advanced functions,1
+aliyun,1
+tencent cloud,1
+data studio,1
+tag management systems,1
+search engine marketing,1
+business degree,1
+marketing degree,1
+journalism degree,1
+information systems degree,1
+data batch processing,1
+writing data specifications,1
+banking transactions,1
+foreign/domestic payments,1
+aml transaction monitoring,1
+fraud,1
+kyc,1
+payments,1
+data testing,1
+controls,1
+appscripts & powershell,1
+2 years of experience,1
+10+ years experience,1
+health insurance customer experience,1
+linkedin,1
+non-mtm,1
+sales data,1
+0-3 years in a project support or analytical role,1
+document tracking,1
+process modeling tools,1
+av setup,1
+microsoft power query,1
+accounting software,1
+internet software,1
+e-mail,1
+"bachelor's degree in math, engineering, computer science, finance, or accounting",1
+valid ca driver's license,1
+active auto insurance,1
+3 year of experience in application of statistical methods and analytical frameworks,1
+experience with retail analytics + omnichannel will be a plus,1
+ibm business objects,1
+"two or more years of progressively increasing responsibility and work experience in quality, design, engineering, and/or research & development",1
+bachelor's degree preferably in an applicable engineering discipline or data science,1
+"3+ years of experience in marketing analytics, growth analytics, or digital media analytics",1
+bing ads,1
+facebook/meta ads,1
+cpa,1
+cvr,1
+utm/campaign tracking,1
+incrementality testing,1
+attribution models,1
+5 years of related experience,1
+"at least 2 years of experience in data analytics with a focus on social media, digital marketing, and/or consumer data",1
+"bachelor's degree in business administration, statistics, economics, computer science, psychology, or a related field or equivalent experience",1
+proficiency with youtube analytics,1
+"proficiency with analytics provided by tiktok, instagram, facebook, threads, and x",1
+"proficiency with social analytics and listening tools, e.g. sprinklr, quid",1
+"familiarity with website analytics tools, e.g. adobe analytics",1
+outstanding communication and critical thinking skills,1
+"ability to interpret data and combine with other data sources to develop a rich, complete picture for the business",1
+exceptional analytical thinking and mathematical skills,1
+ability to work rapidly and efficiently in a fast-paced and changing environment,1
+2-4 years' experience in data analytics,1
+technical financial analysis,1
+experience with event driven architecture,1
+force development skills across dotmlpf-p,1
+event driven architecture,1
+force development,1
+dotmlpf-p,1
+software development life cycle,1
+"bachelor's degree in math, statistics, economics or relevant field",1
+2+ years experience developing analytics solutions for business problems,1
+consulting,1
+content distribution,1
+global media & entertainment industry,1
+2+ years of experience in an analyst role,1
+data analyst experience,1
+analytical and problem-solving skills,1
+ability to communicate complicated information to a wide variety of stakeholders,1
+"bachelor's (ba or bs) in business, accounting, or related field, or relevant experience",1
+extracting meaning from large data sets,1
+consulting stakeholders to create relevant kpis,1
+self-starter,1
+presenting insights to executive leadership,1
+trends and predictive analyses,1
+software for operational analysis,1
+1+ years of analytics experience,1
+"undergraduate degree in business, logistics, mathematics, statistics",1
+if statements,1
+joins,1
+lookups,1
+"bachelor's degree in quantitative, marketing, or communications-related field",1
+five (5) years of experience,1
+statistical evaluations,1
+simulations,1
+"3 years of experience creating functional and technical documentation, business glossaries, and diagrams",1
+"2 years of experience developing data quality rules, thresholds, and standard metrics/quality-expectations for data elements",1
+2 years of experience in the data quality field developing and implementing best practices and tools,1
+"experience or familiarity with benefits administration, pension administration, and payroll oriented data in the peoplesoft hrms package or similar package",1
+powerschool,1
+pearson powerschool,1
+computer hardware,1
+software,1
+associate's degree,1
+"bachelor's degree in computer science, statistics, or other applicable fields and 4 years' applicable experience",1
+"master's degree in computer science, statistics, or other applicable fields and 2 years' applicable experience",1
+privacy security requirements,1
+1-3 years of programming experience,1
+apache storm,1
+hipa,1
+"bachelor's degree in business administration, finance, accounting or data related field",1
+2 years of experience in healthcare or related field,1
+4-7 years of experience as a data analyst or similar role,1
+"bachelor's degree in finance, data analytics, computer science, or a related field",1
+"bachelor's degree in business analytics, data science, finance or related field",1
+"bachelor's degree in data science, mathematics, statistics, supply chain, or related field",1
+s&op,1
+ibp,1
+2-5 years of experience in data analytics,1
+m,1
+dms,1
+bac+3,1
+3+ years' experience in a quant/systematic equities trading/research,1
+signal analysis/construction techniques in equities data,1
+"2-3 years of experience in marketing analytics, business intelligence, or data-heavy roles",1
+complex joins,1
+editing existing templates,1
+interpreting large datasets,1
+stakeholder coordination,1
+promotional analytics,1
+crm platforms,1
+lifecycle automation tools,1
+dashboarding tools,1
+2+ years experience in data analytics role,1
+data interrogation techniques,1
+"5+ years of experience in data analytics, bi analytics, or bi engineering",1
+"bachelor's/advanced degree in data analytics, computer science, or related fields",1
+bi analytics,1
+scripting language,1
+project management methodology,1
+schedule development,1
+scope management,1
+cost management,1
+systems development life cycle,1
+issue tree frameworks,1
+advanced analytics methodologies,1
+2 years' work experience,1
+online payments,1
+psp,1
+issuer,1
+acquirer,1
+card scheme data,1
+extrapolation,1
+econometric models,1
+1-2 years of experience in data research,1
+data audits,1
+analyse de la qualité de la donnée,1
+mv,1
+gerenciamento de projetos,1
+gestão de projetos,1
+gerenciamento de banco de dados,1
+1 ano de experiência,1
+"graduação completa em contabilidade, administração, economia ou ti",1
+1-2 years relevant work experience,1
+bi tool,1
+telecommunications,1
+logical functions,1
+root cause analysis (rca),1
+"bachelor's in data analytics, statistics or related",1
+dataviz,1
+3 ans d'expérience en tant que data analyst,1
+bac+2 en informatique,1
+agilité,1
+bi4,1
+supply/logistique,1
+degree level education,1
+maths,1
+websocket,1
+basic descriptive statistics,1
+correlations,1
+r2,1
+office,1
+数据清洗,1
+数据录入,1
+需求对接,1
+ai technologies,1
+portuguese,1
+bachelor's degree in it or related field,1
+datagalaxy,1
+3 years experience with analytical tools,1
+gis tools,1
+report design,1
+stakeholder engagement,1
+ad hoc analysis,1
+end user training,1
+"degree in business, statistical, or analytical discipline",1
+few years of hands-on experience in a similar position,1
+experience working alongside data engineers or within a broader data team,1
+programación,1
+modelización de datos,1
+análisis de datos,1
+herramientas de tratamiento de datos automatizado,1
+inglés avanzado,1
+1-2 años de experiencia como analista de datos o tratamiento del dato,1
+data quality monitoring,1
+commercial datasets,1
+marketing datasets,1
+logistics datasets,1
+customer behavior tracking,1
+facebook ads,1
+dv360,1
+google sheets avançado,1
+fórmulas,1
+organização,1
+planilhas de controle,1
+consultas simples,1
+rotinas operacionais em ambiente técnico,1
+ti,1
+suporte,1
+infraestrutura,1
+execução de scripts,1
+geração de arquivos,1
+py,1
+exe,1
+make.com,1
+corporate finance,1
+accountancy,1
+financial statements,1
+annual reports,1
+secondary research,1
+thematic online research,1
+lean,1
+bba,1
+b.com,1
+bms,1
+mba in finance,1
+cnh b com menos de 8 pontos na carteira,1
+cloud-native data platforms,1
+olap cubes,1
+data lineage tools,1
+"bachelor's degree in computer science, statistics, data analytics, or related field",1
+data profiling - minimum 5 yr experience required,1
+data quality tools (idmc or alteryx) - minimum 5 yr experience required,1
+data analyst - minimum 10 yr experience required,1
+conversational ai,1
+"prior experience with customer-facing ai applications, such as chatbots or virtual assistants",1
+user cohorts analysis,1
+funnels analysis,1
+time-series datasets analysis,1
+ai/ml research,1
+publishing at top venues,1
+production ml systems,1
+reasoning,1
+tool use,1
+data annotation platforms,1
+ai interviewers,1
+payout infrastructure,1
+prototype design,1
+0 1 product development,1
+customer research with technical buyers,1
+strategic planning,1
+"cross-functional collaboration (research, product, gtm)",1
+engineering collaboration,1
+phd talent network management,1
+autonomous project scoping,1
+fast-moving environment adaptation,1
+first-principles building,1
+equity ownership,1
+financial coaching,1
+learning and development,1
+remote work setup,1
+macbook proficiency,1
+graph ml algorithms,1
+gnns,1
+graphrag,1
+transfer learning,1
+predictive ml models,1
+multi-agent ai frameworks,1
+crewai,1
+phd in computer science,1
+phd in data science,1
+3d reconstruction,1
+ai treatment planning,1
+2 to 4 years of experience with a masters,1
+0 to 3 years of experience with a phd,1
+evaluation strategies,1
+abuse prevalence metrics,1
+false positive metrics,1
+holdouts,1
+network testing frameworks,1
+adversary aware testing frameworks,1
+variance reduction,1
+ml assisted sampling,1
+automated root-cause analysis,1
+1+ years management experience,1
+5+ years relevant work experience,1
+"visual programming (jema, fade/mist, eco/etas)",1
+gims,1
+esri arcgis,1
+"3+ years of experience in data science, visual programming, or related field",1
+active top secret/sci security clearance,1
+ci poly,1
+9+ years of experience,1
+dvc,1
+large dataset management,1
+exploration,1
+local explainability,1
+global explainability,1
+model export,1
+serialization,1
+conformance testing,1
+radar systems engineering,1
+radar track processing,1
+digital signal processing,1
+secret government security clearance,1
+ci,1
+continuous deployment,1
+cd,1
+udp,1
+zeromq,1
+high-performance computing,1
+creating data models,1
+text analysis,1
+business statistics,1
+calculator statistical functions,1
+sample size,1
+standard deviation,1
+quality assurance tools,1
+flow charts,1
+pareto charts,1
+fish diagrams,1
+database access tools,1
+filtering,1
+simple calculations,1
+microsoft power apps,1
+yolo,1
+u-net,1
+resnet,1
+dino,1
+sam,1
+mal,1
+opencv,1
+itk,1
+simpleitk,1
+grad-cam,1
+shap,1
+commodity trading environment,1
+power exposure,1
+financial data tools,1
+energy markets,1
+trading concepts,1
+real-time systems,1
+ml engineering,1
+alphafold,1
+1x/week in-office (hybrid),1
+semantic search systems,1
+nested logit models,1
+maximum likelihood estimation,1
+linear and non-linear modeling,1
+longitudinal analysis,1
+survival analysis,1
+3+ years of experience in data science and or analytics,1
+"ms or bs in a quantitative field (economics, statistics, engineering)",1
+constrained theory,1
+querying databases,1
+3 years of work experience using analytics to solve product or business problems,1
+5 years of work experience using analytics to solve product or business problems,1
+experience working with written language data,1
+annotation,1
+data markup,1
+professional english language proficiency,1
+bachelor's degree in linguistics or computational linguistics,1
+semantics,1
+command line tools,1
+itron's metrix suite,1
+two years of highly relevant experience,1
+graduate degree,1
+gatk,1
+samtools,1
+ngs analysis,1
+nextflow,1
+snakemake,1
+glp,1
+crispr,1
+gene editing,1
+workflow tools,1
+model optimization,1
+onnx runtime,1
+openvino,1
+cuda programming,1
+gpu acceleration,1
+open-source projects,1
+gradient-boosted machines,1
+quantitative analytics,1
+optimization algorithms,1
+fasttext,1
+u.s. security clearance,1
+advanced mathematics,1
+flow cytometry,1
+elisa,1
+msd/smc,1
+spatial protein/rna,1
+rna/dna purification,1
+qpcr,1
+tissue culture,1
+biomarker assay development and validation,1
+clinical sample analysis,1
+in vitro assays,1
+ex vivo assays,1
+4+ years related experience,1
+1-2 years research experience,1
+building ml models,1
+large-scale data,1
+optimizing performance,1
+computationally intensive ml systems,1
+model governance,1
+kyc/kyb,1
+"clean, maintainable code",1
+model performance,1
+integration with various data sources,1
+gtm space,1
+core ml services,1
+feature transformation,1
+high-dimensional data,1
+model inference,1
+fairness,1
+kyc/kyb regulations,1
+evaluation,1
+monitoring ml services,1
+2+ years work experience as a front-end developer,1
+microsoft office software,1
+owasp,1
+change control/deployments,1
+peer reviews of code,1
+next gen sequencing,1
+sanger sequencing,1
+dna sequencing,1
+maldi,1
+sequencing software,1
+ncbi,1
+gmp compliance,1
+data assembly,1
+laboratory experience,1
+three years of experience in biology or related field,1
+mlop's,1
+manipulating data sets,1
+building statistical models,1
+master's or ph.d. in statistics,1
+master's or ph.d. in mathematics with focus on ml,1
+scenario analysis,1
+map/reduce,1
+prescriptive analysis,1
+web crawling,1
+prototyping ideas/solutions,1
+critical analysis,1
+automotive analytics,1
+medical technology development,1
+end-to-end systems,1
+ml model development libraries,1
+fivetran for data ingestion and pipeline automation,1
+2+ years experience of product and/or program management,1
+2+ years of demonstrated experience working in a data intensive environment and translating business needs into data requirements,1
+6+ years experience of product and/or program management,1
+6+ years of demonstrated experience working in a data intensive environment and translating business needs into data requirements,1
+ai applications,1
+1-4 years of experience in reporting and analytics,1
+banking/nbfc/ecomm. experience,1
+modelado de datos,1
+inglés avanzado (mínimo c1),1
+"grado en ade, ingeniería o similares",1
+"a university degree, preferably in an analytical numerical field (finance / accounting, data science, math, or statistics)",1
+relevant work experience of 3-5 years,1
+basic knowledge in the insurance business,1
+"excellent understanding of data administration and management functions (collection, analysis, distribution etc.)",1
+ability to work with large data sets across different business segments and extrapolate findings to support decision-making,1
+experience in visualizing data using tools,1
+"communication, presentation, project management and relationship skills",1
+sap data structures,1
+business intelligence (bi) development,1
+metodologías ágiles,1
+bases de datos relacionales,1
+bases de datos no relacionales,1
+matemáticas,1
+ade,1
+inglés b2,1
+saas platforms,1
+"bachelor's degree in data science, statistics, information systems, or related field",1
+4 to 8 years,1
+rls,1
+dataset promotion,1
+certification,1
+on-premise gateways,1
+capacity planning,1
+microsoft power business intelligence (bi),1
+3-10 years experience,1
+5+ years of proven working experience as a data modeler,1
+"collect, organise, analyse, and disseminate significant amounts of information",1
+attention to detail and accuracy,1
+working common data model,1
+presenting data-driven insights,1
+sftp,1
+3+ years of industry experience,1
+master's degree (plus),1
+ticketmaster,1
+archtics data platform,1
+responsible ai,1
+bias mitigation,1
+minimum 3 years of professional software development experience,1
+at least 1 year of hands-on experience in ai/ml development,1
+deploying models in cloud environments,1
+express.js,1
+hmms,1
+graphical models,1
+computational geometry,1
+shape analysis,1
+topology,1
+differential geometry,1
+discrete geometry,1
+functional mapping,1
+bim models,1
+ifc files,1
+aec contract documents,1
+drawing sets,1
+specifications,1
+shop drawings,1
+building information modeling,1
+structural specifications,1
+project documentation,1
+5 or greater years of work experience,1
+appium,1
+postman,1
+requests library,1
+jmeter,1
+locust,1
+probabilistic calibration,1
+credit risk,1
+2+ years of software training experience,1
+2+ years working in or alongside land industry professionals,1
+land acquisition/management,1
+gis applications,1
+curriculum development,1
+remote training,1
+individual training,1
+html / css,1
+dom manipulation,1
+flux,1
+internet applications,1
+chatbots,1
+prompting,1
+productionising models,1
+5+ years of related experience with a bachelor's degree,1
+or 3+ years related experience with a master's degree,1
+or a phd without experience,1
+or equivalent experience,1
+"bachelor's degree in computer science, physics, statistics, econometrics, operations research, applied mathematics or an equivalent computational field",1
+developing and deploying large scale document understanding models in production,1
+text extraction techniques,1
+"direct extraction from docx, images, and pdfs",1
+"data collection, cleaning, sampling, and processing large, diverse structured or unstructured datasets",1
+2+ years of related experience with a bachelor's degree,1
+1+ years related experience with a master's degree,1
+phd without experience,1
+language representations,1
+"bachelor's degree in computer science, physics, statistics, econometrics, operations research, applied mathematics",1
+large scale document understanding models,1
+text extraction,1
+docx,1
+images,1
+sampling,1
+processing large datasets,1
+"2-4 years working with large-scale, complex datasets",1
+fraud-risk,1
+financial services,1
+regulated environment,1
+precision,1
+recall,1
+roc-auc,1
+basic statistical concepts,1
+fullstack development,1
+agentic ai work,1
+software development best practices,1
+3+ years of experience as a data engineer or in similar roles,1
+workflow orchestrators,1
+01 año de experiencia en cargos similares,1
+bases de datos,1
+sistemas erp,1
+plataformas técnicas,1
+analista de datos,1
+sistemas scm,1
+swim,1
+modelo de datos,1
+manejo de indicadores de call center,1
+herramientas de automatización de procesos,1
+1 año de experiencia,1
+pipeline de datos,1
+datawarehouse,1
+reportería,1
+automatización de procesos,1
+facturación de servicios,1
+más de 5 años de experiencia en el desarrollo de flujos de datos y/o integración de sistemas de información,1
+ingeniero/a civil/informática con especialidad o carrera a fin,1
+security configuration,1
+red panda,1
+scalable data architecture,1
+string processing,1
+system integrations,1
+observability tools,1
+production-grade code,1
+financially motivated cybercrime trends,1
+fraud typologies,1
+5+ years with bachelor's or equivalent,1
+"bachelor's degree in computer science, information management, data science, information systems, or related field",1
+1 year it-related experience in retail pet supply industry,1
+18 months experience with thoughtspot,1
+3-5 years of hands-on experience as a data engineer,1
+digital media,1
+personal finance,1
+ingest pipelines,1
+1 year of it-related experience in the retail pet supply industry,1
+18 months of demonstrated experience,1
+test automation frameworks,1
+cost optimization tools,1
+good interpersonal skills,1
+ability to effectively communicate,1
+read and write english,1
+valid california drivers' license,1
+knowledge for application of commonly used pesticides,1
+bachelor's degree in the agricultural sciences,1
+30 semester units of agricultural related courses,1
+two years of technical experience,1
+customer communication skills,1
+janitorial services,1
+waste disposal,1
+sanitization,1
+restocking supplies,1
+following safety protocols,1
+first aid,1
+cpr certified,1
+swimming instruction,1
+lifeguard,1
+youth sports instruction,1
+camp counseling,1
+childcare,1
+certified in full apparatus pilates (450+ hours or equivalent training),1
+group reformer classes,1
+"club management software (e.g., club ready)",1
+classical pilates principles,1
+communication skills (oral and written),1
+multi-tasking,1
+retail experience,1
+sales experience,1
+computer use,1
+cash registers,1
+bilingual,1
+account strategy,1
+high school diploma or ged,1
+non-accented english,1
+ustar website community,1
+classroom management,1
+virtual tutoring,1
+teaching instruction,1
+1-3 years classroom teaching experience,1
+1 year classroom management,1
+1 year classroom experience,1
+1 year english,1
+1 year teaching,1
+siem,1
+firewalls,1
+ids/ips,1
+endpoint detection tools,1
+patching,1
+ot sensors,1
+incident triage,1
+threat intelligence,1
+cve analysis,1
+security bulletins,1
+threat intelligence feeds,1
+security advisories,1
+siem configuration,1
+siem tuning,1
+siem optimization,1
+log source integration,1
+custom rule creation,1
+ot tenable,1
+gpen,1
+oscp,1
+comptia security+,1
+cysa+,1
+ceh,1
+gcih,1
+gcia,1
+splunk core certified user,1
+splunk core certified power user,1
+cisco certified cyberops associate,1
+dodi 8570 iat level ii,1
+3 related certifications,1
+active dod secret security clearance,1
+mitre att&ck,1
+contracting review process,1
+technology transactions,1
+software licenses,1
+japanese,1
+procurement,1
+1 year of working experience in retail,1
+sales,1
+store operation,1
+visual merchandising,1
+chinese,1
+customer-service oriented,1
+tennis ability,1
+written comprehension and expression,1
+oral comprehension and expression,1
+computer,1
+1 or more years of management experience,1
+2 or more years of management experience preferred,1
+professional grooming services,1
+bathing,1
+drying,1
+brushing,1
+haircuts and styling,1
+nail trimming,1
+ear cleaning,1
+gland cleaning,1
+operate clippers,1
+operate blades,1
+operate shears,1
+operate brushes,1
+operate dryers,1
+breed-specific cuts,1
+styling techniques,1
+grooming standards,1
+high-school diploma,1
+ged,1
+pet stylist apprentice program,1
+2 or more years of management experience,1
+3 or more years of management experience preferred,1
+3-5+ years of management experience in retail/hospitality/fitness industry,1
+2-4 years of progressive management experience supervising 3-10+ employees,1
+"bachelor's degree in business administration, sports management, or related field",1
+nasm,1
+ace,1
+issa,1
+sales techniques and strategies,1
+cpr,1
+aed,1
+fitness program design,1
+personal training,1
+fitness assessment,1
+exercise technique,1
+nutrition guidelines,1
+1+ years of experience as a personal trainer or fitness coach,1
+five years of successful senior housing experience,1
+face-to-face selling,1
+relationship-building,1
+telephone skills,1
+lead management,1
+selling/closing techniques,1
+written and oral communication skills,1
+sales staff oversight,1
+3 years of experience in management consulting or other equivalent business strategy experience,1
+experience in analytics,1
+experience with financial modeling,1
+1-3 years of relevant experience,1
+communications,1
+event coordination,1
+customer service,1
+email marketing tools,1
+customer support tools,1
+crm tools,1
+microsoft outlook,1
+microsoft teams,1
+muckrack,1
+critical mention,1
+meltwater,1
+cision,1
+1+ years of experience,1
+account coordinator experience,1
+public relations experience,1
+marketing experience,1
+content development,1
+media monitoring,1
+coordinate software or hardware installation,1
+design and develop software for platform infrastructure engineering,1
+rule-based models,1
+product implementation,1
+product integration,1
+valid california pupil personnel services (pps) credential with an authorization in school psychology,1
+current tb test,1
+fingerprint clearance,1
+financial risk,1
+fraud detection models,1
+decisioning platforms,1
+"master's degree in data science, statistics, computer science, economics, or related field",1
+etms2,1
+microsoft sharepoint online,1
+comptia data+,1
+10 years of related experience,1
+active secret clearance,1
+8 years related experience,1
+operational support experience,1
+written communications skills,1
+verbal communications skills,1
+present to senior levels of management,1
+facilitate discussions at senior stakeholder level,1
+project management tools and methodologies,1
+project champion tools and methodologies,1
+department of defense architecture framework (dodaf),1
+information technology infrastructure library (itil),1
+dod 8500 series,1
+7-9 years of related experience,1
+"bachelor of science degree in mathematics, computer science, physical sciences, engineering or closely-related scientific discipline",1
+nist sp 800-53r5,1
+intrusion prevention,1
+3+ years of relevant/direct industry experience,1
+application design,1
+architecture,1
+emerging technologies,1
+informatics/information sciences,1
+information management,1
+it environment,1
+"modeling: data, process, events, objects",1
+requirements analysis,1
+4 years of relevant work experience,1
+data solution / architecture,1
+"3-5 years of experience in business analysis, digital analytics, or related field",1
+ecommerce or retail environments,1
+digital planning,1
+analytical techniques,1
+"bachelor's degree in business, finance, economics, data science, or a related field",1
+"bachelor's degree in statistics, mathematics, analytics, data science, engineering, computer science, business, economics or related field",1
+"master's degree in mathematics, analytics, data science, engineering, computer science, business, economics or related field",1
+3+ years of experience leading technical efforts and collaborating effectively with cross-functional teams,1
+ui/ux design best practices,1
+master's degree in technology or hr,1
+bip reports,1
+hcm cloud,1
+payroll applications,1
+fast formula development,1
+kanban boards,1
+sprints,1
+fit/sit,1
+uat,1
+performance,1
+dr test phases,1
+use cases,1
+test cases,1
+test scripts,1
+configurations,1
+interfaces,1
+root-cause analysis,1
+2-3 years of experience in using data analytics to drive business decisions and strategies,1
+collaborative development workflows,1
+4 year bachelors degree,1
+3 or more years of experience,1
+fair methodology,1
+certified information systems security professional (cissp),1
+certified in risk and information systems controls (crisc),1
+iso-27000,1
+policy,1
+best practice security principles,1
+data life cycle,1
+data quality processes,1
+jams scheduler,1
+functional requirements,1
+test plans,1
+sme support,1
+issue resolution,1
+task/project completion,1
+data incident investigations (diis),1
+help desk tool,1
+requirements management,1
+test planning and test execution management,1
+business process modeling,1
+iiba cbap,1
+pmp-pba,1
+7+ years,1
+nps analysis,1
+rad design and development,1
+sap business objects,1
+epic caboodle,1
+epic slicer dicer,1
+multi-dimensional database structures,1
+three years experience as business analyst on business intelligence projects,1
+"bachelor's degree in computer science, business administration, health administration, or related discipline",1
+electronic point of sale (epos / rms) data,1
+consumer panel,1
+statistics concepts,1
+outlier handling,1
+statistical programming language,1
+mathematical model development,1
+certified data analyst (cda),1
+"bachelor's degree in information management, computer science, data science, or a related field",1
+8+ years of experience managing martech stacks,1
+global b2b organizations,1
+modern ai applications within marketing and operations,1
+cross-functional change leadership,1
+it and marketing leadership partnership,1
+technology innovation,1
+ai/martech tools integration,1
+international teams (us & israel preferred),1
+script/macro code development,1
+gxp,1
+ich requirements,1
+metadata specifications/derivations,1
+5 years of post-baccalaureate experience,1
+bachelor's degree in biotechnology or related field,1
+b.a./b.s. in computer science,1
+2+ years of experience in ai,1
+intelligent automation,1
+ai agents,1
+orchestration frameworks,1
+7+ years leading ai/ml architecture at scale,1
+ai/ml platforms,1
+model training and eval,1
+real-time decision engines,1
+a2a,1
+mcp,1
+sdks,1
+real-time inference systems,1
+cloud solutions,1
+hybrid infrastructure,1
+"bachelor's or master's degree in computer science, engineering, or related technical field",1
+phd a plus,1
+ssp,1
+aerospike,1
+ad campaign optimization,1
+ml/dl frameworks,1
+5+ years engineering experience,1
+bachelor's in computer science,1
+devops practices and tools,1
+"bachelor's or master's degree in computer science, ai/ml, data science, or related field",1
+applied ai,1
+ml/ai tools,1
+storage systems,1
+automated tests,1
+system health metrics,1
+"experience integrating business tools as data sources (salesforce, ga, gtm, mailchimp, meta ads)",1
+experience with tying marketing and user acquisition data to behavioral events,1
+experience working with product-led growth funnels and customer journey analytics,1
+binary and multi-class classification,1
+telepresens,1
+sumologic,1
+jfrog,1
+"10+ years professional experience in ai/ml model building, validating, and scoring",1
+"5+ years of experience in digital marketing, innovation management, or related fields",1
+ai and automation technologies,1
+managing cross-functional teams,1
+strategic projects,1
+3 years of experience,1
+authoring peer-reviewed publications,1
+white papers,1
+7+ years of experience,1
+3 years of experience in related field,1
+authoring peer-reviewed publications and white papers,1
+analytic discovery,1
+team collaboration,1
+7+ years in related field,1
+publications in pharmaceutical or life sciences industry,1
+sparkmllib,1
+nltk,1
+public sector data requirements and compliance,1
+data & platform engineering practices,1
+data ethics framework,1
+model quality assurance,1
+fairness and bias mitigation,1
+safety and security protocols,1
+actuaire,1
+3 ans d'expérience minimum en cdi,1
+cryptographie,1
+3 ans minimum d'expérience en cdi,1
+titre d'actuaire,1
+maîtrise avancée de l'anglais,1
+:,1
+monolithic architectures,1
+10+ years of experience,1
+modern web technologies,1
+communication écrite et orale,1
+ibm quantum,1
+informatique quantique,1
+baccalauréat +4/5,1
+3.00 + years,1
+micro services,1
+next js,1
+voice-agent design,1
+nestjs,1
+functions,1
+cognitive services,1
+bloom,1
+decorators,1
+lists,1
+sets,1
+tuples,1
+sdk,1
+ms dynamics,1
+5+ years of proven experience in the qa automation area,1
+salesforce data,1
+ms teams,1
+slack,1
+3-5 years analytical background,1
+budgeting,1
+cross-functional teams,1
+data insights,1
+"bachelor's degree in business, data analytics, finance, statistics, or a related field",1
+data management and reporting tools,1
+collaboration and communication skills,1
+multiple projects and deadlines,1
+infraestructura en la nube,1
+2 años de experiencia como analista de datos,1
+3+ years of professional experience in an analytical role,1
+"bachelors in computer science, engineering, math, statistics, economics, or other quantitative discipline",1
+masters preferred,1
+7+ years of experience as a data engineer,1
+infrastructure-as-code,1
+data lake architectures,1
+validation processes,1
+"bachelor's degree in business administration, computer science, information technology, data science, statistics, engineering, business intelligence, analytics or related field",1
+4 years progressively related experience,1
+dimensional data-modeling,1
+relational data-modeling,1
+architecture design,1
+quality and metadata management frameworks,1
+business-intelligence solution,1
+2 years related experience with emphasis on public contact,1
+high school diploma,1
+"trained by project manager or principal on techniques to interview, complete questionnaires, and operate equipment",1
+may need to be bilingual,1
+8+ years of development experience,1
+2-4 years of industry and/or relevant experience,1
+lean startup,1
+monitoring and observability tools,1
+data transformation techniques,1
+data mesh,1
+tmhp software,1
+claims processing engines,1
+medical claims data,1
+medicare,1
+medicaid,1
+experience with medicaid and/or healthcare finance,1
+"3-5 years of business or retail analytics, retail planning, or category buying experience",1
+report creation,1
+"third party syndicated data and platforms (circana, euromonitor, iri, nielsen)",1
+ai orchestration tools,1
+debugging with metrics,1
+applied analytics,1
+data-driven product work,1
+"master's degree in data science, computer science, ai, or related field",1
+multimodal models,1
+vaes,1
+7+ years experience,1
+signal processing,1
+optimization based numerical methods,1
+computational statistics,1
+svms,1
+generative techniques,1
+fine tuning,1
+evaluation benchmarks,1
+"m.s. in computer science, mathematics, statistics or related quantitative field",1
+b.s. with 2-3 years experience,1
+1+ years professional experience,1
+ner,1
+postgraduate qualification,1
+consumer behavior analysis,1
+0-2 years of experience in market research or relevant field,1
+gptq,1
+8.00 + years,1
+6+ years,1
+windows server,1
+hyper-v,1
+vmware,1
+veeam,1
+network troubleshooting,1
+watchguard,1
+3cx,1
+project delivery,1
+level 3 support,1
+managed service provider,1
+driver's license,1
+production level code,1
+5+ years of experience in data science creating and deploying models,1
+orchestrated batch runs,1
+10-20 years experience,1
+"master's degree in a quantitative field (cs, ml, stats, math, etc.)",1
+4+ years overall technology experience,1
+ci tools,1
+administrative healthcare claims data,1
+project management tools,1
+atlassian,1
+1-2 years of relevant/related experience,1
+mathematics/statistics,1
+health services research,1
+health policy,1
+public health,1
+database maintenance,1
+database migrations,1
+database upgrades,1
+code pipeline,1
+windows,1
+itsm,1
+service desk,1
+nutanix,1
+active directory,1
+microsoft entra id,1
+dell emc,1
+backup solutions,1
+ip telephony,1
+mobile telephony,1
+corporate network infrastructure,1
+itil certification,1
+nutanix certification,1
+bachelor's degree or equivalent level in quantitative field,1
+building interactive interfaces,1
+communicating complex technical information to non-technical audience,1
+creating detailed documentation and diagrams,1
+dash,1
+product teams,1
+digital behavior and customer journey data,1
+2+ years experience writing high quality code to ship those models in production systems,1
+"phd / msc degree in computer science, mathematics, statistics, physics, engineering, or similar quantitative field",1
+1+ years of experience working in the safety or fraud prevention domain,1
+experience communicating with both technical and non-technical partners and stakeholders,1
+"familiarity with twitch, its business, and its community",1
+"bachelor's degree in computer science, mathematics, or engineering or equivalent work experience",1
+strong knowledge of software development methodologies and best practices,1
+"background in financial services, banking, or other regulated industries",1
+experience mentoring junior team members or leading small project teams,1
+"familiarity with observability tools (e.g., logging, metrics, alerts)",1
+cloud engineering,1
+procedures,1
+cloud composer,1
+sap ecc,1
+8+ years of hands-on experience in informatica powercenter or talend,1
+3+ years of experience with control m,1
+bamboo,1
+concourse,1
+debezium,1
+new relic,1
+cloudwatch,1
+3+ years in leadership or senior technical role,1
+database administration,1
+data-as-a-service,1
+7+ years of experience with software development,1
+spring framework,1
+http,1
+accumulo,1
+ts/sci clearance with polygraph,1
+atlassian tool suite,1
+test-driven development,1
+4+ years of overall experience,1
+experience modeling and implementing master data management processes,1
+dama/edm,1
+meta-model and metadata management,1
+scrapy,1
+sentry,1
+tls/ssl,1
+containerized deployments,1
+fault-tolerant systems,1
+web crawlers,1
+scraping systems,1
+rotating proxies,1
+captcha-solving strategies,1
+fingerprinting,1
+scrapyd,1
+cloud deployment,1
+performance monitoring,1
+english (written and spoken),1
+sap data services,1
+governance frameworks,1
+ai components,1
+bachelor's degree in a technical field,1
+"bachelor's degree in computer science, information technology, engineering, or a related field",1
+security best practices,1
+"bachelor's degree in computer engineering, computer science, mathematics, electrical engineering, information systems, or related field",1
+actuarial experience/exams preferred,1
+acquiring and preparing data from disparate data sources,1
+financial systems,1
+lease administration tools,1
+lease accounting,1
+asc 842,1
+"bachelor's degree in accounting, finance, economics, or related field",1
+1 year of experience in data analytics,1
+1-2 years of experience in data analytics,1
+pharmacy claims data,1
+medical claims,1
+healthcare reporting,1
+bachelor's degree in actuarial science,1
+bachelor's degree in statistics,1
+bachelor's degree in economics,1
+experience performing testing on a data import or migration project,1
+experience doing db queries,1
+experience writing postman tests,1
+experience testing on ui or backend,1
+understanding of quality assurance best practices,1
+working knowledge of business process workflow,1
+understanding of the sdlc,1
+"designing, authoring and communicating formal test plans, test scenarios, test cases and use cases",1
+implementation of a quality process,1
+standard software quality release cycles,1
+"troubleshooting issues, problem resolution and risk analysis for product deployment",1
+training junior testers on testing techniques and best practices,1
+running and analyzing results of automated tests,1
+bachelor of science in computer science or a related area of study,1
+mvc architecture,1
+erp development,1
+restapi integration,1
+vb .net,1
+7.00+ years experience,1
+"3-5 years of experience in product research, insurance industry or a related field",1
+"bachelor's degree in market research, statistics, data science, business, or a related field",1
+certified market research professional (cmrp),1
+business requirement gathering,1
+data reporting and analysis,1
+product development lifecycle,1
+new product development,1
+full motion video (fmv),1
+imagery intelligence (imint),1
+geospatial systems,1
+intelligence systems,1
+imagery analysis,1
+imagery product production,1
+intelligence systems architecture,1
+computer applications,1
+intelligence related automation,1
+typing 35 words per minute without looking at keyboard,1
+4 years hands-on imint and/or fmv analysis and production experience out of last six years,1
+3 years full motion video experience,1
+top secret clearance with sci eligibility,1
+5+ years experience in it and with system monitoring,1
+tso,1
+sdsf,1
+tms,1
+quickref,1
+server scripts (read & code),1
+midrange server knowledge,1
+system monitoring,1
+production batch monitoring,1
+workload throughput,1
+batch and system task abend recovery,1
+mvs,1
+zos,1
+iws,1
+incident management tool,1
+change management tool,1
+sharepoint documentation repository,1
+database organization,1
+briefing development,1
+strong written communication,1
+strong verbal communication,1
+scomposizione serie storiche,1
+5+ years of relevant experience with large-scale data,1
+"ad serving components: targeting, policy, privacy, frequency caps, contention, auction, budget planning",1
+bcbs 239,1
+wholesale credit risk,1
+risk & control,1
+control framework,1
+dod 8140/8570 compliance certifications,1
+dod 8140,1
+dod 8570,1
+current ts/sci level u.s. government security clearance,1
+5+ years of industry experience in data analytics or data science,1
+5+ years of experience manipulating large data sets,1
+tertiary qualification in computer science or related discipline,1
+400000.0,1
+kubernates,1
+3/4 ans de cdi,1
+bac+5/ecole d'ingénieur,1
+ia,1
+intégration de progiciels,1
+communication écrite et orale en anglais,1
+jasperserver,1
+bac+5,1
+nomad,1
+mvvm,1
+mvp,1
+7 ans d'expérience,1
+programmation fonctionnelle,1
+one flow,1
+trunk based,1
+systèmes distribués,1
+calcul distribués,1
+akka,1
+cloud provider,1
+ibm,1
+ccnp,1
+direct connect,1
+bgp,1
+wavelength-division multiplexing,1
+gitops,1
+ipv6,1
+cisco identity services engine (ise),1
+palo alto prisma cloud,1
+network engineering,1
+service restoration,1
+network architecture,1
+point-to-point/vpn,1
+data science techniques,1
+intermediate data science techniques,1
+at least 1 year of work experience including business analysis and creating management presentations,1
+problem solving experience,1
+quantitative analytical approaches,1
+influencing stakeholders,1
+nist standards (sp 800-53r5),1
+microsoft office applications,1
+database security,1
+application security,1
+microsoft visio,1
+workflow design,1
+workflow implementation,1
+database environment,1
+project management methodologies,1
+research methodology,1
+healthcare revenue cycle,1
+1-3 years experience in healthcare revenue cycle,1
+1-3 years workflow design and implementation,1
+ba/bs preferred or 1-3 years equivalent experience,1
+esri platform,1
+arcgis enterprise,1
+arcgis pro,1
+arcgis online,1
+experience builder,1
+utility networks,1
+gis data processing,1
+enterprise geodatabases,1
+geospatial data architecture,1
+coordinate system projections,1
+datum transformations,1
+microstation,1
+autocad,1
+fme,1
+cityworks,1
+maximo,1
+wam,1
+cmms,1
+asset management systems,1
+hydraulic modeling,1
+customer information management systems,1
+condition assessment,1
+10 years demonstrated professional experience developing enterprise geospatial data management schema architecture,1
+"bachelor's degree in gis, geography, or related field",1
+"5 years experience in engineering, water, wastewater, or stormwater industry",1
+gisp,1
+esri arcgis utility network associate certificate,1
+modern analytics tools,1
+3+ years of data analytics experience,1
+advanced degree,1
+m.s. degree,1
+5+ years of experience in applying statistical methods to real-world problems,1
+"bachelor's and master's degree in a quantitative discipline (data science/analytics, mathematics, statistics, physics, engineering, economics, finance or related fields)",1
+12+ years of experience as a data scientist,1
+gen ai,1
+agentic workflows,1
+cloud environment,1
+master's degree in quantitative discipline,1
+6+ years industry experience,1
+jupyter notebook/lab,1
+financial services industry,1
+investment banking operations,1
+flutter,1
+m365,1
+desktop support,1
+server support,1
+network support,1
+phone system support,1
+log management,1
+6 months to 1 year experience,1

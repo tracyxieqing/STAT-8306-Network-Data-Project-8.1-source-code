@@ -1,0 +1,11 @@
+job_id,name,category,description,typical_industries,example_titles
+job:software_engineer,Software Engineer,engineering,"Designs, builds and maintains software systems; heavy on data structures, algorithms and system design","internet_tech;banking_finance;retail_ecommerce","Backend Engineer;Full-stack Developer;SDE"
+job:data_scientist,Data Scientist,analytics,"Builds statistical/ML models to answer business questions; experimentation and inference focused","internet_tech;banking_finance;retail_ecommerce;consulting","Data Scientist;Applied Scientist;Decision Scientist"
+job:data_analyst,Data Analyst,analytics,"Extracts, cleans and visualizes data to produce reports and dashboards; SQL-centric","internet_tech;banking_finance;retail_ecommerce;public_sector","Data Analyst;Reporting Analyst;Operations Analyst"
+job:machine_learning_engineer,Machine Learning Engineer,engineering,"Productionizes ML models; bridges modeling and software/infra engineering","internet_tech;banking_finance;healthcare","ML Engineer;MLOps Engineer;Applied ML Engineer"
+job:data_engineer,Data Engineer,engineering,"Builds data pipelines, warehouses and streaming infrastructure","internet_tech;banking_finance;telecom;retail_ecommerce","Data Engineer;Analytics Engineer;ETL Developer"
+job:ai_research_scientist,AI Research Scientist,research,"Advances model architectures and algorithms; publication and prototype oriented","internet_tech;healthcare","Research Scientist;Research Engineer;PhD Researcher"
+job:quantitative_analyst,Quantitative Analyst,finance,"Models pricing, risk and trading signals using stochastic and statistical methods","quant_trading;banking_finance;insurance","Quant Analyst;Quant Researcher;Risk Quant"
+job:bi_analyst,Business Intelligence Analyst,analytics,"Owns dashboards, KPI definitions and self-serve analytics tooling","consulting;retail_ecommerce;banking_finance;public_sector","BI Analyst;BI Developer;MIS Analyst"
+job:cloud_devops_engineer,Cloud / DevOps Engineer,engineering,"Runs cloud infrastructure, CI/CD and container platforms","internet_tech;banking_finance;telecom","DevOps Engineer;Cloud Engineer;SRE"
+job:product_analyst,Product / Growth Analyst,analytics,"Measures product performance via experiments and funnel/causal analysis","internet_tech;retail_ecommerce","Product Analyst;Growth Analyst;Marketing Data Analyst"

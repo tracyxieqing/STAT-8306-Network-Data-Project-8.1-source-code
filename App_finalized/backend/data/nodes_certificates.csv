@@ -1,0 +1,11 @@
+cert_id,name,kind,description
+cert:bigtech_algo_interview,Big-Tech Algorithm Interview (LeetCode-style),assessment,"Coding interviews at large tech firms; DSA-heavy"
+cert:kaggle_competitions,Kaggle Competitions,assessment,"Applied ML competitions; feature engineering and ensembling"
+cert:cfa,CFA (Chartered Financial Analyst),certificate,"Investment analysis; quantitative methods, econometrics"
+cert:frm,FRM (Financial Risk Manager),certificate,"Market/credit risk; VaR, simulation, stochastic models"
+cert:soa_actuarial_exams,SOA/IFoA Actuarial Exams,certificate,"Probability (P), financial math (FM), predictive analytics (PA/SRM)"
+cert:aws_ml_specialty,AWS Certified ML Specialty / Solutions Architect,certificate,"AWS services for ML and data workloads"
+cert:gcp_data_engineer,GCP Professional Data Engineer,certificate,"BigQuery, Dataflow, pipeline design on GCP"
+cert:azure_data_scientist,Azure Data Scientist Associate,certificate,"Azure ML workspaces, model training and deployment"
+cert:databricks_data_engineer,Databricks Certified Data Engineer,certificate,"Spark, Delta Lake, lakehouse pipelines"
+cert:tableau_specialist,Tableau / Power BI Certification,certificate,"Dashboarding and BI tooling"

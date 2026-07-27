@@ -1,0 +1,75 @@
+concept_id,name,domain,tier,description
+concept:complexity_analysis,Complexity Analysis (Big-O),dsa,foundational,Time/space complexity reasoning for algorithms
+concept:arrays_strings,Arrays & Strings,dsa,foundational,Contiguous data manipulation and two-pointer patterns
+concept:hash_tables,Hash Tables,dsa,foundational,Hashing for O(1) lookup; maps and sets
+concept:linked_lists,Linked Lists,dsa,foundational,Pointer-based sequential structures
+concept:stacks_queues,Stacks & Queues,dsa,foundational,LIFO/FIFO structures and monotonic-stack patterns
+concept:recursion,Recursion,dsa,foundational,Self-referential problem decomposition
+concept:sorting_searching,Sorting & Binary Search,dsa,foundational,Classic sorts and binary search on ordered data
+concept:binary_trees_bst,Binary Trees & BST,dsa,intermediate,Tree traversal and binary search tree operations
+concept:heaps_priority_queues,Heaps & Priority Queues,dsa,intermediate,Heap operations and top-k patterns
+concept:graph_traversal,Graph Traversal (BFS/DFS),dsa,intermediate,Breadth/depth-first search and connectivity
+concept:shortest_paths,Shortest Paths (Dijkstra etc.),dsa,intermediate,Weighted-graph shortest path algorithms
+concept:greedy_algorithms,Greedy Algorithms,dsa,intermediate,Local-optimum strategies and exchange arguments
+concept:backtracking,Backtracking,dsa,intermediate,Systematic search with pruning
+concept:dynamic_programming,Dynamic Programming,dsa,advanced,Optimal substructure and memoization/tabulation
+concept:linear_algebra,Linear Algebra,stats,foundational,"Vectors, matrices, eigendecomposition"
+concept:calculus_optimization,Calculus & Basic Optimization,stats,foundational,Derivatives gradients and convexity basics
+concept:probability_theory,Probability Theory,stats,foundational,"Random variables, expectation, conditional probability"
+concept:statistical_distributions,Statistical Distributions,stats,foundational,Common distributions and their properties
+concept:hypothesis_testing,Hypothesis Testing,stats,foundational,"Tests, p-values, confidence intervals"
+concept:linear_regression,Linear Regression,stats,foundational,OLS estimation inference and diagnostics
+concept:logistic_regression,Logistic Regression,stats,foundational,Classification via GLM and odds ratios
+concept:bayesian_inference,Bayesian Inference,stats,intermediate,Priors posteriors and Bayesian updating
+concept:time_series_analysis,Time Series Analysis,stats,intermediate,"ARIMA, stationarity, forecasting"
+concept:ab_testing,A/B Testing & Experimental Design,stats,intermediate,Randomized experiments power and pitfalls
+concept:monte_carlo_simulation,Monte Carlo Simulation,stats,intermediate,Sampling-based estimation and simulation
+concept:numerical_optimization,Numerical Optimization,stats,intermediate,"Gradient descent, convex optimization in practice"
+concept:stochastic_processes,Stochastic Processes,stats,advanced,"Markov chains, Brownian motion, Ito basics"
+concept:causal_inference,Causal Inference,stats,advanced,"Confounding, DiD, IV, uplift"
+concept:supervised_learning,Supervised Learning Basics,ml,foundational,"Regression/classification workflow, bias-variance"
+concept:model_evaluation,Model Evaluation & Validation,ml,foundational,"Cross-validation, metrics, leakage"
+concept:feature_engineering,Feature Engineering,ml,intermediate,Transforming raw data into model features
+concept:tree_ensembles,Tree Ensembles (RF/XGBoost),ml,intermediate,Bagging and gradient boosting methods
+concept:clustering,Clustering,ml,intermediate,"K-means, hierarchical, density-based grouping"
+concept:dimensionality_reduction,Dimensionality Reduction,ml,intermediate,"PCA, t-SNE/UMAP, embeddings"
+concept:neural_networks,Neural Network Basics,ml,intermediate,"MLPs, backprop, regularization"
+concept:cnn,Convolutional Neural Networks,ml,intermediate,Vision architectures and convolution
+concept:sequence_models_transformers,Sequence Models & Transformers,ml,advanced,"RNNs, attention, transformer architecture"
+concept:nlp,Natural Language Processing,ml,advanced,"Text representation, tokenization, language tasks"
+concept:llm_applications,LLM Applications,ml,advanced,"Prompting, RAG, fine-tuning, agents"
+concept:recommender_systems,Recommender Systems,ml,advanced,Collaborative filtering and ranking models
+concept:graph_neural_networks,Graph Neural Networks,ml,advanced,"GCN/GraphSAGE, node classification, link prediction"
+concept:reinforcement_learning,Reinforcement Learning,ml,advanced,MDPs value/policy methods
+concept:mlops_deployment,MLOps & Model Deployment,ml,advanced,"Serving, monitoring, CI/CD for models"
+concept:network_analysis,Network / Graph Analysis,ml,intermediate,"Centrality, community detection, network measures"
+concept:sql_querying,SQL Querying,data_systems,foundational,"Joins, aggregation, window functions"
+concept:data_cleaning_wrangling,Data Cleaning & Wrangling,data_systems,foundational,Handling messy real-world tabular data
+concept:data_visualization,Data Visualization,data_systems,foundational,Charts dashboards and visual communication
+concept:git_version_control,Git & Version Control,data_systems,foundational,Branching collaboration workflows
+concept:relational_db_design,Relational Database Design,data_systems,intermediate,"Normalization, indexing, schema design"
+concept:nosql_databases,NoSQL Databases,data_systems,intermediate,"Document, key-value, wide-column stores"
+concept:etl_data_pipelines,ETL / Data Pipelines,data_systems,intermediate,"Batch pipeline design, orchestration (Airflow)"
+concept:cloud_platforms,Cloud Platforms (AWS/GCP/Azure),data_systems,intermediate,Core cloud services for data workloads
+concept:api_development,API Development,data_systems,intermediate,"REST/GraphQL design, auth"
+concept:distributed_computing_spark,Distributed Computing (Spark),data_systems,advanced,"Partitioning, shuffles, large-scale processing"
+concept:streaming_data,Streaming Data (Kafka/Flink),data_systems,advanced,Event streams and real-time processing
+concept:docker_kubernetes,Docker & Kubernetes,data_systems,advanced,Containers and orchestration
+concept:system_design,System Design,data_systems,advanced,"Scalability, caching, load balancing, trade-offs"
+concept:object_oriented_programming,Object-Oriented Programming,cs_core,foundational,"Classes, inheritance, polymorphism, design patterns"
+concept:web_development,Web Development,cs_core,foundational,"Web technologies, HTTP, web application programming"
+concept:discrete_mathematics,Discrete Mathematics,stats,foundational,"Set theory, combinatorics, mathematical reasoning, logic"
+concept:operating_systems,Operating Systems,cs_core,intermediate,"Processes, scheduling, memory management, file systems"
+concept:computer_architecture,Computer Architecture,cs_core,intermediate,"Computer organization, instruction sets, pipelining, caches"
+concept:computer_networks,Computer Networks,cs_core,intermediate,"Network protocols, TCP/IP, routing, congestion control"
+concept:software_engineering_practices,Software Engineering,cs_core,intermediate,"Requirements, design, testing, software process"
+concept:mobile_development,Mobile Development,cs_core,intermediate,"Android/iOS app design and development"
+concept:computer_graphics,Computer Graphics,cs_core,intermediate,"Rendering, transformations, shading, animation"
+concept:game_development,Game Development,cs_core,intermediate,"Game design, game engines, interactive systems"
+concept:cybersecurity,Cybersecurity,cs_core,intermediate,"Network security, attacks and defenses, forensics"
+concept:blockchain_fintech,Blockchain & FinTech,cs_core,intermediate,"Blockchain, smart contracts, electronic payment systems"
+concept:compilers,Compilers,cs_core,advanced,"Lexical analysis, parsing, code generation, optimization"
+concept:cryptography,Cryptography,cs_core,advanced,"Encryption, public-key systems, digital signatures"
+concept:robotics,Robotics,cs_core,advanced,"Kinematics, control, motion planning, perception"
+concept:quantum_computing,Quantum Computing,cs_core,advanced,"Quantum information, quantum algorithms, qubits"
+concept:bioinformatics,Bioinformatics,cs_core,advanced,"Genomic data analysis, sequence alignment, biostatistics"

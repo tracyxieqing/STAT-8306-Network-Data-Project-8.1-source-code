@@ -1,0 +1,3 @@
+backend: stdlib hashing TF-IDF (128d)
+nodes: 3528
+dims: 128
